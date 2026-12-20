@@ -138,6 +138,60 @@ rt { font-size: 0.45em; color: var(--fg-muted); font-weight: 400; }
 
 /* ---------- home ---------- */
 
+.quick-home, .quick-start, .quick-card, .quick-complete {
+  border-radius: 18px; background: var(--bg-raised); border: 1px solid var(--line);
+  padding: 16px; margin: 14px 0 18px; overflow-wrap: anywhere;
+}
+.quick-home, .quick-start {
+  background: linear-gradient(120deg, var(--accent-soft), var(--bg-raised) 90%);
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--line));
+}
+.quick-home {
+  display: grid; grid-template-columns: auto minmax(0,1fr) auto;
+  gap: 13px; align-items: center; text-align: left;
+}
+.quick-mark, .quick-dots {
+  display: grid; place-items: center; background: #b52e46; color: #fff;
+  font-size: 1.35rem; line-height: 1; width: 44px; height: 44px; border-radius: 50%;
+}
+.quick-home .row-sub { display: block; }
+.quick-kicker, .quick-topics, .quick-actions, .quick-week {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+}
+.quick-kicker { justify-content: space-between; margin-bottom: 6px; }
+.quick-kicker a { text-decoration: underline; text-underline-offset: 3px; }
+.quick-week { margin: 8px 0 14px; column-gap: 12px; }
+.week-dots { display: inline-flex; gap: 5px; }
+.week-dots i { display: block; height: 10px; width: 10px; border-radius: 50%; border: 1px solid var(--fg-muted); }
+.week-dots i.met { background: var(--ok); border-color: var(--ok); }
+.quick-topics .btn { flex: 1 1 4em; padding: 8px; font-weight: 600; background: var(--bg); }
+.quick-topics .btn span { color: var(--accent); }
+.quick-actions .btn { flex: 1 1 7.4em; }
+.quick-hint { margin: 0 0 8px; }
+.quick-actions input { max-width: 100%; font: inherit; padding: 6px; border: 1px solid var(--line); border-radius: 8px; color: var(--fg); background: var(--bg); }
+.quick .btn, .quick-style .segment { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+.quick .btn-primary { background: #b52e46; border-color: #b52e46; }
+.quick-style { display: grid; gap: 8px; margin: 12px 0; }
+.settings-list .quick-style { padding: 16px; border-bottom: 1px solid var(--line); }
+.quick-style p, .quick-start p { margin-bottom: 0; }
+.quick-card .quick-kicker { color: var(--fg-muted); font-size: .85rem; }
+.quick-english { font-size: 1.4rem; font-weight: 600; line-height: 1.35; margin: 20px 0; }
+.quick-line { display: flex; align-items: center; gap: 8px; justify-content: space-between; flex-wrap: wrap; }
+.quick-line .target { flex: 1 1 7em; min-width: 0; font-size: 1.65rem; line-height: 1.95; }
+.quick-tip { margin-top: 14px; }
+.quick-compare { margin: 12px 0; border-top: 1px solid var(--line); padding: 8px 0; }
+.quick-compare summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
+.quick-compare .target { font-size: 1.25rem; }
+.quick-complete .quick-dots { margin-bottom: 16px; background: #21704e; }
+.quick-complete .quick-topics { margin-top: 14px; }
+@container app (max-width: 19em) {
+  .quick-home { padding: 12px; gap: 8px; }
+  .quick-mark { width: 32px; height: 32px; font-size: 1rem; }
+  .quick-topics .btn { flex-basis: 100%; }
+  .quick-style .segmented { grid-auto-flow: row; }
+  .quick-line .target { font-size: 1.35rem; }
+}
+
 .stat-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 4px 0 18px; }
 /* Four across need about 17em: at a big text size on a narrow phone, two rows of two. */
 @container app (max-width: 17em) {

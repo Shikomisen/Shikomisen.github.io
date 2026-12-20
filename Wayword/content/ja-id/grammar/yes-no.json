@@ -7,7 +7,7 @@
   "pattern": "Ini pedas? (語尾を上げる) · Apakah …? (かたい言い方) · Ada? — Ada. / Tidak ada.",
   "explanation": "文の最後を上げて言うだけで、はい・いいえの質問になります。日本語の「辛い？」と同じで、「か」にあたる言葉はいりません：Ini pedas?（これ、辛いですか）は Ini pedas（これは辛いです）と同じ言葉です。書き言葉やかたい場面では、文頭に apakah を付けます：Apakah ada pertanyaan?（質問はありますか）。答える時は ya だけで済ませず、質問の中心の言葉をくり返します：Ada air? — Ada. Bisa? — Bisa. 「いいえ」も、合う否定で答えます：Tidak ada、Bukan、sudah の質問なら Belum（まだ）。",
   "natural": "話し言葉のふつうの「はい」は iya。小さく ya, ya と言うと、日本語の「うん、うん」のように聞いている合図になります。質問の言葉をくり返すと、自然で感じよく聞こえます：Suka? — Suka!（好き？ — 好き！）",
-  "stiff": "日本人は何にでも ya と答えがちですが、ya や tidak だけの答えは外国人っぽく聞こえます。Ini kopi? への「いいえ」は Bukan、Sudah makan? には Belum（まだ）で、tidak とは言いません。分からないまま ya と言うと、そのまま「はい」と受け取られるので注意。apakah を会話で使うと、書類やニュースのように聞こえます。",
+  "stiff": "答える言葉は質問に合わせます。Ini kopi? — Bukan, ini teh.（これ、コーヒー？ — ううん、お茶だよ。）Sudah makan? — Belum.（もう食べた？ — まだ。）Apakah …? は改まった場面での質問によく使います。",
   "examples": [
     {
       "id": "gx-yes-no-1",

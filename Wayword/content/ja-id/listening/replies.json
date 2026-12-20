@@ -401,7 +401,7 @@
         "indonesian": "Terima kasih. Ada lift?",
         "japanese": "ありがとうございます。エレベーターはありますか？"
       },
-      "note": "インドネシアも日本と同じく、地上階が lantai satu（1階）です。lantai dua はその一つ上の2階です。",
+      "note": "lantai dua は2階です。建物によって地上階の表記が違うため、案内表示やエレベーターの 2 を確認しましょう。",
       "audio": "audio/id/listening/lr-25.mp3",
       "tags": [
         "ホテル"

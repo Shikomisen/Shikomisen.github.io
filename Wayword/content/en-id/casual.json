@@ -134,8 +134,7 @@
         "indonesian": "Saya juga.",
         "audio": "audio/id/casual/cas-08-polite.mp3"
       },
-      "registerNotes": "Aku is 'I' with friends, a partner, and family your age or younger; saya with everyone else.",
-      "pitfallNote": "Switching to aku with someone older can sound presumptuous. Wait until they use aku and kamu with you.",
+      "registerNotes": "A friend says Aku lapar (I’m hungry). To agree, just reply Aku juga (Me too). With a colleague you normally use saya with, say Saya juga.",
       "audio": "audio/id/casual/cas-08.mp3",
       "tags": [
         "casual",
@@ -152,8 +151,8 @@
         "indonesian": "Ibu mau minum apa?",
         "audio": "audio/id/casual/cas-09-polite.mp3"
       },
-      "registerNotes": "Kamu is 'you' for friends, a partner and children. For anyone older, Indonesians say Bapak, Ibu or the person's name instead; Anda is rare face to face.",
-      "pitfallNote": "Kamu to an older stranger sounds like talking down to them.",
+      "registerNotes": "Kamu can make the question feel personal with someone close. You can also just ask Mau minum apa?",
+      "pitfallNote": "A stranger might find kamu too familiar. If you usually address her as Bu, try Ibu mau minum apa?",
       "audio": "audio/id/casual/cas-09.mp3",
       "tags": [
         "casual",
@@ -234,13 +233,13 @@
       "id": "cas-14",
       "register": "casual",
       "indonesian": "Belum, bentar lagi.",
-      "english": "Not yet, nearly.",
+      "english": "Not yet. Just a little longer.",
       "polite": {
         "indonesian": "Belum, sebentar lagi.",
         "audio": "audio/id/casual/cas-14-polite.mp3"
       },
-      "registerNotes": "Bentar lagi (in a moment) is elastic, from a minute to half an hour.",
-      "pitfallNote": "The no to an udah question is belum (not yet), not nggak. Nggak sounds like it will never happen.",
+      "registerNotes": "You’re nearly ready. Reply to Udah siap belum? (Ready yet?) with Belum, bentar lagi.",
+      "pitfallNote": "Bentar is a short spoken form of sebentar (a moment).",
       "audio": "audio/id/casual/cas-14.mp3",
       "tags": [
         "casual",
@@ -309,8 +308,8 @@
         "indonesian": "Saya capek sekali.",
         "audio": "audio/id/casual/cas-18-polite.mp3"
       },
-      "registerNotes": "Banget after a word means very, the strongest and most casual way to say it. Capek is the everyday word for tired, physically or of something.",
-      "pitfallNote": "Banget goes after the word, never before: capek banget, not banget capek.",
+      "registerNotes": "Banget gives emphasis in casual conversation. After a long day, Capek banget! means “I’m exhausted!”",
+      "pitfallNote": "Put banget after the description. Try enak banget (so tasty) and jauh banget (really far).",
       "audio": "audio/id/casual/cas-18.mp3",
       "tags": [
         "casual",
@@ -395,7 +394,7 @@
         "indonesian": "Bapak tinggal di mana?",
         "audio": "audio/id/casual/cas-23-polite.mp3"
       },
-      "registerNotes": "Sih softens a question and makes it sound curious and chatty rather than like a form.",
+      "registerNotes": "Sih adds emphasis. With a light tone this can sound curious. For a neutral question, try Tinggal di mana?",
       "pitfallNote": "With a sharp tone, sih sounds irritated: Apa sih? means 'What now?'.",
       "audio": "audio/id/casual/cas-23.mp3",
       "tags": [
@@ -424,14 +423,14 @@
     {
       "id": "cas-25",
       "register": "casual",
-      "indonesian": "Ikut dong!",
-      "english": "Let me come too!",
+      "indonesian": "Aku ikut juga, dong!",
+      "english": "Can I come along too?",
       "polite": {
         "indonesian": "Boleh saya ikut?",
         "audio": "audio/id/casual/cas-25-polite.mp3"
       },
-      "registerNotes": "Dong adds friendly insistence to a request or suggestion. With elders, ask permission with boleh instead.",
-      "pitfallNote": "Keep dong for friends: in a request to someone older or senior, it sounds pushy.",
+      "registerNotes": "When friends are making plans, aku makes it clear you want to join them. Dong adds a friendly nudge.",
+      "pitfallNote": "Ikut, dong! can also be an invitation for the other person to come along.",
       "audio": "audio/id/casual/cas-25.mp3",
       "tags": [
         "casual",
@@ -459,13 +458,13 @@
     {
       "id": "cas-27",
       "register": "casual",
-      "indonesian": "Aku pesan ini aja, deh.",
+      "indonesian": "Aku pesen yang ini aja, deh.",
       "english": "I'll just have this one, then.",
       "polite": {
         "indonesian": "Saya pesan ini saja.",
         "audio": "audio/id/casual/cas-27-polite.mp3"
       },
-      "registerNotes": "Aja is the spoken saja (just). Deh marks a decision you've just come to, often after some dithering.",
+      "registerNotes": "Say this to a friend as you decide what to order. Pesen and aja are spoken forms of pesan and saja. Deh signals you’ve made up your mind.",
       "audio": "audio/id/casual/cas-27.mp3",
       "tags": [
         "casual",

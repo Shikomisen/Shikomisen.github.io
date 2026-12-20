@@ -5,9 +5,9 @@
   "gloss": "〜を…する（他動詞）",
   "title": "me- の動詞",
   "pattern": "me- + 語根 + 目的語: membeli tiket · 話し言葉では: beli tiket",
-  "explanation": "me- は「だれかが何かを〜する」動詞、つまり目的語をとる他動詞を作ります：membeli tiket（切符を買う）、membaca buku（本を読む）、memesan kamar（部屋を予約する）。名詞を動詞にすることもあります：rokok は「たばこ」、merokok は「たばこを吸う」。書き言葉、看板、ニュース、改まった話し方では me- を付けるので、書かれたインドネシア語は耳で聞く言葉より長く見えます。会話ではたいてい落ちます（Saya beli tiket kemarin、Cari apa?）。日本語でも話し言葉では「ご飯（を）食べた？」と助詞を落としても通じるように、文脈で意味がわかるので短い形で十分なのです。友達同士では ng- や ny- で始まる形もよく使います：mengambil → ngambil、mencari → nyari、menonton → nonton。",
-  "natural": "書くもの（ホテルへのメッセージ、メール、書類）と、役所の人などにていねいに話したい時は me- を付けます。店員さん、運転手さん、近所の人には語根だけで十分ていねいです：Saya mau beli dua（2つください）。",
-  "stiff": "短い会話文に me- を並べると、文章を読み上げているように聞こえます。切符売り場で Saya ingin membeli dua tiket は正しくても書き言葉的で、日本語で窓口に「切符を2枚購入したい」と言うような硬さです。実際は Beli dua tiket, ya。ng- や ny- の形はくだけた言い方なので、友達との会話だけにしましょう。",
+  "explanation": "me- が付いた動詞の例は membeli tiket（切符を買う）、membaca buku（本を読む）、memesan kamar（部屋を予約する）です。目的語を置かずに使う動詞もあります。merokok（たばこを吸う）は rokok（たばこ）からできた動詞です。",
+  "natural": "Saya sudah membeli tiket も Saya sudah beli tiket も「もう切符を買いました」。会話では短い形がよく使われます。友達同士では mengambil が ngambil、mencari が nyari、menonton が nonton になることもあります。",
+  "stiff": "窓口では Dua tiket ke Bandung, ya（バンドンまで2枚お願いします）で十分です。改まった予約メールなら Saya ingin memesan dua tiket ke Bandung と書けます。",
   "examples": [
     {
       "id": "gx-me-1",
@@ -44,7 +44,7 @@
           "beli"
         ],
         "note": "Beli も同じく正解で、口で言う時はむしろこちらがふつうです。membeli は書き言葉・改まった形です。",
-        "why": "Saya が切符を買う、つまり目的語をとる動作なので me- の動詞 membeli。"
+        "why": "買う人は saya です。切符を買うという動作を表す membeli が入ります。"
       },
       "audio": "audio/id/grammar/gx-me-1.mp3",
       "tags": [

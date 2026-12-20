@@ -95,8 +95,8 @@
       "id": "sml-08",
       "indonesian": "Mau ke mana?",
       "japanese": "どちらへ？",
-      "registerNotes": "近所の人やすれちがう人から、よく呼びかけをつけて言われます：Mau ke mana, Mbak?",
-      "cultureNote": "あいさつで、詮索ではありません。日本語の「お出かけですか？」と同じで、くわしく答える必要はなく、あいまいな返事で十分ていねいです。",
+      "registerNotes": "外出する時、近所の人に Mau ke mana, Mbak? と声をかけられることがあります。",
+      "cultureNote": "「お出かけですか？」という軽いあいさつのこともあります。Ke warung sebentar（ちょっとそこのお店まで）と短く返せます。",
       "audio": "audio/id/sml-08.mp3",
       "tags": [
         "世間話",
@@ -134,9 +134,9 @@
       "id": "sml-11",
       "indonesian": "Sudah makan?",
       "japanese": "ごはん、食べましたか？",
-      "registerNotes": "答えは Sudah（はい、もう）か Belum（まだです）。Sudah, terima kasih がいつでも無難です。",
-      "pitfallNote": "ya や tidak で答えないように。Sudah …? の質問には sudah と belum が「はい」と「いいえ」です。日本語の「もう食べた？」に「まだ」と答えるのと同じ感覚です。",
-      "cultureNote": "特に食事どきの親しいあいさつです。食事に誘っているのではなく、気づかいを表しています。",
+      "registerNotes": "食べたなら Sudah、まだなら Belum と返します。友達に「そっちは？」と聞き返すなら Kamu sendiri?。",
+      "pitfallNote": "友達同士では Udah makan? — Udah.（もう食べた？ — うん）もよく聞きます。",
+      "cultureNote": "気づかいのあいさつのことも、食事に誘うきっかけのこともあります。Makan bareng, yuk と続けば「一緒に食べようよ」という誘いです。",
       "audio": "audio/id/sml-11.mp3",
       "tags": [
         "世間話",

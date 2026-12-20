@@ -61,7 +61,7 @@
       "id": "fam-05",
       "indonesian": "Aduh, jangan repot-repot, Tante.",
       "japanese": "あら、どうぞお構いなく。",
-      "registerNotes": "お茶やお菓子、食事が出てきた時に。日本語の「お構いなく」と同じで、断りではなく礼儀です。相手はそのまま出してくれるので、お礼を言っていただきましょう。",
+      "registerNotes": "おもてなしの気づかいに対して「どうぞお構いなく」と言う時に。はっきり断りたい時は理由やお礼を添えて伝えます。",
       "audio": "audio/id/fam-05.mp3",
       "tags": [
         "家族",
@@ -111,8 +111,8 @@
       "id": "fam-09",
       "indonesian": "Sudah, Tante, terima kasih. Saya sudah kenyang.",
       "japanese": "もう十分です、ありがとうございます。お腹いっぱいです。",
-      "registerNotes": "ここの Sudah は「もう結構です」。Tambah lagi（もっとどうぞ）と何度も勧められるので、そのたびに笑顔でくり返しましょう。",
-      "pitfallNote": "Tidak, terima kasih だけだと、もてなす側には冷たく聞こえます。sudah kenyang（お腹いっぱい）なら、誰も反論できない理由になります。",
+      "registerNotes": "ここの sudah は「もう十分です」。さらに勧められたら Saya sudah kenyang（もうおなかいっぱいです）と伝えられます。",
+      "pitfallNote": "短く Sudah cukup, terima kasih（もう十分です、ありがとう）とも言えます。",
       "audio": "audio/id/fam-09.mp3",
       "tags": [
         "家族",
@@ -125,7 +125,7 @@
       "id": "fam-10",
       "indonesian": "Sedikit saja, Tante.",
       "japanese": "じゃあ、少しだけ。",
-      "registerNotes": "何度も勧められたら、3回目も断るより、少しだけよそってもらうほうが優しいことが多いです。",
+      "registerNotes": "少しだけおかわりしたい時に使います。ご飯なら Nasinya sedikit saja, ya（ご飯は少しだけお願いします）。",
       "audio": "audio/id/fam-10.mp3",
       "tags": [
         "家族",
@@ -137,8 +137,8 @@
       "id": "fam-11",
       "indonesian": "Kapan nikah?",
       "japanese": "で、結婚はいつ？",
-      "registerNotes": "Kapan punya anak?（子どもはいつ？）と並んでよく聞かれます。詮索ではなく、親しみからの質問です。",
-      "cultureNote": "親戚の集まり、特にレバラン（断食明けの大祭）の定番の質問です。お正月に親戚から聞かれるのと似ていますね。笑顔で軽く答えれば十分です。",
+      "registerNotes": "親戚などから聞かれることがある、くだけた質問です。nikah は menikah（結婚する）の会話での言い方です。",
+      "cultureNote": "個人的な質問です。時期を言いたくなければ Nanti kami kabari, ya（またお知らせしますね）と返せます。",
       "audio": "audio/id/fam-11.mp3",
       "tags": [
         "家族",
@@ -162,8 +162,8 @@
       "id": "fam-13",
       "indonesian": "Agamanya apa?",
       "japanese": "宗教は何ですか？",
-      "registerNotes": "パートナーの家族との最初の会話や、近所の人から聞かれることがあります。事実を簡単に答えれば十分です。",
-      "cultureNote": "日本では聞きにくい質問ですが、身分証に宗教が書かれるインドネシアでは失礼ではありません。パートナーの家族からの場合は結婚を意識していることが多く、異なる宗教同士の結婚は難しいので、どう答えるかパートナーと相談しておきましょう。",
+      "registerNotes": "信仰する宗教を聞く質問です。自分から聞く時は相手との関係に気を配りましょう。",
+      "cultureNote": "気軽に話す人もいれば、話したくない人もいます。話題を変えるなら Maaf, kita bahas yang lain saja, ya（すみません、ほかの話にしましょうか）と言えます。",
       "audio": "audio/id/fam-13.mp3",
       "tags": [
         "家族",

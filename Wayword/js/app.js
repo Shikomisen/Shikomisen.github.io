@@ -34,6 +34,7 @@ import { renderScenarioList, renderScenario } from './scenario.js';
 import { renderCharacterList, renderCharacterSet } from './characters.js';
 import { renderHome, renderPlannedCourse } from './home.js';
 import { runSession } from './study.js';
+import { quickStart, quickLinks, renderQuick, styleControl, inStyle, comparison } from './quick.js';
 import { renderMine, renderMineForm } from './mine.js';
 import { renderPaste, renderMessage, dictionaryCredit } from './paste.js';
 import { renderConnectors, renderLesson, renderPractice } from './connectors.js';
@@ -58,6 +59,7 @@ const routes = [
   [/^\/category\/([\w-]+)$/, deckScreen],
   [/^\/study\/([\w-]+)$/, studyDeck],
   [/^\/review$/, review],
+  [/^\/quick(?:\/(together|work|reading))?$/, renderQuick],
   [/^\/mine$/, (root) => renderMine(root)],
   [/^\/mine\/new$/, (root) => renderMineForm(root, null)],
   // Order matters: /mine/paste must match before /mine/:id.
@@ -151,7 +153,10 @@ async function router() {
   }
 
   // The placement quiz gates each course on its first visit (README §7.4).
-  if (!started) {
+  // A single practice line is available before placement. It does not enrol
+  // the learner or seed flashcards. Leaving it returns to the picker.
+  const preview = !started && features.quick && /^\/quick(?:\/(together|work|reading))?$/.test(sub);
+  if (!started && !preview) {
     const root = newPage();
     document.body.classList.add('onboarding');
     return renderPlacement(root, {
@@ -162,13 +167,14 @@ async function router() {
       },
     });
   }
-  document.body.classList.remove('onboarding');
+  document.body.classList.toggle('onboarding', preview);
 
   for (const [pattern, handler] of routes) {
     const match = sub.match(pattern);
     if (!match) continue;
     // Sections a course doesn't have (Characters for English) are not routable.
     if (/^\/characters/.test(sub) && !features.characters) break;
+    if (/^\/quick/.test(sub) && !features.quick) break;
     if (/^\/connectors/.test(sub) && !features.lessons) break;
     if (/^\/listening/.test(sub) && !features.listening) break;
     if (/^\/translate/.test(sub) && !features.translator) break;
@@ -353,7 +359,7 @@ function highlightNav(path) {
   tabs.forEach((a) => {
     const target = a.dataset.path;
     const owns = target === '/'
-      ? path === '/'
+      ? path === '/' || path.startsWith('/quick')
       : path === target || path.startsWith(`${target}/`) ||
         (target === '/browse' && learnOwns.test(path)) ||
         (target === '/scenarios' && /^\/scenario\//.test(path));
@@ -380,7 +386,7 @@ async function today(root) {
   const { categories, decks, features, byCategory } = content;
 
   const q = await deck.queue();
-  const allDecks = [...decks, ...categories, ...content.lessons, byCategory.get(USER_DECK)].filter(Boolean);
+  const allDecks = [...decks, ...categories, ...content.quickDecks, ...content.lessons, byCategory.get(USER_DECK)].filter(Boolean);
   const active = allDecks.filter((d) => s.activeCategories.includes(d.id));
   // With levels, the level row's next step does what the word-deck nudge did.
   const level = features.levels ? await deck.levelState() : null;
@@ -388,12 +394,13 @@ async function today(root) {
 
   root.append(
     el('div', { class: 'screen' },
-      header(t('today.title'), dueLine(q.length, summary)),
+      header(t('today.title'), features.quick ? null : dueLine(q.length, summary)),
+      features.quick ? await quickStart(content, s) : null,
 
       el('div', { class: 'stat-row' },
         stat(summary.due, t('stat.due')),
         stat(Math.min(summary.new, s.newPerDay), t('stat.new')),
-        stat(stats.reviews, t('stat.doneToday')),
+        stat(stats.reviews, features.quick ? 'cards reviewed' : t('stat.doneToday')),
         stat(streakDays, t('stat.streak'))),
 
       q.length
@@ -692,6 +699,7 @@ async function learn(root) {
   root.append(
     el('div', { class: 'screen' },
       header(t('browse.title'), t('browse.lede')),
+      content.features.quick ? quickLinks(content) : null,
       shown ? levelHead(content, shown, mine, () => router()) : null,
       section(t('learn.words'), words.map((d) => browseRow(d, s)), 'kind-title'),
       section(t('learn.sentences'), sentences.map((d) => browseRow(d, s)), 'kind-title'),
@@ -786,6 +794,7 @@ async function deckScreen(root, id) {
     el('div', { class: 'screen' },
       el('a', { class: 'back-link', href: link('/browse') }, t('category.back')),
       header(`${d.icon || ''} ${d.title}`, d.description),
+      d.items.some(x => x.kansai) ? styleControl(s, router) : null,
 
       scenarios.length
         ? el('div', { class: 'card-list scenario-teaser' },
@@ -825,10 +834,12 @@ async function deckScreen(root, id) {
 }
 
 function itemCard(item, s, content) {
+  item = inStyle(item, s);
   return el('article', { class: `phrase-card item-${item.kind}`, dataset: { item: item.id } },
     el('div', { class: 'phrase-main' },
       phraseBlock(item, s),
       audioButton(item, playItem)),
+    comparison(item, s),
     politeBlock(item, s, playItem),
     item.kind === 'sentence' ? wordLinks(item, content) : null,
     item.kind === 'word' ? sentenceLinks(item, content) : null,
@@ -927,6 +938,7 @@ async function settings(root, focus = null) {
         el('div', { class: 'setting' },
           el('span', {}, el('strong', {}, t('settings.language')), el('span', { class: 'muted small' }, pair)),
           el('a', { class: 'btn btn-small', href: '#/' }, t('settings.changeLanguage'))),
+        features.kansai ? styleControl(s, router) : null,
         features.ruby
           ? aidModeSetting(s, 'furiganaMode', deck.FURIGANA_MODES,
               features.aids.ruby?.label || 'Furigana', t('settings.furiganaModeHelp'), 'furigana-mode')

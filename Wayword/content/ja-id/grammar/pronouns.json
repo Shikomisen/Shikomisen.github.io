@@ -5,9 +5,9 @@
   "gloss": "私、あなた、彼・彼女、私たち、彼ら",
   "title": "saya, kamu, dia… — 代名詞",
   "pattern": "saya / aku · Bapak / Ibu / kamu · dia · kami / kita · mereka",
-  "explanation": "saya はていねいな「私」で、よく知らない人にはこちら。aku はくだけた「僕・あたし」で、友達や恋人、子どもに使います。「あなた」は、友達や年下なら kamu。年上の人や知らない人には、男性なら Bapak（Pak）、女性なら Ibu（Bu）と呼ぶか、名前を使います：Bapak mau ke mana?（どちらへお出かけですか）。日本語で「あなた」より「田中さん」と言うのに似ています。dia は「彼」にも「彼女」にもなり、mereka は「彼ら」。「私たち」は2つあり、kita は話している相手を含み、kami は含みません。",
-  "natural": "saya はまちがいになることがないので、迷ったら saya。Bapak と Ibu はお年寄りだけでなく、少し年上の人や、店員・運転手・役所の人などにも使います。kita は相手も仲間に入れる、親しみのある「私たち」です：Kita makan di mana?（どこで食べようか）。日本語と同じく、分かりきった主語は会話でよく省かれますが、だれのことか分からなくなる時は saya や dia を入れましょう。",
-  "stiff": "年上の人や知らない人に kamu を使うと失礼に聞こえます。Anda はていねいですが、面と向かって使うとかたく、看板・書類・広告の「あなた」です。日本語の「あなた」が会話であまり使われないのと似ています。組み合わせも守りましょう：aku なら kamu、saya なら Bapak・Ibu。",
+  "explanation": "初対面なら「私」は saya が使いやすいです。親しい友達や恋人同士では aku と kamu もよく使います。dia は「彼」にも「彼女」にもなり、mereka は「あの人たち」です。「私たち」は聞き手を含めるなら kita、含めないなら kami です。",
+  "natural": "友達には Kita makan di mana?（どこで食べようか？）、店員さんには Kami berdua（2人です）。飲み物をすすめる時、相手が分かれば Mau minum apa?（何を飲む？）だけでも自然です。",
+  "stiff": "初対面で kamu と呼ぶと、なれなれしく感じる人もいます。Bapak や Ibu、相手の名前を使うか、呼びかけを省けます。Anda は書類や案内でよく見かけます。家庭や地域、職場によって呼び方が違うので、相手の自己紹介を手がかりにしましょう。",
   "examples": [
     {
       "id": "gx-pronouns-1",
@@ -36,7 +36,7 @@
           "Kamu",
           "Anda"
         ],
-        "why": "年上の男性には Bapak がていねいな「あなた」。kamu はなれなれしく、Anda はかたすぎます。"
+        "why": "「どちらへお出かけですか」と男性にていねいに聞く場面です。ここでは Bapak が合います。"
       },
       "audio": "audio/id/grammar/gx-pronouns-1.mp3",
       "tags": [
@@ -48,7 +48,7 @@
     {
       "id": "gx-pronouns-2",
       "indonesian": "Kita makan di mana?",
-      "japanese": "どこで食べようか。",
+      "japanese": "一緒にどこで食べようか？",
       "chunks": [
         {
           "t": "Kita ",
@@ -84,7 +84,7 @@
     {
       "id": "gx-pronouns-3",
       "indonesian": "Ini anak kami.",
-      "japanese": "うちの息子です。",
+      "japanese": "うちの子です。（近所の人に紹介する時）",
       "chunks": [
         {
           "t": "Ini ",
@@ -108,7 +108,7 @@
           "kita",
           "mereka"
         ],
-        "why": "相手はこの子の親ではないので、相手を含まない kami。日本語の「うちの」に近い感覚です。"
+        "why": "近所の人は「私たち」に入らないので kami を使います。anak は息子にも娘にも使えます。"
       },
       "audio": "audio/id/grammar/gx-pronouns-3.mp3",
       "tags": [
@@ -148,7 +148,7 @@
           "Anda",
           "dia"
         ],
-        "why": "aku と kamu は友達同士のペア。Anda は aku と合わず、dia は「彼・彼女」です。"
+        "why": "親しい友達へのメッセージなので、くだけた呼び方の kamu が合います。"
       },
       "audio": "audio/id/grammar/gx-pronouns-4.mp3",
       "tags": [

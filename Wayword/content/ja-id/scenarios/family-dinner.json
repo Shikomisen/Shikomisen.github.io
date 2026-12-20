@@ -53,9 +53,10 @@
           "next": "n3"
         },
         {
-          "phraseId": "gre-17",
           "quality": "awkward",
-          "feedback": "間違いではありませんが、Anda は商談のような改まった響きです。家族には呼び名を使って Senang bisa bertemu dengan Om. と言いましょう。",
+          "indonesian": "Senang bertemu dengan Anda.",
+          "japanese": "お会いできてうれしいです。",
+          "feedback": "家庭で Anda と呼ぶと、よそよそしく聞こえることがあります。お父さんの呼び方はデウィに確認しましょう。Om でよければ Senang bisa bertemu dengan Om. と言えます。",
           "next": "n3"
         }
       ]
@@ -69,7 +70,7 @@
         {
           "phraseId": "fam-05",
           "quality": "good",
-          "feedback": "相手が手間をかけてくれた時の決まり文句で、「どうぞお構いなく」にあたります。断りではないので、料理はそのまま出てきます。お礼を言っていただきましょう。",
+          "feedback": "Jangan repot-repot は手間をかけてくれた相手を気づかう一言です。Terima kasih, Tante と感謝を伝えられます。",
           "next": "n4"
         },
         {
@@ -80,10 +81,10 @@
           "next": "n4"
         },
         {
-          "quality": "wrong",
+          "quality": "awkward",
           "indonesian": "Tidak usah, Tante. Saya belum lapar.",
           "japanese": "いえ、結構です。まだおなかがすいていないので。",
-          "feedback": "朝から作ってくれた料理を断ると、相手を傷つけます。日本式の遠慮のつもりでも、ここでは本気の断りに聞こえます。jangan repot-repot と言ったら、席について食べましょう。",
+          "feedback": "断ることもできます。もう料理が出ているので、最初にお礼を言うとやわらかくなります。Terima kasih, Tante. Saya belum lapar.（ありがとう、まだおなかがすいていません。）",
           "next": "n4"
         }
       ]
@@ -97,20 +98,20 @@
         {
           "phraseId": "fam-09",
           "quality": "good",
-          "feedback": "お礼、sudah（もう十分です）、それに誰も反論できない理由がそろっています。最初の断りは遠慮と受け取られるので、また勧められるのがふつうです。もう一度、笑顔で同じように答えましょう。",
+          "feedback": "お礼と、もうおなかいっぱいだということが伝わります。ここの sudah は「もう十分です」です。",
           "next": "n5"
         },
         {
           "phraseId": "fam-10",
           "quality": "good",
-          "feedback": "少しおかわりすると、作った人は喜びます。二度断るより、そのほうが優しいことも多いです。",
+          "feedback": "Sedikit saja は「ほんの少しだけ」とおかわりをお願いする言い方です。",
           "next": "n5"
         },
         {
-          "quality": "wrong",
+          "quality": "awkward",
           "indonesian": "Tidak mau, Tante.",
           "japanese": "いらない。",
-          "feedback": "Tidak mau は子どもの「いらない」のような断り方です。お礼と理由を添えて Sudah, Tante, terima kasih. Saya sudah kenyang. と言いましょう。",
+          "feedback": "意味は伝わりますが、ぶっきらぼうに聞こえることがあります。やわらかく断るなら Sudah cukup, Tante. Terima kasih.（もう十分です、ありがとう。）",
           "next": "n5"
         }
       ]
@@ -160,14 +161,14 @@
           "quality": "awkward",
           "indonesian": "Saya tidak tahu, Tante.",
           "japanese": "わかりません。",
-          "feedback": "そっけなく、デウィとのことを真剣に考えていないようにも聞こえます。軽く Doakan saja, ya, Tante. と返しましょう。",
+          "feedback": "二人でまだ決めていないなら、Belum kami tentukan, Tante（まだ決めていません）と伝えると、日付を言えない理由が分かります。",
           "next": "n7"
         },
         {
-          "quality": "wrong",
-          "indonesian": "Maaf, itu urusan pribadi.",
-          "japanese": "すみません、それはプライベートなことなので。",
-          "feedback": "言葉はていねいでも、相手を締め出してしまいます。Kapan nikah? は親戚の集まりで必ず出る、親しみからの質問です。壁を作らず、軽く返しましょう。",
+          "quality": "good",
+          "indonesian": "Nanti kami kabari, ya, Tante.",
+          "japanese": "またお知らせしますね。",
+          "feedback": "時期を言わずにやわらかく答えています。ここでの kami はあなたとデウィの二人です。",
           "next": "n7"
         }
       ]
@@ -202,7 +203,7 @@
     "end": {
       "speaker": "narration",
       "indonesian": "",
-      "japanese": "いい第一印象を残せました。「あなた」の代わりに Om と Tante（または Bapak と Ibu）、料理が出てきたら jangan repot-repot、何度も勧められたらお礼を添えて sudah kenyang、結婚の質問には軽く Doakan saja、帰る時は一人ひとりに pamit。遠慮しすぎず、謝るより感謝を伝えましょう。",
+      "japanese": "デウィの両親へのあいさつが終わりました。帰る時はお礼を言って Saya pamit dulu。個人的な質問に今は答えたくない時は、Nanti kami kabari, ya（またお知らせしますね）と返せます。",
       "end": true,
       "options": []
     }

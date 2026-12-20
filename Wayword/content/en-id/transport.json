@@ -59,9 +59,9 @@
     },
     {
       "id": "tra-05",
-      "indonesian": "Saya tunggu di depan pintu masuk, ya.",
-      "english": "I'm waiting in front of the entrance.",
-      "registerNotes": "Drivers often ring or message to find you: Posisinya di mana? (Where are you?). Give a landmark with di depan (in front of) or di sebelah (next to).",
+      "indonesian": "Saya tunggu di pintu masuk, ya, Pak.",
+      "english": "I’ll wait by the entrance. (to a driver you call Pak)",
+      "registerNotes": "A driver may text Posisinya di mana? (Where are you?). If you’re already there, reply Saya sudah di pintu masuk (I’m at the entrance now).",
       "audio": "audio/id/tra-05.mp3",
       "tags": [
         "transport",
@@ -72,9 +72,8 @@
     {
       "id": "tra-06",
       "indonesian": "Kiri, Pak!",
-      "english": "Stop here, please.",
-      "registerNotes": "How you ask to get off an angkot (minibus) or a local bus. Kiri means left: pull over to the kerb, as Indonesia drives on the left.",
-      "cultureNote": "On an angkot you pay the driver as you get off, so have small notes ready.",
+      "english": "I’d like to get off here! (on an angkot)",
+      "registerNotes": "On an angkot, Kiri, Pak! asks the driver to pull over on the left. In a taxi, use Berhenti di sini saja, Pak (Please stop here).",
       "audio": "audio/id/tra-06.mp3",
       "tags": [
         "transport",

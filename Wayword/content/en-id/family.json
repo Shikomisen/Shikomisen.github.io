@@ -61,7 +61,7 @@
       "id": "fam-05",
       "indonesian": "Aduh, jangan repot-repot, Tante.",
       "english": "Oh, please don't go to any trouble.",
-      "registerNotes": "Said when tea, snacks or a meal appear. It's politeness, not a refusal: the host carries on anyway, and you then accept with thanks.",
+      "registerNotes": "Use this to acknowledge the effort your host is making. If you would actually like to decline, add a reason or a clear “no thanks”.",
       "audio": "audio/id/fam-05.mp3",
       "tags": [
         "family",
@@ -111,8 +111,8 @@
       "id": "fam-09",
       "indonesian": "Sudah, Tante, terima kasih. Saya sudah kenyang.",
       "english": "I'm fine, thank you. I'm full.",
-      "registerNotes": "Sudah here is 'that's enough'. Expect to be urged more than once (Tambah lagi, have some more), and repeat it warmly each time.",
-      "pitfallNote": "A plain Tidak, terima kasih sounds cold to a host; sudah kenyang gives a reason nobody can argue with.",
+      "registerNotes": "Sudah here means “that’s enough”. Saya sudah kenyang (I’m full) makes your answer clear if the host offers more.",
+      "pitfallNote": "A shorter reply is Sudah cukup, terima kasih (That’s plenty, thank you).",
       "audio": "audio/id/fam-09.mp3",
       "tags": [
         "family",
@@ -125,7 +125,7 @@
       "id": "fam-10",
       "indonesian": "Sedikit saja, Tante.",
       "english": "Just a little, please.",
-      "registerNotes": "When the host keeps insisting, accepting a small extra spoonful is often kinder than refusing a third time.",
+      "registerNotes": "If you’d like a little more, say Sedikit saja (Just a little). For a little more rice, try Nasinya sedikit saja, ya.",
       "audio": "audio/id/fam-10.mp3",
       "tags": [
         "family",
@@ -137,8 +137,8 @@
       "id": "fam-11",
       "indonesian": "Kapan nikah?",
       "english": "So when are you getting married?",
-      "registerNotes": "You'll hear it, along with Kapan punya anak? (When are you having children?), as friendly interest rather than prying.",
-      "cultureNote": "It's the stock question at family gatherings, Lebaran especially, and a smile and a light answer are all it needs.",
+      "registerNotes": "An informal question you may hear from relatives. Nikah is a conversational form of menikah (to get married).",
+      "cultureNote": "It can feel personal. If you prefer to keep the timing private, try Nanti kami kabari, ya (We’ll let you know).",
       "audio": "audio/id/fam-11.mp3",
       "tags": [
         "family",
@@ -162,8 +162,8 @@
       "id": "fam-13",
       "indonesian": "Agamanya apa?",
       "english": "What's your religion?",
-      "registerNotes": "You may hear it in the first conversations with a partner’s family, or from a neighbour. A simple factual answer is enough.",
-      "cultureNote": "A normal question in Indonesia, where religion is on the ID card, not a rude one. From a partner's family it often has marriage in mind, since marrying across religions is difficult there, so agree with your partner how to answer.",
+      "registerNotes": "A question you may hear about religious affiliation. Consider how well you know someone before asking it.",
+      "cultureNote": "Some people are happy to share, while others prefer privacy. To change the subject gently, try Maaf, kita bahas yang lain saja, ya (Sorry, let’s talk about something else).",
       "audio": "audio/id/fam-13.mp3",
       "tags": [
         "family",

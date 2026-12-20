@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 1,
+  "topics": {
+    "together": "Everyday conversation",
+    "work": "At work",
+    "reading": "Signs & messages"
+  },
+  "items": [
+    {
+      "id": "quick-call-now",
+      "topic": "together",
+      "english": "Is it OK if I call you now?",
+      "japanese": "今、電話してもいい？",
+      "furigana": "{今|いま}、{電話|でんわ}してもいい？",
+      "audio": "audio/ja/daily/call-now.mp3",
+      "kansai": {
+        "japanese": "今、電話してもええ？",
+        "furigana": "{今|いま}、{電話|でんわ}してもええ？",
+        "audio": "audio/ja/daily/call-now-kansai.mp3",
+        "difference": "Here ええ means いい, so してもええ？ asks for permission."
+      },
+      "note": "Text this first so the other person can suggest a better time."
+    },
+    {
+      "id": "quick-hear-your-voice",
+      "topic": "together",
+      "english": "I just want to hear your voice.",
+      "japanese": "ちょっと声が聞きたいんだ。",
+      "furigana": "ちょっと{声|こえ}が{聞|き}きたいんだ。",
+      "audio": "audio/ja/daily/hear-your-voice.mp3",
+      "kansai": {
+        "japanese": "ちょっと声が聞きたいねん。",
+        "furigana": "ちょっと{声|こえ}が{聞|き}きたいねん。",
+        "audio": "audio/ja/daily/hear-your-voice-kansai.mp3",
+        "difference": "The ending ねん gives the reason for calling, much like んだ."
+      },
+      "note": "A warm way to explain why you want to call. The person on the other end is clear from context."
+    },
+    {
+      "id": "quick-how-was-work",
+      "topic": "together",
+      "english": "How was work today?",
+      "japanese": "今日、仕事どうだった？",
+      "furigana": "{今日|きょう}、{仕事|しごと}どうだった？",
+      "audio": "audio/ja/daily/how-was-work.mp3",
+      "kansai": {
+        "japanese": "今日、仕事どうやった？",
+        "furigana": "{今日|きょう}、{仕事|しごと}どうやった？",
+        "audio": "audio/ja/daily/how-was-work-kansai.mp3",
+        "difference": "The past ending だった becomes やった here. Ask with a gentle rise."
+      },
+      "note": "Try this after work, then pause to let the other person tell the story."
+    },
+    {
+      "id": "quick-tough-day",
+      "topic": "together",
+      "english": "That must have been tough.",
+      "japanese": "それは大変だったね。",
+      "furigana": "それは{大変|たいへん}だったね。",
+      "audio": "audio/ja/daily/tough-day.mp3",
+      "kansai": {
+        "japanese": "それは大変やったな。",
+        "furigana": "それは{大変|たいへん}やったな。",
+        "audio": "audio/ja/daily/tough-day-kansai.mp3",
+        "difference": "やった gives the past sense. A gentle な shares the feeling, like ね."
+      },
+      "note": "Acknowledge a difficult day before offering advice."
+    },
+    {
+      "id": "quick-offer-help",
+      "topic": "together",
+      "english": "Is there anything I can do?",
+      "japanese": "何かできることある？",
+      "furigana": "{何|なに}かできることある？",
+      "audio": "audio/ja/daily/offer-help.mp3",
+      "note": "Use this after hearing what happened. Give them room to say they just wanted to talk."
+    },
+    {
+      "id": "quick-take-it-easy",
+      "topic": "together",
+      "english": "Don’t push yourself, OK?",
+      "japanese": "無理しないでね。",
+      "furigana": "{無理|むり}しないでね。",
+      "audio": "audio/ja/daily/take-it-easy.mp3",
+      "kansai": {
+        "japanese": "無理せんといてな。",
+        "furigana": "{無理|むり}せんといてな。",
+        "audio": "audio/ja/daily/take-it-easy-kansai.mp3",
+        "difference": "せんといて is a casual way to ask someone to avoid doing something. The な softens it here."
+      },
+      "note": "Say it gently when someone is trying to do too much."
+    },
+    {
+      "id": "quick-reply-later",
+      "topic": "together",
+      "english": "It’s fine to reply later.",
+      "japanese": "返事、あとでいいよ。",
+      "furigana": "{返事|へんじ}、あとでいいよ。",
+      "audio": "audio/ja/daily/reply-later.mp3",
+      "kansai": {
+        "japanese": "返事、あとでええで。",
+        "furigana": "{返事|へんじ}、あとでええで。",
+        "audio": "audio/ja/daily/reply-later-kansai.mp3",
+        "difference": "ええ means ‘fine’ here. Ending in で lets the other person know it’s OK."
+      },
+      "note": "Add this to a message when the other person is busy."
+    },
+    {
+      "id": "quick-next-day-off",
+      "topic": "together",
+      "english": "When’s your next day off?",
+      "japanese": "次の休み、いつなの？",
+      "furigana": "{次|つぎ}の{休|やす}み、いつなの？",
+      "audio": "audio/ja/daily/next-day-off.mp3",
+      "kansai": {
+        "japanese": "次の休み、いつなん？",
+        "furigana": "{次|つぎ}の{休|やす}み、いつなん？",
+        "audio": "audio/ja/daily/next-day-off-kansai.mp3",
+        "difference": "The question ending なの？ shortens to なん？ here."
+      },
+      "note": "Use this when working out when you can both meet."
+    },
+    {
+      "id": "quick-finish-time",
+      "topic": "together",
+      "english": "What time do you finish today?",
+      "japanese": "今日、何時に終わるの？",
+      "furigana": "{今日|きょう}、{何時|なんじ}に{終|お}わるの？",
+      "audio": "audio/ja/daily/finish-time.mp3",
+      "kansai": {
+        "japanese": "今日、何時に終わるん？",
+        "furigana": "{今日|きょう}、{何時|なんじ}に{終|お}わるん？",
+        "audio": "audio/ja/daily/finish-time-kansai.mp3",
+        "difference": "The final ん？ does the work of の？ in this question."
+      },
+      "note": "Use this when you both know you mean work or class."
+    },
+    {
+      "id": "quick-dinner-together",
+      "topic": "together",
+      "english": "Want to have dinner together tonight?",
+      "japanese": "今日、一緒に晩ご飯食べない？",
+      "furigana": "{今日|きょう}、{一緒|いっしょ}に{晩|ばん}ご{飯|はん}{食|た}べない？",
+      "audio": "audio/ja/daily/dinner-together.mp3",
+      "kansai": {
+        "japanese": "今日、一緒に晩ご飯食べへん？",
+        "furigana": "{今日|きょう}、{一緒|いっしょ}に{晩|ばん}ご{飯|はん}{食|た}べへん？",
+        "audio": "audio/ja/daily/dinner-together-kansai.mp3",
+        "difference": "Listen for へん？ in place of ない？ when someone invites you out."
+      },
+      "note": "A negative question can be a friendly invitation. Listen for the rise at the end."
+    },
+    {
+      "id": "quick-agree-place",
+      "topic": "together",
+      "english": "Sounds good! Let’s go with that place.",
+      "japanese": "いいね！そこにしよう。",
+      "furigana": "いいね！そこにしよう。",
+      "audio": "audio/ja/daily/agree-place.mp3",
+      "kansai": {
+        "japanese": "ええやん！そこにしよ。",
+        "furigana": "ええやん！そこにしよ。",
+        "audio": "audio/ja/daily/agree-place-kansai.mp3",
+        "difference": "ええやん is an enthusiastic reaction to the suggestion. しよ is a casual shortening of しよう."
+      },
+      "note": "Use this when someone suggests a restaurant or a meeting spot."
+    },
+    {
+      "id": "quick-few-minutes-late",
+      "topic": "together",
+      "english": "Sorry, it looks like I’ll be a little late.",
+      "japanese": "ごめん、ちょっと遅れそう。",
+      "furigana": "ごめん、ちょっと{遅|おく}れそう。",
+      "audio": "audio/ja/daily/few-minutes-late.mp3",
+      "note": "Send this when you see a delay coming. Add an arrival time once you know it."
+    },
+    {
+      "id": "quick-gate-meet",
+      "topic": "together",
+      "english": "I’m in front of the ticket gates.",
+      "japanese": "改札の前にいるよ。",
+      "furigana": "{改札|かいさつ}の{前|まえ}にいるよ。",
+      "audio": "audio/ja/daily/gate-meet.mp3",
+      "kansai": {
+        "japanese": "改札の前におるで。",
+        "furigana": "{改札|かいさつ}の{前|まえ}におるで。",
+        "audio": "audio/ja/daily/gate-meet-kansai.mp3",
+        "difference": "おる can mean いる in casual Kansai speech. Some speakers find it blunt, so follow your partner’s lead."
+      },
+      "note": "If the station has several gates, use the name on the sign instead of just ‘ticket gates’."
+    },
+    {
+      "id": "quick-text-when-home",
+      "topic": "together",
+      "english": "Let me know when you get home.",
+      "japanese": "家に着いたら連絡してね。",
+      "furigana": "{家|いえ}に{着|つ}いたら{連絡|れんらく}してね。",
+      "audio": "audio/ja/daily/text-when-home.mp3",
+      "kansai": {
+        "japanese": "家に着いたら連絡してな。",
+        "furigana": "{家|いえ}に{着|つ}いたら{連絡|れんらく}してな。",
+        "audio": "audio/ja/daily/text-when-home-kansai.mp3",
+        "difference": "A soft してな is a friendly request, much like してね."
+      },
+      "note": "The part ending in たら tells them when to get in touch. A short text is enough."
+    },
+    {
+      "id": "quick-not-caught",
+      "topic": "together",
+      "english": "I didn’t quite catch the last bit.",
+      "japanese": "最後のところ、ちょっと聞き取れなかった。",
+      "furigana": "{最後|さいご}のところ、ちょっと{聞|き}き{取|と}れなかった。",
+      "audio": "audio/ja/daily/not-caught.mp3",
+      "kansai": {
+        "japanese": "最後のとこ、ちょっと聞き取れへんかった。",
+        "furigana": "{最後|さいご}のとこ、ちょっと{聞|き}き{取|と}れへんかった。",
+        "audio": "audio/ja/daily/not-caught-kansai.mp3",
+        "difference": "へんかった marks a past negative. とこ is a casual shortening of ところ."
+      },
+      "note": "Use this when the words went by too fast or the call cut out."
+    },
+    {
+      "id": "quick-say-that-again",
+      "topic": "together",
+      "english": "Could you say that bit again?",
+      "japanese": "今のところ、もう一回言ってくれない？",
+      "furigana": "{今|いま}のところ、もう{一回|いっかい}{言|い}ってくれない？",
+      "audio": "audio/ja/daily/say-that-again.mp3",
+      "kansai": {
+        "japanese": "今のとこ、もう一回言ってくれへん？",
+        "furigana": "{今|いま}のとこ、もう{一回|いっかい}{言|い}ってくれへん？",
+        "audio": "audio/ja/daily/say-that-again-kansai.mp3",
+        "difference": "To ask a favour, てくれない？ becomes てくれへん？ Keep the tone light."
+      },
+      "note": "Point to the exact part you missed to keep the conversation moving."
+    },
+    {
+      "id": "quick-give-me-a-sec",
+      "topic": "together",
+      "english": "Give me a second. I’m thinking how to say it in Japanese.",
+      "japanese": "ちょっと待って。日本語でなんて言うか考えてる。",
+      "furigana": "ちょっと{待|ま}って。{日本語|にほんご}でなんて{言|い}うか{考|かんが}えてる。",
+      "audio": "audio/ja/daily/give-me-a-sec.mp3",
+      "note": "Use the first sentence to buy time. The second explains the pause."
+    },
+    {
+      "id": "quick-did-i-say-it-right",
+      "topic": "together",
+      "english": "Did I say that right?",
+      "japanese": "今の言い方で合ってる？",
+      "furigana": "{今|いま}の{言|い}い{方|かた}で{合|あ}ってる？",
+      "audio": "audio/ja/daily/did-i-say-it-right.mp3",
+      "note": "Ask just after trying a new phrase. This checks the wording you chose."
+    },
+    {
+      "id": "quick-low-energy",
+      "topic": "together",
+      "english": "I’m a bit tired. Would tomorrow be OK?",
+      "japanese": "ちょっと疲れてて。明日でもいい？",
+      "furigana": "ちょっと{疲|つか}れてて。{明日|あした}でもいい？",
+      "audio": "audio/ja/daily/low-energy.mp3",
+      "kansai": {
+        "japanese": "ちょっと疲れてて。明日でもええ？",
+        "furigana": "ちょっと{疲|つか}れてて。{明日|あした}でもええ？",
+        "audio": "audio/ja/daily/low-energy-kansai.mp3",
+        "difference": "でもええ？ checks whether the alternative works for them."
+      },
+      "note": "Try this to reschedule a call. The first half gives a reason without a long explanation."
+    },
+    {
+      "id": "quick-talking-helped",
+      "topic": "together",
+      "english": "I’m glad we got to talk.",
+      "japanese": "話せてよかったよ。",
+      "furigana": "{話|はな}せてよかったよ。",
+      "audio": "audio/ja/daily/talking-helped.mp3",
+      "kansai": {
+        "japanese": "話せてよかったわ。",
+        "furigana": "{話|はな}せてよかったわ。",
+        "audio": "audio/ja/daily/talking-helped-kansai.mp3",
+        "difference": "The final わ gives a personal reaction. People of different genders use it in Kansai."
+      },
+      "note": "Use this at the end of a call, especially after a difficult conversation."
+    },
+    {
+      "id": "quick-soon-again",
+      "topic": "together",
+      "english": "I want to see you soon.",
+      "japanese": "早く会いたいな。",
+      "furigana": "{早|はや}く{会|あ}いたいな。",
+      "audio": "audio/ja/daily/soon-again.mp3",
+      "kansai": {
+        "japanese": "はよ会いたいな。",
+        "furigana": "はよ{会|あ}いたいな。",
+        "audio": "audio/ja/daily/soon-again-kansai.mp3",
+        "difference": "はよ is a conversational form of はやく. Here it expresses eagerness to meet."
+      },
+      "note": "A warm text when you miss someone. Stretch the final な a little to sound wistful."
+    },
+    {
+      "id": "quick-time-with-you",
+      "topic": "together",
+      "english": "I really love spending time with you.",
+      "japanese": "一緒にいる時間が本当に好き。",
+      "furigana": "{一緒|いっしょ}にいる{時間|じかん}が{本当|ほんとう}に{好|す}き。",
+      "audio": "audio/ja/daily/time-with-you.mp3",
+      "kansai": {
+        "japanese": "一緒にいる時間、ほんまに好きやねん。",
+        "furigana": "{一緒|いっしょ}にいる{時間|じかん}、ほんまに{好|す}きやねん。",
+        "audio": "audio/ja/daily/time-with-you-kansai.mp3",
+        "difference": "ほんまに means ‘really’. After すき, the ending やねん puts your feeling into words."
+      },
+      "note": "Say this after a simple day together. You can leave out the word for ‘you’."
+    },
+    {
+      "id": "quick-thanks-for-listening",
+      "topic": "together",
+      "english": "Thanks for always listening to me.",
+      "japanese": "いつも話を聞いてくれてありがとう。",
+      "furigana": "いつも{話|はなし}を{聞|き}いてくれてありがとう。",
+      "audio": "audio/ja/daily/thanks-for-listening.mp3",
+      "kansai": {
+        "japanese": "いつも話聞いてくれて、ほんまにありがとう。",
+        "furigana": "いつも{話|はなし}{聞|き}いてくれて、ほんまにありがとう。",
+        "audio": "audio/ja/daily/thanks-for-listening-kansai.mp3",
+        "difference": "ほんまに adds a heartfelt ‘really’. Dropping を is common in casual speech across Japan."
+      },
+      "note": "Use てくれてありがとう to thank someone for doing something for you."
+    },
+    {
+      "id": "quick-see-you-tomorrow",
+      "topic": "together",
+      "english": "OK then, see you tomorrow. Good night.",
+      "japanese": "じゃあ、また明日ね。おやすみ。",
+      "furigana": "じゃあ、また{明日|あした}ね。おやすみ。",
+      "audio": "audio/ja/daily/see-you-tomorrow.mp3",
+      "kansai": {
+        "japanese": "ほな、また明日な。おやすみ。",
+        "furigana": "ほな、また{明日|あした}な。おやすみ。",
+        "audio": "audio/ja/daily/see-you-tomorrow-kansai.mp3",
+        "difference": "ほな works like じゃあ when you wrap up a chat. The goodnight stays the same."
+      },
+      "note": "A relaxed way to finish a late call when you’ll see each other tomorrow."
+    },
+    {
+      "id": "quick-work-minute",
+      "topic": "work",
+      "english": "Excuse me, do you have a moment?",
+      "japanese": "すみません、今、お時間よろしいですか？",
+      "furigana": "すみません、{今|いま}、お{時間|じかん}よろしいですか？",
+      "audio": "audio/ja/daily/work-minute.mp3",
+      "note": "Use this before interrupting a busy colleague. Wait for the answer before asking your question."
+    },
+    {
+      "id": "quick-work-slower",
+      "topic": "work",
+      "english": "Could you speak a little more slowly?",
+      "japanese": "もう少しゆっくり話していただけますか？",
+      "furigana": "もう{少|すこ}しゆっくり{話|はな}していただけますか？",
+      "audio": "audio/ja/daily/work-slower.mp3",
+      "note": "The opening もうすこし makes this a small, specific request."
+    },
+    {
+      "id": "quick-work-repeat",
+      "topic": "work",
+      "english": "Could you go over that last part again?",
+      "japanese": "最後のところをもう一度お願いできますか？",
+      "furigana": "{最後|さいご}のところをもう{一度|いちど}お{願|ねが}いできますか？",
+      "audio": "audio/ja/daily/work-repeat.mp3",
+      "note": "Use this during a briefing. You only need to name the part you missed."
+    },
+    {
+      "id": "quick-work-reading",
+      "topic": "work",
+      "english": "How do you read this kanji?",
+      "japanese": "この漢字は何と読みますか？",
+      "furigana": "この{漢字|かんじ}は{何|なん}と{読|よ}みますか？",
+      "audio": "audio/ja/daily/work-reading.mp3",
+      "note": "Point to the character on screen. The reply gives you its pronunciation."
+    },
+    {
+      "id": "quick-work-write-down",
+      "topic": "work",
+      "english": "Could you send me the changes in the chat?",
+      "japanese": "変更点をチャットで送っていただけますか？",
+      "furigana": "{変更点|へんこうてん}をチャットで{送|おく}っていただけますか？",
+      "audio": "audio/ja/daily/work-write-down.mp3",
+      "note": "Useful after spoken instructions. Here で marks how to send the information."
+    },
+    {
+      "id": "quick-work-order",
+      "topic": "work",
+      "english": "Which of the two should I start with?",
+      "japanese": "どちらから始めればいいですか？",
+      "furigana": "どちらから{始|はじ}めればいいですか？",
+      "audio": "audio/ja/daily/work-order.mp3",
+      "note": "Use どちら for two options. For several tasks, try なにから instead."
+    },
+    {
+      "id": "quick-work-correct",
+      "topic": "work",
+      "english": "Have I got this right so far?",
+      "japanese": "ここまでで合っていますか？",
+      "furigana": "ここまでで{合|あ}っていますか？",
+      "audio": "audio/ja/daily/work-correct.mp3",
+      "note": "Show your work partway through. ここまで means ‘up to this point’."
+    },
+    {
+      "id": "quick-work-due",
+      "topic": "work",
+      "english": "When do I need to submit this by?",
+      "japanese": "これはいつまでに提出すればいいですか？",
+      "furigana": "これはいつまでに{提出|ていしゅつ}すればいいですか？",
+      "audio": "audio/ja/daily/work-due.mp3",
+      "note": "Listen for a day or time. までに marks a deadline."
+    },
+    {
+      "id": "quick-work-today",
+      "topic": "work",
+      "english": "Do I just need to finish this by the end of today?",
+      "japanese": "これは今日中に終わらせればいいですか？",
+      "furigana": "これは{今日中|きょうじゅう}に{終|お}わらせればいいですか？",
+      "audio": "audio/ja/daily/work-today.mp3",
+      "note": "Here じゅう means some time before the day ends. Check the exact hour if it matters."
+    },
+    {
+      "id": "quick-work-delay",
+      "topic": "work",
+      "english": "Sorry, my train’s delayed. I might be a little late.",
+      "japanese": "すみません、電車が遅れていて、少し遅れそうです。",
+      "furigana": "すみません、{電車|でんしゃ}が{遅|おく}れていて、{少|すこ}し{遅|おく}れそうです。",
+      "audio": "audio/ja/daily/work-delay.mp3",
+      "note": "The first part explains the train delay. The ending そうです gives your estimate."
+    },
+    {
+      "id": "quick-work-update",
+      "topic": "work",
+      "english": "I’ll let you know as soon as I find out.",
+      "japanese": "分かり次第、ご連絡します。",
+      "furigana": "{分|わ}かり{次第|しだい}、ご{連絡|れんらく}します。",
+      "audio": "audio/ja/daily/work-update.mp3",
+      "note": "Use this when you’re checking something and want to promise a follow-up."
+    },
+    {
+      "id": "quick-work-review",
+      "topic": "work",
+      "english": "I’ve revised the document. Could you check it, please?",
+      "japanese": "資料を修正しました。ご確認をお願いします。",
+      "furigana": "{資料|しりょう}を{修正|しゅうせい}しました。ご{確認|かくにん}をお{願|ねが}いします。",
+      "audio": "audio/ja/daily/work-review.mp3",
+      "note": "A compact message to send alongside the revised file. Name the file if there are several."
+    },
+    {
+      "id": "quick-work-help",
+      "topic": "work",
+      "english": "Can I help with anything?",
+      "japanese": "何かお手伝いしましょうか？",
+      "furigana": "{何|なに}かお{手伝|てつだ}いしましょうか？",
+      "audio": "audio/ja/daily/work-help.mp3",
+      "note": "A polite offer when a colleague looks busy. Wait to hear what would help."
+    },
+    {
+      "id": "quick-work-leaving",
+      "topic": "work",
+      "english": "I’ll be heading off now.",
+      "japanese": "お先に失礼します。",
+      "furigana": "お{先|さき}に{失礼|しつれい}します。",
+      "audio": "audio/ja/daily/work-leaving.mp3",
+      "note": "Say this when you leave while colleagues are still working. You may hear おつかれさまでした in reply."
+    },
+    {
+      "id": "quick-read-east",
+      "topic": "reading",
+      "english": "East exit",
+      "japanese": "東口",
+      "furigana": "{東口|ひがしぐち}",
+      "audio": "audio/ja/daily/read-east.mp3",
+      "note": "Read it as ひがし + ぐち. The く in くち becomes ぐ in this sign."
+    },
+    {
+      "id": "quick-read-gate",
+      "topic": "reading",
+      "english": "Central ticket gates",
+      "japanese": "中央改札",
+      "furigana": "{中央|ちゅうおう}{改札|かいさつ}",
+      "audio": "audio/ja/daily/read-gate.mp3",
+      "note": "Look for かいさつ at a station. The part before it tells you which set of gates."
+    },
+    {
+      "id": "quick-read-local",
+      "topic": "reading",
+      "english": "Local train stopping at every station",
+      "japanese": "各駅停車",
+      "furigana": "{各駅|かくえき}{停車|ていしゃ}",
+      "audio": "audio/ja/daily/read-local.mp3",
+      "note": "Read かくえき as ‘each station’ and ていしゃ as ‘stopping’."
+    },
+    {
+      "id": "quick-read-rapid",
+      "topic": "reading",
+      "english": "Rapid train bound for Kyoto",
+      "japanese": "快速　京都行き",
+      "furigana": "{快速|かいそく}　{京都|きょうと}{行|ゆ}き",
+      "audio": "audio/ja/daily/read-rapid.mp3",
+      "note": "First read the service type, かいそく. After a place name, ゆき tells you the destination."
+    },
+    {
+      "id": "quick-read-transfer",
+      "topic": "reading",
+      "english": "Transfer to the subway",
+      "japanese": "地下鉄のりかえ",
+      "furigana": "{地下鉄|ちかてつ}のりかえ",
+      "audio": "audio/ja/daily/read-transfer.mp3",
+      "note": "ちかてつ means subway. At a station, のりかえ points you towards a connecting service."
+    },
+    {
+      "id": "quick-read-suspended",
+      "topic": "reading",
+      "english": "Train service temporarily suspended",
+      "japanese": "運転見合わせ",
+      "furigana": "{運転|うんてん}{見|み}{合|あ}わせ",
+      "audio": "audio/ja/daily/read-suspended.mp3",
+      "note": "On a rail notice, read みあわせ as a pause in service. Check which section of the line is affected."
+    },
+    {
+      "id": "quick-read-resumed",
+      "topic": "reading",
+      "english": "Train service has resumed",
+      "japanese": "運転再開",
+      "furigana": "{運転|うんてん}{再開|さいかい}",
+      "audio": "audio/ja/daily/read-resumed.mp3",
+      "note": "さいかい means starting again. Trains may still be running late."
+    },
+    {
+      "id": "quick-read-inspection",
+      "topic": "reading",
+      "english": "Lift inspection in progress",
+      "japanese": "エレベーター点検中",
+      "furigana": "エレベーター{点検中|てんけんちゅう}",
+      "audio": "audio/ja/daily/read-inspection.mp3",
+      "note": "Listen for the long vowels in エレベーター. Here ちゅう means ‘in progress’."
+    },
+    {
+      "id": "quick-read-reception",
+      "topic": "reading",
+      "english": "Reception this way",
+      "japanese": "受付はこちら",
+      "furigana": "{受付|うけつけ}はこちら",
+      "audio": "audio/ja/daily/read-reception.mp3",
+      "note": "Read うけつけ as a single word. The arrow beside こちら shows you where to go."
+    },
+    {
+      "id": "quick-read-access",
+      "topic": "reading",
+      "english": "Authorised personnel only",
+      "japanese": "関係者以外立入禁止",
+      "furigana": "{関係者|かんけいしゃ}{以外|いがい}{立入|たちいり}{禁止|きんし}",
+      "audio": "audio/ja/daily/read-access.mp3",
+      "note": "Read in chunks. かんけいしゃ means ‘people involved’ and いがい means ‘other than’. たちいりきんし bars entry."
+    },
+    {
+      "id": "quick-read-kitchen",
+      "topic": "reading",
+      "english": "Office kitchenette",
+      "japanese": "給湯室",
+      "furigana": "{給湯室|きゅうとうしつ}",
+      "audio": "audio/ja/daily/read-kitchen.mp3",
+      "note": "Read きゅうとう for the hot water supply and しつ for the room. Look for this near the tea and coffee."
+    },
+    {
+      "id": "quick-read-paper",
+      "topic": "reading",
+      "english": "Copier paper",
+      "japanese": "コピー用紙",
+      "furigana": "コピー{用紙|ようし}",
+      "audio": "audio/ja/daily/read-paper.mp3",
+      "note": "Stretch the last vowel in コピー. On a cupboard label, ようし means paper for a particular use."
+    },
+    {
+      "id": "quick-read-shift",
+      "topic": "reading",
+      "english": "Change to the shift roster",
+      "japanese": "シフト変更",
+      "furigana": "シフト{変更|へんこう}",
+      "audio": "audio/ja/daily/read-shift.mp3",
+      "note": "シフト refers to a work shift. Look for へんこう on updates to your schedule."
+    },
+    {
+      "id": "quick-read-meeting",
+      "topic": "reading",
+      "english": "The meeting room has changed.",
+      "japanese": "会議室が変更になりました。",
+      "furigana": "{会議室|かいぎしつ}が{変更|へんこう}になりました。",
+      "audio": "audio/ja/daily/read-meeting.mp3",
+      "note": "Spot へんこう again. The word before が tells you what changed, here the room."
+    },
+    {
+      "id": "quick-read-attachment",
+      "topic": "reading",
+      "english": "I’ve attached the file.",
+      "japanese": "ファイルを添付しました。",
+      "furigana": "ファイルを{添付|てんぷ}しました。",
+      "audio": "audio/ja/daily/read-attachment.mp3",
+      "note": "The small ァ combines with フ to make ‘fa’. てんぷ tells you to look for an attachment."
+    },
+    {
+      "id": "quick-read-no-reply",
+      "topic": "reading",
+      "english": "No reply needed",
+      "japanese": "返信不要",
+      "furigana": "{返信|へんしん}{不要|ふよう}",
+      "audio": "audio/ja/daily/read-no-reply.mp3",
+      "note": "A short email note. へんしん means ‘reply’ and ふよう means ‘unnecessary’."
+    }
+  ]
+}

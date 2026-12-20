@@ -60,9 +60,9 @@
     },
     {
       "id": "res-05",
-      "indonesian": "Tidak pakai micin, ya.",
+      "indonesian": "Jangan pakai micin, ya.",
       "japanese": "うま味調味料は入れないでください。",
-      "registerNotes": "Micin（または vetsin）は、うま味調味料（MSG）のふだんの呼び方。注文では pakai が「〜入り」なので、tidak pakai は「〜なし」：tidak pakai es（氷なし）、tidak pakai gula（砂糖なし）。",
+      "registerNotes": "micin はうま味調味料（MSG）の通称。入れないでほしいものは Jangan pakai …, ya の … に入れます。飲み物を氷なしで頼むなら Tanpa es, ya とも言えます。",
       "audio": "audio/id/res-05.mp3",
       "tags": [
         "レストラン",

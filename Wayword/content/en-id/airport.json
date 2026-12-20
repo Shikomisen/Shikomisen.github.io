@@ -84,9 +84,9 @@
     },
     {
       "id": "air-07",
-      "indonesian": "Tempat ambil bagasi di mana, ya?",
-      "english": "Where's the baggage claim?",
-      "registerNotes": "Signs say Pengambilan Bagasi. Bagasi is your checked luggage.",
+      "indonesian": "Ambil bagasi di mana, ya?",
+      "english": "Where do I pick up my luggage?",
+      "registerNotes": "Ask a staff member this after landing. Look for Pengambilan Bagasi (Baggage Claim) on signs.",
       "audio": "audio/id/air-07.mp3",
       "tags": [
         "airport",

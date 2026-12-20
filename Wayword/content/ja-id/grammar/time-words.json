@@ -7,7 +7,7 @@
   "pattern": "sudah / sedang / akan / belum + 動詞 · Sudah …? — Sudah. / Belum.",
   "explanation": "インドネシア語は動詞の形で時を表さず、時が大事な時は動詞の前に小さな言葉を置きます。sudah は「もう〜した」：Saya sudah makan（もう食べました）。sedang は「今〜している」：Dia sedang mandi（彼女は今シャワー中です）。akan は「（これから）〜する」：Kami akan pulang besok（私たちは明日帰ります）。belum は「まだ〜していない」：Saya belum makan（まだ食べていません）。sudah と belum は、日本語の「もう」「まだ」とほぼ同じ感覚で使えます。",
   "natural": "sudah で聞かれたら、Sudah か Belum で答えます：Sudah makan? — Belum（ごはん食べた？ — まだ）。会話では、akan の代わりに mau や時の言葉だけで済ませることも多いです：Besok saya ke Bali（明日バリに行きます）。",
-  "stiff": "Sudah …? に tidak で答えるのが定番のまちがいです。「いいえ」は日本語の「まだです」と同じで Belum。Sudah menikah?（結婚していますか）でも、予定がどうであれ belum がていねいな答えです。過去の文に毎回 sudah を付ける必要もありません：Kemarin saya ke pasar（昨日、市場に行きました）だけで完全な文です。",
+  "stiff": "sudah は動作が済んだことや、状態の変化を表します。Saya sudah di rumah（もう家にいます）のように今の状態にも使えます。昨日のことなら Kemarin saya ke pasar（昨日市場に行きました）だけでも伝わります。",
   "examples": [
     {
       "id": "gx-time-words-1",

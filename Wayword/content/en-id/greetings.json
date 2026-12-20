@@ -20,9 +20,9 @@
     {
       "id": "gre-02",
       "indonesian": "Selamat siang.",
-      "english": "Good day. (late morning to mid-afternoon)",
-      "registerNotes": "From about 11 a.m. to 3 p.m., the hottest part of the day.",
-      "pitfallNote": "Siang is midday, not afternoon. English speakers switch to selamat sore after noon, but at 1 p.m. it's still siang.",
+      "english": "Hello. (around midday or early afternoon)",
+      "registerNotes": "Use this around lunchtime, often from late morning into the early afternoon. A short reply is Siang, Pak.",
+      "pitfallNote": "At 1 pm you’ll commonly hear Selamat siang. The switch to sore varies. Follow the greeting you hear.",
       "audio": "audio/id/gre-02.mp3",
       "tags": [
         "greetings",
@@ -33,8 +33,8 @@
     {
       "id": "gre-03",
       "indonesian": "Selamat sore.",
-      "english": "Good afternoon.",
-      "registerNotes": "From about 3 p.m. until it gets dark, which near the equator is around 6 p.m. all year.",
+      "english": "Good afternoon. (later in the day)",
+      "registerNotes": "Use this later in the afternoon, often from about 3 pm until dusk. Sore, Bu works as a shorter greeting.",
       "audio": "audio/id/gre-03.mp3",
       "tags": [
         "greetings",
@@ -45,8 +45,8 @@
     {
       "id": "gre-04",
       "indonesian": "Selamat malam.",
-      "english": "Good evening. / Good night.",
-      "registerNotes": "After dark, both when you arrive and when you leave. Going to bed, it's selamat tidur.",
+      "english": "Good evening.",
+      "registerNotes": "Greet someone after dark with Selamat malam. When someone is going to bed, wish them good night with Selamat tidur.",
       "audio": "audio/id/gre-04.mp3",
       "tags": [
         "greetings",
@@ -57,9 +57,9 @@
     {
       "id": "gre-05",
       "indonesian": "Pagi, Bu.",
-      "english": "Morning. (to an older woman)",
+      "english": "Morning! (to someone you call Bu)",
       "registerNotes": "Dropping selamat is warm and everyday, with neighbours, staff and colleagues; Siang, Pak and Sore, Bu work the same way.",
-      "cultureNote": "Bapak (Pak) and Ibu (Bu) mean father and mother, and they're how you address any adult older than you or in a formal role: shopkeepers, drivers, officials. Adding one is the quickest way to sound polite.",
+      "cultureNote": "Bu is short for Ibu and Pak for Bapak. At work you might greet a manager with Pagi, Bu Rina or Pagi, Pak Budi.",
       "audio": "audio/id/gre-05.mp3",
       "tags": [
         "greetings",
@@ -71,8 +71,8 @@
       "id": "gre-06",
       "indonesian": "Apa kabar?",
       "english": "How are you?",
-      "registerNotes": "Literally 'what news?'. For people you know or are meeting properly; with someone older, add the title: Apa kabar, Pak?",
-      "pitfallNote": "It isn't a passing 'how's it going?': you don't say it to a cashier. Neighbours in the street greet with Mau ke mana? instead.",
+      "registerNotes": "Use it to catch up with someone. Apa kabar, Pak? adds a respectful form of address.",
+      "pitfallNote": "When you’re just passing by, a quick Pagi! or Siang! may fit better.",
       "audio": "audio/id/gre-06.mp3",
       "tags": [
         "greetings",
@@ -144,10 +144,10 @@
     },
     {
       "id": "gre-12",
-      "indonesian": "Tolong bicara pelan-pelan, ya.",
-      "english": "Please speak slowly.",
-      "registerNotes": "Tolong ('help') goes before the verb to ask someone to do something for you; ya at the end softens it. Add Pak or Bu to be more polite still.",
-      "pitfallNote": "Tolong comes first, not last like English 'please'. Shouted on its own, Tolong means 'Help'.",
+      "indonesian": "Maaf, bisa bicara lebih pelan?",
+      "english": "Sorry, could you speak a little more slowly?",
+      "registerNotes": "If you miss part of a sentence, ask Bisa diulang pelan-pelan? (Could you repeat that slowly?).",
+      "pitfallNote": "Pelan can mean slow or quiet. In a noisy room, make the request clearer with Saya belum begitu lancar bahasa Indonesia (I’m still learning Indonesian).",
       "audio": "audio/id/gre-12.mp3",
       "tags": [
         "requests",
@@ -171,9 +171,9 @@
     {
       "id": "gre-14",
       "indonesian": "Mari makan.",
-      "english": "Please, help yourself. (said when you're eating)",
-      "registerNotes": "Mari is a polite 'let's'; in casual speech it's ayo. On its own, Mari, Pak is also a polite goodbye as you walk on.",
-      "cultureNote": "If someone comes by while you're eating, it's polite to offer with Mari makan. It's a courtesy, not a real invitation, and the answer is usually Silakan, silakan (go ahead).",
+      "english": "Let’s eat. / Join us for a bite.",
+      "registerNotes": "Use this when you’re ready to start eating together. Ayo makan and Makan, yuk are more casual.",
+      "cultureNote": "If you pass someone who’s already eating, Mari makan can be a courtesy. To let them carry on, reply Silakan, silakan (Go ahead).",
       "audio": "audio/id/gre-14.mp3",
       "tags": [
         "politeness",
@@ -209,10 +209,10 @@
     },
     {
       "id": "gre-17",
-      "indonesian": "Senang bertemu dengan Anda.",
-      "english": "Nice to meet you.",
-      "registerNotes": "Polite and safe at a first meeting. To someone older, swap Anda for Bapak or Ibu: Senang bertemu dengan Ibu.",
-      "pitfallNote": "Anda is polite but a little impersonal face to face; Indonesians usually say the person's name or Bapak or Ibu instead.",
+      "indonesian": "Senang bisa ketemu langsung.",
+      "english": "It’s nice to meet you in person.",
+      "registerNotes": "For someone you’ve already spoken to online or by phone. Ketemu is the conversational form of bertemu.",
+      "pitfallNote": "You can leave out “you”. With someone you’ve just been introduced to, Salam kenal works well.",
       "audio": "audio/id/gre-17.mp3",
       "tags": [
         "introductions"
@@ -234,8 +234,8 @@
       "id": "gre-19",
       "indonesian": "Terima kasih, Mbak.",
       "english": "Thank you. (to a young woman)",
-      "registerNotes": "Add the title to thank anyone who serves you: Terima kasih, Pak / Bu / Mas / Mbak. On its own, terima kasih is fine too.",
-      "cultureNote": "Mas (to a young man) and Mbak (to a young woman) are how people in Jakarta and Java address waiters, shop staff and drivers around their own age; Pak and Bu are for anyone older. Elsewhere, Kak is a safe, friendly choice.",
+      "registerNotes": "Mbak is a friendly way to address a woman in many parts of Java. Its counterpart for a man is Mas.",
+      "cultureNote": "Listen for the terms people use locally. You may also hear Kak in shops. A plain Terima kasih works if you’re unsure.",
       "audio": "audio/id/gre-19.mp3",
       "tags": [
         "thanks",
@@ -260,7 +260,7 @@
       "id": "gre-21",
       "indonesian": "Tidak, terima kasih.",
       "english": "No, thank you.",
-      "registerNotes": "For turning down an offer from a vendor or a driver, with a smile. Tidak usah, terima kasih ('no need') is just as common.",
+      "registerNotes": "To decline an offer, you can also say Tidak usah, terima kasih. In a relaxed conversation, Nggak usah, makasih is common.",
       "pitfallNote": "Tidak says no to doing or being something. To say 'no, it's not that thing', use bukan: Ini kopi? Bukan, ini teh.",
       "audio": "audio/id/gre-21.mp3",
       "tags": [
@@ -314,8 +314,8 @@
     {
       "id": "gre-25",
       "indonesian": "Selamat jalan.",
-      "english": "Have a good trip. / Goodbye.",
-      "registerNotes": "Said to the person who is leaving: at a station, an airport or the end of a visit. Literally 'safe journey'.",
+      "english": "Have a good trip. (seeing someone off)",
+      "registerNotes": "Say this to someone setting off on a journey. When a friend heads home, try Hati-hati di jalan, ya (Get home safely).",
       "audio": "audio/id/gre-25.mp3",
       "tags": [
         "goodbyes"
@@ -325,9 +325,9 @@
     {
       "id": "gre-26",
       "indonesian": "Selamat tinggal.",
-      "english": "Goodbye. (to those staying)",
-      "registerNotes": "Said by the person leaving to those who stay. Literally 'safe staying'.",
-      "pitfallNote": "It sounds final, like a farewell for a long time. For an everyday goodbye, say Saya permisi dulu or Sampai jumpa.",
+      "english": "Farewell. (a long goodbye, said by the person leaving)",
+      "registerNotes": "This can sound final. If you’ll see your coworker tomorrow, Sampai besok! (See you tomorrow!) fits better.",
+      "pitfallNote": "To take leave of a host, try Saya pamit dulu, ya (I’ll be going now).",
       "audio": "audio/id/gre-26.mp3",
       "tags": [
         "goodbyes"

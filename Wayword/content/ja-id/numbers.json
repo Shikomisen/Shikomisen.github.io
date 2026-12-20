@@ -109,10 +109,10 @@
     },
     {
       "id": "num-09",
-      "indonesian": "Maaf, uangnya seratus ribu. Ada kembalian?",
-      "japanese": "すみません、10万ルピア札しかないんですが、おつりはありますか？",
-      "registerNotes": "Kembalian はおつり。小さな屋台や運転手は大きなお札をくずせないことが多く、Ada uang kecil?（細かいのはありますか？）と聞かれることがあります。",
-      "cultureNote": "ワルン、オジェック、駐車場の係の人のために、小さいお札を持っておきましょう。maaf から始めると、大きなお札で手間をかけることへの気づかいが伝わります。",
+      "indonesian": "Maaf, kalau pakai uang seratus ribu, ada kembaliannya?",
+      "japanese": "すみません、10万ルピア札で払っても、おつりはありますか？",
+      "registerNotes": "大きなお札を渡す前に聞く一言です。Ada uang kecil? は「もっと細かいお金はありますか？」という意味です。",
+      "cultureNote": "ちょうどの金額があれば Ini uang pas（これでちょうどです）と渡せます。",
       "audio": "audio/id/num-09.mp3",
       "tags": [
         "お金"
@@ -122,7 +122,7 @@
     {
       "id": "num-10",
       "indonesian": "Uangnya pas, ya.",
-      "japanese": "ちょうどです。",
+      "japanese": "これでちょうどです。",
       "registerNotes": "ちょうどの金額を渡しながら言います。店員さんから Ada uang pas?（ちょうどありますか？）と聞かれることもあります。",
       "audio": "audio/id/num-10.mp3",
       "tags": [
@@ -173,7 +173,7 @@
       "indonesian": "Jam setengah empat.",
       "japanese": "3時半です。",
       "registerNotes": "時刻は jam が先：jam tiga（3時）、jam setengah empat（3時半）。",
-      "pitfallNote": "Setengah empat は「4時に向かって半分」なので3時半。4時半ではありません。日本語の「〜時半」の感覚で数字を選ぶと、1時間遅れて着いてしまいます。",
+      "pitfallNote": "setengah empat は「4時に向かって半分」で3時半です。4時半は setengah lima と言います。",
       "audio": "audio/id/num-14.mp3",
       "tags": [
         "時間"

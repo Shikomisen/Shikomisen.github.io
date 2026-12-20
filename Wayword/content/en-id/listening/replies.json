@@ -396,12 +396,12 @@
       "id": "lr-25",
       "speaker": "receptionist",
       "indonesian": "Kamarnya di lantai dua, ya. Ini kuncinya.",
-      "english": "Your room's on the first floor. Here's your key.",
+      "english": "Your room is on level two. Here’s your key.",
       "reply": {
         "indonesian": "Terima kasih. Ada lift?",
         "english": "Thanks. Is there a lift?"
       },
-      "note": "Indonesia counts the ground floor as lantai satu, so lantai dua is one floor up: what New Zealand calls the first floor.",
+      "note": "Lantai dua means level two. Follow the number on the signs or lift buttons, as buildings can label the ground floor differently.",
       "audio": "audio/id/listening/lr-25.mp3",
       "tags": [
         "hotel"

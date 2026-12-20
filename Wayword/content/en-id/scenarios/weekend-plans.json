@@ -142,7 +142,7 @@
           "quality": "wrong",
           "indonesian": "Bukan apa-apa.",
           "english": "It's nothing.",
-          "feedback": "Bukan apa-apa means 'it's nothing', said when someone thanks you. For 'it's fine', it's nggak apa-apa.",
+          "feedback": "Bukan apa-apa often downplays a concern, like “It’s nothing”. To reassure Rina that Andi can come, use Nggak apa-apa (That’s fine).",
           "next": "n6"
         }
       ]
@@ -178,7 +178,7 @@
     "end": {
       "speaker": "narration",
       "indonesian": "",
-      "english": "Sorted: Saturday at six. Between friends it's aku and kamu, nggak for tidak, yuk to suggest, dong to push gently and ya to check. Keep saya, Anda, akan and pukul for people you don't know.",
+      "english": "Saturday at six it is. Listen for yuk when Rina suggests something and ya when she checks the plan. Here she uses aku and kamu. Other friends may use names or leave pronouns out.",
       "end": true,
       "options": []
     }

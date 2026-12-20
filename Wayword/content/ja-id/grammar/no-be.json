@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "gr-no-be",
   "connector": "Saya guru",
-  "gloss": "「です」はいらない",
-  "title": "Saya guru — 「です」はいらない",
+  "gloss": "人や物を説明する",
+  "title": "Saya guru で自己紹介",
   "pattern": "A + B: Saya guru. · Dia capek. · Rumahnya besar.",
-  "explanation": "インドネシア語には「です」や「だ」にあたる言葉がありません。2つの言葉を並べるだけです：Saya guru は「私は先生です」（直訳すると「私 先生」）、Dia capek は「彼（彼女）は疲れています」、Rumahnya besar は「その家は大きいです」。「は」や「が」のような助詞もないので、日本語の文から「は」と「です」を取った形だと考えると簡単です。質問も同じ形で、最後を上げて言うだけ：Kamu capek?（疲れた？）",
-  "natural": "「です」なしが、話し言葉でも書き言葉でも正しい形です：Kopinya enak（コーヒーがおいしい）、Hari ini panas（今日は暑い）。日本語と同じく、言わなくても分かる主語はいりません：Mahal! だけで「（これは）高い！」になります。",
-  "stiff": "adalah という言葉もありますが、辞書の定義や式典のスピーチで使うかたい言葉です：Jakarta adalah ibu kota Indonesia（ジャカルタはインドネシアの首都である）。Saya adalah guru は教科書のように聞こえます。また、adalah は形容詞の前には使えないので、Saya adalah capek はまちがいです。ada も「です」ではありません：Saya ada capek もまちがい。",
+  "explanation": "Saya guru（私は先生です）のように、人を表す言葉のあとに職業を続けます。様子を言う時も同じです。Dia capek（あの人は疲れています）、Rumahnya besar（その家は大きいです）のように、形容詞をそのまま続けます。",
+  "natural": "カフェで Kopinya enak!（コーヒーがおいしい！）。目の前のコーヒーだと分かれば、Enak! だけでも伝わります。",
+  "stiff": "定義などで名詞どうしをつなぐ時は adalah を使うこともあります。Bali adalah sebuah pulau（バリは島です）。自己紹介なら Saya guru で十分です。「疲れています」は形容詞を直接続けて Saya capek と言います。",
   "examples": [
     {
       "id": "gx-no-be-1",
@@ -35,7 +35,7 @@
         "ok": [
           "adalah guru"
         ],
-        "note": "Saya adalah guru も文法的には正しいですが、教科書のように聞こえます。ふつうは Saya guru と言います。",
+        "note": "Saya adalah guru も言えます。自分が先生だということをはっきり示す響きです。",
         "why": "「です」にあたる言葉はありません：Saya guru は直訳すると「私 先生」。"
       },
       "audio": "audio/id/grammar/gx-no-be-1.mp3",
@@ -48,7 +48,7 @@
     {
       "id": "gx-no-be-2",
       "indonesian": "Dia capek.",
-      "japanese": "彼は疲れています。",
+      "japanese": "あの人は疲れています。",
       "chunks": [
         {
           "t": "Dia ",

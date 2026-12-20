@@ -5,9 +5,9 @@
   "gloss": "not",
   "title": "tidak and bukan — not",
   "pattern": "tidak + verb or describing word · bukan + noun · …, bukan?",
-  "explanation": "Indonesian has two words for 'not', and the word after it decides which. Tidak goes before verbs and describing words: Saya tidak makan daging (I don't eat meat), Ini tidak pedas (This isn't spicy). Bukan goes before nouns, to say what something isn't: Saya bukan guru (I'm not a teacher), Ini bukan kopi (This isn't coffee). In casual speech tidak becomes nggak, but bukan stays bukan.",
+  "explanation": "For a simple negative, use tidak before a verb or adjective. Saya tidak makan daging means “I don’t eat meat”. Ini tidak pedas means “This isn’t spicy”. To deny that something is a particular thing, use bukan. Ini bukan kopi means “This isn’t coffee”. In conversation you’ll often hear nggak for tidak.",
   "natural": "Bukan on the end turns a sentence into a check, like 'isn't it?' or 'right?': Ini hotelnya, bukan? (This is the hotel, isn't it?). In speech that tag is usually cut to kan, or swapped for a soft ya.",
-  "stiff": "Tidak before a noun is the classic mistake: Saya tidak guru is wrong; it's Saya bukan guru. Nggak is for friends: with an older stranger or at an office, say tidak.",
+  "stiff": "Say Saya bukan guru (I’m not a teacher). Bukannya can introduce a correction or explanation, as in Bukannya saya tidak mau, tapi saya harus kerja (It’s not that I don’t want to, but I have to work).",
   "examples": [
     {
       "id": "gx-tidak-bukan-1",
@@ -154,7 +154,7 @@
           "ya"
         ],
         "note": "Ya works too, as a softer and more everyday tag.",
-        "why": "Orang Jakarta is a noun, so the tag is bukan, 'isn't that so?'."
+        "why": "Bukan? at the end asks for confirmation, like “right?”. In conversation, kan? is common too."
       },
       "audio": "audio/id/grammar/gx-tidak-bukan-4.mp3",
       "tags": [

@@ -61,6 +61,9 @@ function makeNormaliser(manifest, course) {
     polite: item.polite
       ? normalise({ ...item.polite, [fields.meaning]: item[fields.meaning], register: 'polite' })
       : null,
+    kansai: item.kansai
+      ? normalise({ ...item.kansai, [fields.meaning]: item[fields.meaning] })
+      : null,
     targetLang,
     meaningLang,
   });
@@ -252,6 +255,28 @@ export async function loadContent() {
     for (const item of deck.items) phrases.set(item.id, item);
   }
 
+  // Optional practice sets are available at any level, outside the placement sample.
+  // Ordinary category IDs allow a learner to put them into their review schedule.
+  const quickDecks = [];
+  for (const entry of manifest.quickPractice || []) {
+    let data;
+    try { data = await fetchJSON(entry.file); }
+    catch { continue; } // never block a review if an optional file is still downloading
+    for (const [topic, title] of Object.entries(data.topics)) {
+      const id = 'quick-' + topic;
+      const items = data.items.filter(x => x.topic === topic).map(x => ({
+        ...normalise(x), kind: 'phrase', categoryId: id, categoryTitle: title,
+        register: topic === 'reading' ? null : topic === 'work' ? 'polite' : 'casual',
+        notes: [{ label: 'Usage', text: x.note }],
+      }));
+      if (!items.length) continue;
+      const group = { id, type: 'quick', topic, title, items, phrases: items };
+      quickDecks.push(group);
+      byCategory.set(id, group);
+      for (const item of items) phrases.set(item.id, item);
+    }
+  }
+
   // Which sentences use each word, so a word card can show it in context —
   // the connector examples included, which is where learned words reappear.
   const usage = new Map();
@@ -277,10 +302,13 @@ export async function loadContent() {
     course,
     manifest,
     normalise,
+    quickDecks,
     // What this course's content supports, so screens can drop controls
     // that would do nothing (no furigana toggle for English, and so on).
     features: {
       ruby: Boolean(fields.ruby),
+      quick: quickDecks.length > 0,
+      kansai: [...phrases.values()].some(item => item.kansai),
       reading: Boolean(fields.reading),
       // What the course calls its reading aids (ふりがな, romaji…) — content, not UI strings.
       aids: manifest.aids || {},

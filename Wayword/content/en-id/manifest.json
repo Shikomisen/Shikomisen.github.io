@@ -54,8 +54,8 @@
     "verbForms": []
   },
   "copy": {
-    "placementLede": "{n} quick cards — two from every First-steps and Basic phrase category. For each one, say whether you already have it. Nothing is typed and nothing is scored against you — it only decides where each card enters your review deck.",
-    "placementAside": "Indonesian is one of the friendliest languages to start: it’s written in the Latin alphabet, spelt the way it sounds, and its verbs never change. This finds what you already know, so you start in the right place. It isn’t a test.",
+    "placementLede": "Try {n} short Indonesian phrases from First steps and Basic. Decide whether you know the meaning and could say it yourself. Your answers help pick a starting level and set up your reviews.",
+    "placementAside": "You may know a different way to say the same thing. Sudah makan? and the more casual Udah makan? both ask “Have you eaten?”",
     "lessonsTitle": "Grammar and connectors",
     "lessonsTab": "Grammar",
     "lessonsLede": "How Indonesian sentences work: word order, saying no and asking questions first, then the connectors that chain sentences together, then the prefixes and suffixes of real speech. Read a lesson, then practise it.",
@@ -72,7 +72,7 @@
       "id": "first-steps",
       "icon": "🌱",
       "title": "First steps",
-      "description": "Brand new to Indonesian. Greetings, numbers and your first words, and how a sentence is built: no verb “to be”, the noun before its describing word, ini and itu, saying no with tidak and bukan, asking questions, and time words like sudah and akan instead of tenses."
+      "description": "Greet someone, ask a price and talk about your day. Practise simple descriptions, ini and itu, questions, tidak and bukan, and time words like sudah and belum."
     },
     {
       "id": "basic",
@@ -585,7 +585,7 @@
     {
       "id": "sentence",
       "title": "Building a sentence",
-      "description": "No “to be”, ini and itu, the pronouns, possession, and the noun before its describing word."
+      "description": "Describe someone or something, choose how to address people, say whose it is and use ini and itu."
     },
     {
       "id": "asking",
@@ -595,7 +595,7 @@
     {
       "id": "verbs",
       "title": "Verbs and time",
-      "description": "Verbs that never change, mau and bisa, time words instead of tenses, where to and from, counting, and asking politely."
+      "description": "Say when things happen, use mau and bisa, give directions, count and ask politely."
     },
     {
       "id": "chain",
@@ -643,7 +643,7 @@
       "id": "gr-no-be",
       "order": 1,
       "file": "content/en-id/grammar/no-be.json",
-      "title": "No “to be” — Saya guru",
+      "title": "Saya guru — saying who or what someone is",
       "group": "sentence",
       "level": "first-steps"
     },
@@ -731,7 +731,7 @@
       "id": "gr-verbs",
       "order": 12,
       "file": "content/en-id/grammar/verbs.json",
-      "title": "Verbs don't change",
+      "title": "Verbs and time",
       "group": "verbs",
       "level": "first-steps"
     },

@@ -17,6 +17,7 @@ import * as deck from './deck.js';
 import { t, setLang } from './i18n.js';
 import { el, clear } from './render.js';
 import { VERSION } from './version.js';
+import { dailyLink } from './quick.js';
 
 export async function renderHome(root) {
   const registry = await course.loadCourses();
@@ -32,6 +33,8 @@ export async function renderHome(root) {
     await setLang(speaker);
     const cards = await Promise.all(
       registry.courses.filter((c) => c.speaker === speaker).map((c) => courseCard(c, speaker)));
+    const shortcut = speaker === 'en' && registry.courses.some(c => c.id === 'en-ja' && c.status === 'available')
+      ? await dailyLink() : null;
 
     clear(view).append(
       el('header', { class: 'home-hero' },
@@ -39,6 +42,8 @@ export async function renderHome(root) {
         el('a', { class: 'home-settings', href: '#/settings', 'aria-label': t('tab.settings'), title: t('tab.settings') }, '⚙️'),
         el('h1', { class: 'brand' }, 'Wayword'),
         el('p', { class: 'lede' }, t('home.tagline'))),
+
+      shortcut,
 
       el('section', { class: 'picker-section' },
         el('h2', { class: 'section-title', id: 'speaker-label' }, t('home.speaker')),

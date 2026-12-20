@@ -21,10 +21,11 @@ import * as audio from './audio.js';
 import { go, languageName } from './course.js';
 import { t, formatInterval } from './i18n.js';
 import {
-  el, clear, targetNode, meaningNode, notesBlock, tagRow, audioButton, registerBadge, politeBlock,
+  el, clear, toast, targetNode, meaningNode, notesBlock, tagRow, audioButton, registerBadge, politeBlock,
   furiganaMode, romajiNode, readableToggle, wordDetails,
 } from './render.js';
 import { playItem, studySettings, toggleStrip } from './shared.js';
+import { inStyle, comparison } from './quick.js';
 
 // How often one card can be missed in a session before it's set aside: seen
 // three times with its answer is enough for one sitting (README §7.2).
@@ -38,6 +39,7 @@ export async function runSession(root, queue, { exitTo }) {
   let finished = 0; // cards that have left the session (passed, or set aside): the counter
   const misses = new Map(); // card id → times missed in this session
   let flipped = false;
+  let grading = false;
   let heard = null; // the listening card whose audio has already played
   const cards = [...queue];
 
@@ -47,12 +49,13 @@ export async function runSession(root, queue, { exitTo }) {
   async function draw() {
     if (!cards.length) return finish();
     const card = cards[0];
-    const item = phrases.get(srs.itemIdOf(card));
-    if (!item) { cards.shift(); return draw(); } // content removed under us
+    const raw = phrases.get(srs.itemIdOf(card));
+    if (!raw) { cards.shift(); return draw(); } // content removed under us
     clear(view);
 
     // Re-read settings each draw so the inline toggles take effect immediately.
     s = await studySettings();
+    const item = inStyle(raw, s);
     const dir = srs.dirOf(card);
     const previews = srs.gradePreviews(card, Date.now(), formatInterval);
     const furigana = furiganaMode(s, item);
@@ -61,6 +64,7 @@ export async function runSession(root, queue, { exitTo }) {
       romajiNode(item, s),
     ];
     const extras = () => [
+      comparison(item, s),
       politeBlock(item, s, playItem),
       wordDetails(item, s),
       notesBlock(item),
@@ -150,8 +154,24 @@ export async function runSession(root, queue, { exitTo }) {
   }
 
   async function submit(quality) {
-    const card = cards.shift();
-    const updated = await deck.grade(card.id, quality);
+    // Mouse, touch and keyboard share one gate. Keep this card in the queue
+    // until the save finishes, even if a second input arrives in the meantime.
+    if (grading || !flipped || !cards.length) return;
+    grading = true;
+    const card = cards[0];
+    const buttons = view.querySelectorAll('.btn-grade');
+    buttons.forEach((button) => { button.disabled = true; });
+    let updated;
+    try {
+      updated = await deck.grade(card.id, quality);
+    } catch {
+      buttons.forEach((button) => { button.disabled = false; });
+      if (view.isConnected) toast(t('study.saveFailed'), 5000);
+      return;
+    } finally {
+      grading = false;
+    }
+    cards.shift();
     done++;
     flipped = false;
     // A missed card comes back at the end of this session, not tomorrow, until
@@ -177,6 +197,7 @@ export async function runSession(root, queue, { exitTo }) {
   // Keyboard shortcuts — desktop review is much faster with them.
   const onKey = (e) => {
     if (!view.isConnected) { document.removeEventListener('keydown', onKey); return; }
+    if (grading || e.repeat || !view.querySelector('.study-card')) return;
     if (e.target?.closest?.('input, textarea')) return;
     if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (!flipped) { flipped = true; draw(); } }
     else if (flipped && ['1', '2', '3', '4'].includes(e.key)) {

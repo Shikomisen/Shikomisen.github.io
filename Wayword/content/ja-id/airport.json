@@ -84,9 +84,9 @@
     },
     {
       "id": "air-07",
-      "indonesian": "Tempat ambil bagasi di mana, ya?",
-      "japanese": "手荷物受取所はどこですか？",
-      "registerNotes": "表示は Pengambilan Bagasi。bagasi は預けた荷物のことです。",
+      "indonesian": "Ambil bagasi di mana, ya?",
+      "japanese": "預けた荷物はどこで受け取れますか？",
+      "registerNotes": "到着後に係の人に聞く時の言い方です。案内板では Pengambilan Bagasi（手荷物受取所）を探します。",
       "audio": "audio/id/air-07.mp3",
       "tags": [
         "空港",

@@ -5,9 +5,9 @@
   "gloss": "doing something to something",
   "title": "me- verbs",
   "pattern": "me- + root + what it's done to: membeli tiket · in speech: beli tiket",
-  "explanation": "me- makes a verb where someone does something to something: membeli tiket (to buy a ticket), membaca buku (to read a book), memesan kamar (to book a room). It also turns some nouns into verbs: rokok is a cigarette, merokok is to smoke. Writing, signs, the news and careful speech keep the me-, which is a big part of why written Indonesian looks longer than what you hear. In conversation it usually drops (Saya beli tiket kemarin, Cari apa?), and friends often use a form starting with ng- or ny- instead: ngambil for mengambil, nyari for mencari, nonton for menonton.",
-  "natural": "Keep me- in anything written (a message to a hotel, an email, a form) and when you want to sound careful, for example with an official. With shop staff, drivers and neighbours, the bare root is polite enough: Saya mau beli dua.",
-  "stiff": "A short spoken sentence full of me- sounds read aloud: at a ticket window, Saya ingin membeli dua tiket is correct but bookish, and Beli dua tiket, ya is what people say. The ng- and ny- forms are casual, so keep them for friends.",
+  "explanation": "Many active verbs start with a form of me-. Compare membeli tiket (buy a ticket), membaca buku (read a book) and memesan kamar (book a room). Some verbs work on their own too. Merokok (to smoke) comes from rokok (cigarette).",
+  "natural": "Both Saya sudah membeli tiket and Saya sudah beli tiket mean “I’ve bought a ticket”. The short version is very common in conversation. Friends may also say ngambil for mengambil, nyari for mencari and nonton for menonton.",
+  "stiff": "At a ticket window, Dua tiket ke Bandung, ya (Two tickets to Bandung, please) gets the job done. For a formal written request, try Saya ingin memesan dua tiket ke Bandung.",
   "examples": [
     {
       "id": "gx-me-1",
@@ -44,7 +44,7 @@
           "beli"
         ],
         "note": "Beli is just as right, and it's what most people say out loud; membeli is the written and careful form.",
-        "why": "Saya does the buying to the tickets, so it's the me- verb: membeli."
+        "why": "Saya is the buyer. Membeli describes the action of buying the tickets."
       },
       "audio": "audio/id/grammar/gx-me-1.mp3",
       "tags": [

@@ -86,6 +86,7 @@
   "study.back": "← Back",
   "study.tapToReveal": "Tap to reveal",
   "study.showAnswer": "Show answer",
+  "study.saveFailed": "Couldn’t save your review. Check available storage, then try again.",
   "study.repeat": "Again",
   "study.comingBack_one": "{n} missed card coming back",
   "study.comingBack_other": "{n} missed cards coming back",

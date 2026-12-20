@@ -1,7 +1,7 @@
 {
   "name": "Wayword",
   "short_name": "Wayword",
-  "description": "Learn a language for real conversation — words, sentences and connectors, with spaced repetition and audio that work offline. Japanese for English speakers; English for Japanese speakers.",
+  "description": "Practise Japanese, English and Indonesian with short conversations, spaced reviews and offline audio.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -16,6 +16,7 @@
     { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
+    { "name": "One line of Japanese", "url": "./index.html#/en-ja/quick" },
     { "name": "Review due cards", "url": "./index.html#/review" },
     { "name": "Learn", "url": "./index.html#/browse" }
   ]

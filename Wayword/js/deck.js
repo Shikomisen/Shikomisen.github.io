@@ -79,8 +79,8 @@ export async function getSettings() {
 export async function saveSettings(patch) {
   const ns = store.namespace();
   const settings = { ...(await getSettings()), ...patch };
-  settingsCache.set(ns, settings);
   await store.set('meta', 'settings', settings, ns);
+  settingsCache.set(ns, settings);
   return settings;
 }
 
@@ -438,17 +438,49 @@ export async function setProgress(setId) {
 
 /** Grade a card and persist. Returns the updated record. */
 export async function grade(cardId, quality) {
-  const card = await getCard(cardId);
+  // The learner can leave this course while the reads are in flight.
+  const ns = store.namespace();
+  const [card, stats] = await Promise.all([
+    store.get('srs', cardId, ns),
+    store.get('meta', 'stats', ns),
+  ]);
   if (!card) return null;
   const updated = srs.review(card, quality, Date.now());
-  await putCard(updated);
-  await bumpStat(quality, updated.kind ?? srs.KIND.PHRASE);
+  // Retrying a failed save must never grade a card that was already saved.
+  await store.writeBatch([
+    ['srs', cardId, updated],
+    ['meta', 'stats', bumpStat(stats || {}, quality, updated.kind ?? srs.KIND.PHRASE)],
+    ...await markPractice(ns),
+  ], ns);
   return updated;
 }
 
 /* ---------- daily stats ---------- */
 
 const todayKey = () => new Date().toISOString().slice(0, 10);
+
+// Use a local calendar day for the new goal, without moving any existing
+// UTC-based review statistics or due dates. Only the last seven days matter.
+export function practiceDates(now = new Date()) {
+  return Array.from({ length: 7 }, (_, i) => {
+    const d = new Date(now);
+    d.setDate(d.getDate() + i - 6);
+    return [d.getFullYear(), d.getMonth() + 1, d.getDate()].join('-');
+  });
+}
+
+export async function practiceDays(ns = store.namespace()) {
+  const done = (await store.get('meta', 'practiceDays', ns)) || [];
+  return practiceDates().map(key => done.includes(key));
+}
+
+async function markPractice(ns) {
+  if (ns !== 'en-ja') return [];
+  const dates = practiceDates();
+  const done = (await store.get('meta', 'practiceDays', ns)) || [];
+  if (done.includes(dates.at(-1))) return [];
+  return [['meta', 'practiceDays', dates.filter(k => k === dates.at(-1) || done.includes(k))]];
+}
 
 const EMPTY_DAY = { reviews: 0, again: 0, charReviews: 0, charAgain: 0, drills: 0 };
 
@@ -457,9 +489,8 @@ const EMPTY_DAY = { reviews: 0, again: 0, charReviews: 0, charAgain: 0, drills: 
  * figure on the home screen stays a phrase figure — 40 kana drills
  * shouldn't make it look like you did your phrase reviews.
  */
-async function bumpStat(quality, kind) {
+function bumpStat(stats, quality, kind) {
   const key = todayKey();
-  const stats = (await store.get('meta', 'stats')) || {};
   const day = { ...EMPTY_DAY, ...(stats[key] || {}) };
 
   if (kind === srs.KIND.CHARACTER) {
@@ -471,7 +502,7 @@ async function bumpStat(quality, kind) {
   }
 
   stats[key] = day;
-  await store.set('meta', 'stats', stats);
+  return stats;
 }
 
 export async function todayStats() {
@@ -630,12 +661,12 @@ export async function recordPractice(results) {
 }
 
 /** Drills done today, connector or kana: they keep the streak going like reviews do. */
-async function countDrills(n) {
+export async function countDrills(n, ns = store.namespace(), changes = []) {
   if (!n) return;
   const key = todayKey();
-  const days = (await store.get('meta', 'stats')) || {};
+  const days = (await store.get('meta', 'stats', ns)) || {};
   days[key] = { ...EMPTY_DAY, ...(days[key] || {}), drills: (days[key]?.drills || 0) + n };
-  await store.set('meta', 'stats', days);
+  await store.writeBatch([...changes, ['meta', 'stats', days], ...await markPractice(ns)], ns);
 }
 
 /* ---------- kana mastery (kana.js has the rules) ---------- */

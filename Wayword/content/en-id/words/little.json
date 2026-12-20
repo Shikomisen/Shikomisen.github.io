@@ -20,10 +20,10 @@
     {
       "id": "w-aku",
       "indonesian": "aku",
-      "english": "I, me (casual)",
+      "english": "I, me (familiar)",
       "pos": "pronoun",
-      "registerNotes": "With friends, a partner, family of your own age, and children. With anyone you don't know or who is older, say saya.",
-      "pitfallNote": "Aku goes with kamu. With someone you'd call Bapak or Ibu, stick to saya.",
+      "registerNotes": "Common with friends, family and partners. You can say Aku sudah sampai (I’m here) in a message to someone close.",
+      "pitfallNote": "People choose forms of address separately. You can say Aku sudah sampai, Kak without using kamu.",
       "audio": "audio/id/words/w-aku.mp3",
       "tags": [
         "pronouns",
@@ -36,7 +36,7 @@
       "indonesian": "kamu",
       "english": "you (casual)",
       "pos": "pronoun",
-      "registerNotes": "For friends, people your age or younger, and children. To an older person or a stranger it's too familiar: use their name, or Bapak or Ibu, instead.",
+      "registerNotes": "Use with someone you’re on familiar terms with. If you’re unsure, Mau minum apa? (What would you like to drink?) works without any word for “you”.",
       "audio": "audio/id/words/w-kamu.mp3",
       "tags": [
         "pronouns",
@@ -47,9 +47,9 @@
     {
       "id": "w-anda",
       "indonesian": "Anda",
-      "english": "you (polite)",
+      "english": "you (formal or impersonal)",
       "pos": "pronoun",
-      "registerNotes": "Polite but impersonal: you'll see it on signs, forms and ads, always with a capital A. Face to face, people say Bapak, Ibu or the person's name instead: Ibu mau ke mana? rather than Anda mau ke mana?",
+      "registerNotes": "Write Anda with a capital A. You may hear Silakan masukkan kartu Anda (Please insert your card) at an ATM. When chatting, a name or title often feels warmer.",
       "audio": "audio/id/words/w-anda.mp3",
       "tags": [
         "pronouns",
@@ -172,9 +172,9 @@
     {
       "id": "w-kapan",
       "indonesian": "kapan",
-      "english": "when (in questions)",
+      "english": "when (asking or wondering about a time)",
       "pos": "question",
-      "pitfallNote": "Only for questions: Kapan pulang? (When are you going home?). For 'when' in a statement, use waktu or kalau.",
+      "pitfallNote": "Use kapan in a question or when the time is unknown. Saya belum tahu kapan dia pulang means “I don’t know yet when they’ll be home”. For “when I was little”, use waktu kecil.",
       "audio": "audio/id/words/w-kapan.mp3",
       "tags": [
         "questions"

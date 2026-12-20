@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "gr-no-be",
   "connector": "Saya guru",
-  "gloss": "no am, is or are",
-  "title": "No “to be” — Saya guru",
+  "gloss": "describing people and things",
+  "title": "Saya guru — saying who or what someone is",
   "pattern": "A + B: Saya guru. · Dia capek. · Rumahnya besar.",
-  "explanation": "Indonesian has no word for am, is or are: you put the two parts side by side. Saya guru is 'I'm a teacher' (literally 'I teacher'), Dia capek is 'He's tired' or 'She's tired', and Rumahnya besar is 'The house is big'. There's no word for 'a' either, so guru on its own already means 'a teacher'. Questions work the same way, with your voice rising at the end: Kamu capek? (Are you tired?)",
-  "natural": "Leaving out 'is' is simply correct, in speech and in writing: Kopinya enak (The coffee's good), Hari ini panas (It's hot today). Even 'it is' needs no word: Mahal! is 'It's expensive!'",
-  "stiff": "Adalah exists, but it belongs in written definitions and formal speeches: Jakarta adalah ibu kota Indonesia. Saya adalah guru sounds like a textbook, and adalah never goes before a describing word, so Saya adalah capek is wrong. Ada isn't 'is' either: Saya ada capek is wrong too.",
+  "explanation": "Saya guru means “I’m a teacher”. Say who you mean and then their job. The same pattern works with descriptions. Dia capek can mean “He’s tired” or “She’s tired”. Rumahnya besar means “The house is big”.",
+  "natural": "Try it at a café. Kopinya enak! means “The coffee’s good!” With the coffee right in front of you, Enak! is enough.",
+  "stiff": "Adalah can link two nouns, especially in a definition. Bali adalah sebuah pulau means “Bali is an island”. For a simple introduction, Saya guru sounds natural. For “I’m tired”, just say Saya capek.",
   "examples": [
     {
       "id": "gx-no-be-1",
@@ -35,7 +35,7 @@
         "ok": [
           "adalah guru"
         ],
-        "note": "Saya adalah guru is grammatical, but it sounds like a textbook; people say Saya guru.",
+        "note": "Saya adalah guru is also possible. It puts more emphasis on identifying your role.",
         "why": "Nothing stands for 'am': Saya guru is literally 'I teacher'."
       },
       "audio": "audio/id/grammar/gx-no-be-1.mp3",
@@ -48,7 +48,7 @@
     {
       "id": "gx-no-be-2",
       "indonesian": "Dia capek.",
-      "english": "He's tired.",
+      "english": "He’s tired. / She’s tired.",
       "chunks": [
         {
           "t": "Dia ",

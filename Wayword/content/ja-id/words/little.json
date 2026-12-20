@@ -20,10 +20,10 @@
     {
       "id": "w-aku",
       "indonesian": "aku",
-      "japanese": "僕、あたし（くだけた「私」）",
+      "japanese": "私、僕（親しい間柄で）",
       "pos": "pronoun",
-      "registerNotes": "友達、恋人、同年代の家族、子どもに使います。saya と aku の違いは「私」と「僕・あたし」の違いに近い感覚です。知らない人や年上の人には saya を使いましょう。",
-      "pitfallNote": "aku は kamu とセットです。Bapak や Ibu と呼ぶ相手には saya にしましょう。",
+      "registerNotes": "友達や家族、恋人など親しい人と使います。到着を伝えるメッセージなら Aku sudah sampai（着いたよ）。性別を問わず使えます。",
+      "pitfallNote": "aku を使う時も、相手に合った呼び方を選べます。Aku sudah sampai, Kak のように kamu を使わないこともあります。",
       "audio": "audio/id/words/w-aku.mp3",
       "tags": [
         "代名詞",
@@ -36,7 +36,7 @@
       "indonesian": "kamu",
       "japanese": "あなた、君（くだけた言い方）",
       "pos": "pronoun",
-      "registerNotes": "友達、同年代か年下の人、子どもに使います。年上の人や知らない人にはなれなれしすぎるので、日本語で目上の人を名前や「〜さん」で呼ぶのと同じように、名前か Bapak、Ibu を使います。",
+      "registerNotes": "親しい人に使う「あなた」です。迷ったら Mau minum apa?（何を飲みますか？）のように、相手を呼ぶ言葉を省けます。",
       "audio": "audio/id/words/w-kamu.mp3",
       "tags": [
         "代名詞",
@@ -47,9 +47,9 @@
     {
       "id": "w-anda",
       "indonesian": "Anda",
-      "japanese": "あなた（丁寧）",
+      "japanese": "あなた（改まった場面・案内など）",
       "pos": "pronoun",
-      "registerNotes": "丁寧ですが、よそよそしい言葉です。看板や書類、広告で見かけ、いつも大文字の A で書きます。日本語の「あなた」と同じく面と向かってはあまり使わず、Bapak、Ibu、相手の名前で呼びます：Anda mau ke mana? ではなく Ibu mau ke mana?（どちらへ？）",
+      "registerNotes": "Anda の頭文字は大文字です。ATM の案内なら Silakan masukkan kartu Anda（カードを入れてください）。日常会話では相手の名前や普段の呼び方を使うと親しみが伝わります。",
       "audio": "audio/id/words/w-anda.mp3",
       "tags": [
         "代名詞",
@@ -172,9 +172,9 @@
     {
       "id": "w-kapan",
       "indonesian": "kapan",
-      "japanese": "いつ（疑問文で）",
+      "japanese": "いつ",
       "pos": "question",
-      "pitfallNote": "疑問文専用です：Kapan pulang?（いつ帰るの？）。文の中の「〜するとき」は waktu か kalau を使います。日本語の「いつ」と「とき」の使い分けと同じです。",
+      "pitfallNote": "kapan は直接の質問だけでなく Saya belum tahu kapan dia pulang（あの人がいつ帰るか、まだ分かりません）にも使えます。「子どもの頃」は waktu kecil です。",
       "audio": "audio/id/words/w-kapan.mp3",
       "tags": [
         "質問"

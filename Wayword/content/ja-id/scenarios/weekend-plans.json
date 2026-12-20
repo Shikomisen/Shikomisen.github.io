@@ -142,7 +142,7 @@
           "quality": "wrong",
           "indonesian": "Bukan apa-apa.",
           "japanese": "大したことないよ。",
-          "feedback": "bukan apa-apa は「大したことないよ」で、お礼を言われた時の返事です。「大丈夫」は nggak apa-apa です。",
+          "feedback": "Bukan apa-apa は「大したことじゃないよ」などと、心配するほどではないことを伝えます。アンディが来てもいいとリナに伝えるなら Nggak apa-apa（大丈夫だよ）が自然です。",
           "next": "n6"
         }
       ]
@@ -178,7 +178,7 @@
     "end": {
       "speaker": "narration",
       "indonesian": "",
-      "japanese": "決まりました。土曜の朝6時です。友達同士なら aku と kamu、tidak の代わりに nggak、誘う時は yuk、軽く押す時は dong、確認には ya。saya、Anda、akan、pukul は、知らない人との会話にとっておきましょう。タメ口と敬語の使い分けと同じです。",
+      "japanese": "土曜の朝6時に決まりました。リナが誘う時の yuk と、確認する時の ya を聞き分けましょう。リナは aku と kamu を使いますが、名前で呼び合う友達も、代名詞を省く友達もいます。",
       "end": true,
       "options": []
     }

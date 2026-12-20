@@ -87,6 +87,7 @@
   "study.back": "← Kembali",
   "study.tapToReveal": "Ketuk untuk melihat",
   "study.showAnswer": "Lihat jawaban",
+  "study.saveFailed": "Hasil latihan belum tersimpan. Periksa ruang penyimpanan yang tersedia, lalu coba lagi.",
   "study.repeat": "Sekali lagi",
   "study.comingBack_one": "{n} kartu yang terlewat akan kembali",
   "study.comingBack_other": "{n} kartu yang terlewat akan kembali",

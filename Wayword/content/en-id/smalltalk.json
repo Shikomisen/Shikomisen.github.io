@@ -95,8 +95,8 @@
       "id": "sml-08",
       "indonesian": "Mau ke mana?",
       "english": "Where are you off to?",
-      "registerNotes": "From neighbours and people you pass, often with your title: Mau ke mana, Mbak?",
-      "cultureNote": "It's a greeting, like 'how's it going?', not nosiness. Nobody expects details, and a vague answer is perfectly polite.",
+      "registerNotes": "You might hear Mau ke mana, Mbak? from a neighbour as you leave home.",
+      "cultureNote": "Sometimes this is just a greeting. A short reply such as Ke warung sebentar (Just popping out to the shop) works well.",
       "audio": "audio/id/sml-08.mp3",
       "tags": [
         "smalltalk",
@@ -134,9 +134,9 @@
       "id": "sml-11",
       "indonesian": "Sudah makan?",
       "english": "Have you eaten?",
-      "registerNotes": "Answer Sudah (yes, already) or Belum (not yet). Sudah, terima kasih is always safe.",
-      "pitfallNote": "Don't answer ya or tidak: sudah and belum are the yes and no to any Sudah …? question.",
-      "cultureNote": "A friendly greeting, especially around mealtimes. It shows care rather than inviting you to eat.",
+      "registerNotes": "If you’ve eaten, reply Sudah. If you haven’t, Belum. To ask back, try Kamu sendiri? (How about you?).",
+      "pitfallNote": "With friends you’ll often hear Udah makan? — Udah.",
+      "cultureNote": "This can be a way of checking in or the start of an invitation. Listen for Makan bareng, yuk (Let’s eat together).",
       "audio": "audio/id/sml-11.mp3",
       "tags": [
         "smalltalk",

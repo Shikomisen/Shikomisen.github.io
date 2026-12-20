@@ -5,9 +5,9 @@
   "gloss": "doing; having",
   "title": "ber- verbs",
   "pattern": "ber- + root: bekerja, bermain, berkeluarga · in speech: kerja, main",
-  "explanation": "ber- makes a verb about what someone does or has, rather than something done to an object: berjalan (to walk), bekerja (to work), bermain (to play), berenang (to swim). On a noun it means having or using it: berkeluarga (to have a family), bersepeda (to ride a bike), berbahaya (dangerous, from bahaya, danger). In conversation it usually drops and you hear just the root: Kerja di mana? (Where do you work?), Main ke rumah, ya (Come over some time). It stays where the root alone means something else or isn't a verb: berangkat (to set off, while angkat is to lift), berhenti (to stop), berkeluarga. The spelling shrinks in a few words, so look up the root: berenang (renang), bekerja (kerja), belajar (ajar).",
-  "natural": "In writing, on forms and when you want to sound careful: Saya bekerja di bank is a good answer to an official. In everyday polite conversation the short form is just as good: Saya kerja di bank.",
-  "stiff": "Every ber- in a chat with friends sounds like a schoolbook: Mari kita berjalan-jalan is textbook, Jalan-jalan, yuk! is what people say. Don't drop it from a noun, though: Dia sudah berkeluarga, never Dia sudah keluarga.",
+  "explanation": "Ber- often forms a verb for an activity, as in bermain (play) and bersepeda (ride a bike). It can also describe a state. Berkeluarga means to have a family. You’ll see spelling changes in bekerja (kerja), berenang (renang) and belajar (ajar).",
+  "natural": "You can say Saya bekerja di bank or Saya kerja di bank (I work at a bank). The shorter version is common in conversation. Both can be polite.",
+  "stiff": "Learn the short forms one by one. Main ke rumah, ya is a friendly invitation to come over. In Kita berangkat jam tujuh (We leave at seven), keep ber-. Angkat means “lift”.",
   "examples": [
     {
       "id": "gx-ber-1",
@@ -152,7 +152,7 @@
         "ok": [
           "bermain"
         ],
-        "note": "Bermain ke rumah is correct too, but in a spoken invitation it sounds like a schoolbook.",
+        "note": "Bermain ke rumah is possible too. Main ke rumah is the usual invitation among friends.",
         "why": "In speech the ber- drops: main ke rumah is the everyday way to say come over."
       },
       "audio": "audio/id/grammar/gx-ber-4.mp3",

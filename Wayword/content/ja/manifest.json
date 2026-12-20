@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "language": "ja",
   "speaker": "en",
+  "quickPractice": [{ "id": "daily", "file": "content/ja/daily-practice.json" }],
   "register": "polite",
   "generatedFor": "Wayword",
   "notes": "Adding a category = add a file to content/ + one entry here. No app code changes. `register` is the default for phrases that don't declare their own — every phrase is polite unless it says otherwise (the casual set does). Categories appear under the group they name; `starter` categories go into the deck when the placement quiz finishes, the rest are added from Learn. `decks` are word and sentence decks (`kind`: words | sentences) and follow the same rules; a sentence's `chunks` name the words it uses by id, which is what links a word to the sentences it appears in. `listening` is the listening drill (README §6.8). `levels` order everything (README §7.10): each entry names its `level`, and `step` orders the next-step path within it. `lessons` are the Grammar tab: one file per grammar point or connector, with its explanation and example sentences; the drills are built from each example's `chunks`, `gap` and `combine`.",

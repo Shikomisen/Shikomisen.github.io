@@ -29,7 +29,7 @@
           "quality": "awkward",
           "indonesian": "Saya ingin memesan sebuah nasi goreng.",
           "japanese": "ナシゴレンを一皿注文したく思います。",
-          "feedback": "通じますが、書き言葉のようです。ingin や memesan は文章向きの言葉で、sebuah（ひとつの）も注文には要りません。丁寧にしようとするほど堅くなるので、mau pesan か、nasi goreng satu だけで十分です。",
+          "feedback": "料理1人前を数えるのに sebuah は不自然です。短く Nasi goreng satu, ya と頼むか、文にするなら Saya mau pesan satu porsi nasi goreng と言えます。",
           "next": "n2"
         }
       ]

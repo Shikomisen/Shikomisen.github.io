@@ -102,10 +102,10 @@
     },
     {
       "id": "eme-09",
-      "indonesian": "Saya alergi kacang.",
+      "indonesian": "Saya alergi kacang tanah.",
       "english": "I'm allergic to peanuts.",
-      "registerNotes": "Swap in what you react to: alergi udang (prawns), alergi telur (eggs). For a serious allergy, have it written on your phone too.",
-      "pitfallNote": "Kacang covers peanuts, beans and most nuts, and peanuts are everywhere: in satay sauce (bumbu kacang) and gado-gado, for a start.",
+      "registerNotes": "Name the ingredient after alergi. Saya alergi udang means “I’m allergic to shrimp”.",
+      "pitfallNote": "Kacang can refer to several kinds of beans and nuts. Kacang tanah specifically means peanuts.",
       "audio": "audio/id/eme-09.mp3",
       "tags": [
         "emergency",

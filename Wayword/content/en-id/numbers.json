@@ -108,10 +108,10 @@
     },
     {
       "id": "num-09",
-      "indonesian": "Maaf, uangnya seratus ribu. Ada kembalian?",
-      "english": "Sorry, I've only got a hundred thousand. Have you got change?",
-      "registerNotes": "Kembalian is change. Small stalls and drivers often can't break a big note, and may ask you Ada uang kecil? (Anything smaller?).",
-      "cultureNote": "Keep small notes for warungs, ojeks and parking attendants; starting with maaf acknowledges the nuisance of a big note.",
+      "indonesian": "Maaf, kalau pakai uang seratus ribu, ada kembaliannya?",
+      "english": "Excuse me, do you have change for a hundred-thousand-rupiah note?",
+      "registerNotes": "Ask before handing over a large note. Ada uang kecil? means “Do you have anything smaller?”",
+      "cultureNote": "If you have the exact amount, say Ini uang pas (Here’s the exact change).",
       "audio": "audio/id/num-09.mp3",
       "tags": [
         "money"
@@ -121,7 +121,7 @@
     {
       "id": "num-10",
       "indonesian": "Uangnya pas, ya.",
-      "english": "That's the exact money.",
+      "english": "Here’s the exact amount.",
       "registerNotes": "Say it as you hand over the exact amount. Staff may ask Ada uang pas? (Have you got the exact money?).",
       "audio": "audio/id/num-10.mp3",
       "tags": [
@@ -172,7 +172,7 @@
       "indonesian": "Jam setengah empat.",
       "english": "Half past three.",
       "registerNotes": "Jam goes first for clock times: jam tiga (three o’clock), jam setengah empat (half past three).",
-      "pitfallNote": "Setengah empat means halfway to four, so 3:30, not 4:30. English speakers get this wrong and turn up an hour late.",
+      "pitfallNote": "Think of setengah empat as halfway to four. Compare setengah empat (3:30) with setengah lima (4:30).",
       "audio": "audio/id/num-14.mp3",
       "tags": [
         "time"

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "sentences-everyday",
   "title": "Everyday Sentences",
-  "description": "Short sentences from the first words: wanting, having, where things are, and saying no. Notice what's missing: no 'is', no 'a' or 'the', and verbs that never change.",
+  "description": "Say what you want, what you have and where things are. Listen for the difference between sudah (already) and belum (not yet).",
   "items": [
     {
       "id": "s-01",
@@ -104,7 +104,7 @@
           "w": "w-di-mana"
         }
       ],
-      "registerNotes": "Kamu is for someone your age or younger. To an older person, put Bapak or Ibu in its place: Ibu tinggal di mana?",
+      "registerNotes": "Use kamu if you’re already on familiar terms. Otherwise, try Tinggal di mana? or use the person’s usual title, as in Ibu tinggal di mana?",
       "pitfallNote": "No 'do' and no change of order: the question word sits where the answer goes, as in Saya tinggal di Jakarta.",
       "audio": "audio/id/sentences/s-04.mp3",
       "tags": [
@@ -160,8 +160,8 @@
           "w": "w-makan"
         }
       ],
-      "pitfallNote": "Makan doesn't change for the past: sudah (already) does that job.",
-      "cultureNote": "The usual answer to Sudah makan?, a friendly greeting rather than an invitation. If you haven't, the answer is Belum (not yet).",
+      "pitfallNote": "Sudah says you’ve eaten already. To say when you ate, you can just add a time word, as in Tadi saya makan (I ate earlier).",
+      "cultureNote": "Sudah makan? can be a friendly check-in or lead to an invitation. If you haven’t eaten, try Belum. Mau makan bareng? (Not yet. Want to eat together?).",
       "audio": "audio/id/sentences/s-06.mp3",
       "tags": [
         "food",

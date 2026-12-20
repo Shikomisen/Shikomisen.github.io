@@ -7,7 +7,7 @@
   "pattern": "Bapak mau minum apa? · Namanya siapa? · di mana / ke mana / dari mana",
   "explanation": "The question words are apa (what), siapa (who), kapan (when), berapa (how much, how many), kenapa (why) and bagaimana (how). 'Where' comes in three, like 'where', 'where to' and 'where from': di mana, ke mana and dari mana. Unlike English, the question word can sit where the answer would go, and nothing else moves: Kamu mau apa? (What do you want?) is literally 'You want what?', and the answer is Saya mau kopi. It can also go first: Apa ini? and Ini apa? both mean 'What's this?'",
   "natural": "Putting the question word at the end is the everyday, friendly way: Namanya siapa? (What's your name?), Rumahnya di mana? (Where do you live?), Harganya berapa? (How much is it?)",
-  "stiff": "Names are asked with siapa (who), not apa. Di mana is only for where something is: 'Where are you going?' is Mau ke mana? and never Mau di mana? Kenapa is the spoken 'why'; mengapa is for writing.",
+  "stiff": "Mau ke mana? asks where you’re heading. When you’re choosing a place to sit, Mau di mana? means “Where would you like to sit?”. Use siapa when asking someone’s name.",
   "examples": [
     {
       "id": "gx-questions-1",

@@ -158,8 +158,8 @@
         },
         {
           "phraseId": "sho-11",
-          "quality": "awkward",
-          "feedback": "市場の店はほとんどが現金のみ。支払い方法は値切る前に聞きましょう。あとからでは遅いです。",
+          "quality": "good",
+          "feedback": "カード払いができるかを確認しています。QR 決済なら Bisa bayar pakai QRIS? と聞けます。使える支払い方法はお店によって違います。",
           "next": "end"
         },
         {

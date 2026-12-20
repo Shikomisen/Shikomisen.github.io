@@ -7,7 +7,7 @@
   "pattern": "Bapak mau minum apa? · Namanya siapa? · di mana / ke mana / dari mana",
   "explanation": "疑問詞は apa（何）、siapa（だれ）、kapan（いつ）、berapa（いくら、いくつ）、kenapa（なぜ）、bagaimana（どう）。「どこ」は3つあり、「どこに・どこへ・どこから」にあたります：di mana、ke mana、dari mana。疑問詞は答えが入る場所にそのまま置けばよく、ほかは何も動きません。この点は日本語と同じです：Kamu mau apa?（何がほしいの？）は直訳すると「あなた ほしい 何」で、答えは Saya mau kopi。文の最初にも置けます：Apa ini? も Ini apa? も「これは何？」",
   "natural": "疑問詞を最後に置くのが、ふだんの親しみやすい聞き方です：Namanya siapa?（お名前は？）、Rumahnya di mana?（お住まいはどちらですか）、Harganya berapa?（いくらですか）",
-  "stiff": "名前は apa（何）ではなく siapa（だれ）で聞きます。「お名前は何ですか」につられないように。di mana はものや人がいる場所だけ：「どこへ行くの？」は Mau ke mana? で、Mau di mana? とは言いません。kenapa は話し言葉の「なぜ」、mengapa は書き言葉です。",
+  "stiff": "Mau ke mana? は行き先を聞く「どこへ行くの？」です。席を選んでいる時の Mau di mana? は「どこに座りたい？」。名前を聞く時は siapa を使います。",
   "examples": [
     {
       "id": "gx-questions-1",

@@ -59,9 +59,9 @@
     },
     {
       "id": "tra-05",
-      "indonesian": "Saya tunggu di depan pintu masuk, ya.",
-      "japanese": "入口の前で待っています。",
-      "registerNotes": "運転手から電話やメッセージで Posisinya di mana?（今どこですか？）と聞かれることがよくあります。di depan（〜の前）や di sebelah（〜の隣）で目印を伝えましょう。di depan pintu masuk（入口の前）のように、「前」が先に来ます。",
+      "indonesian": "Saya tunggu di pintu masuk, ya, Pak.",
+      "japanese": "入口で待っていますね。（Pak と呼ぶ運転手に）",
+      "registerNotes": "運転手から Posisinya di mana?（今どこですか？）とメッセージが来たら、もう着いている場合は Saya sudah di pintu masuk（もう入口にいます）と返せます。",
       "audio": "audio/id/tra-05.mp3",
       "tags": [
         "交通",
@@ -72,9 +72,8 @@
     {
       "id": "tra-06",
       "indonesian": "Kiri, Pak!",
-      "japanese": "降ります！",
-      "registerNotes": "アンコット（乗り合いミニバス）や路線バスで降りたい時の言い方。kiri は「左」で、「左の路肩に寄せて」という意味です。インドネシアは日本と同じ左側通行です。",
-      "cultureNote": "アンコットは降りる時に運転手に払うので、小額のお札を用意しておきましょう。",
+      "japanese": "ここで降ります！（乗り合いミニバスで）",
+      "registerNotes": "アンコットでは Kiri, Pak! と言うと「左に寄せて降ろしてください」の意味になります。タクシーなら Berhenti di sini saja, Pak（ここで止めてください）が伝わりやすいです。",
       "audio": "audio/id/tra-06.mp3",
       "tags": [
         "交通",

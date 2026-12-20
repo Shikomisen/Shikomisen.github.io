@@ -166,7 +166,7 @@
     {
       "id": "s-23",
       "indonesian": "Rumah sakitnya di depan masjid.",
-      "japanese": "病院はモスクの向かいです。",
+      "japanese": "病院はモスクの前です。",
       "chunks": [
         {
           "t": "Rumah sakitnya ",
@@ -181,7 +181,7 @@
           "w": "w-masjid"
         }
       ],
-      "registerNotes": "di depan は「〜の前」で、道をはさむと「向かい」の意味になります。モスクはたいていどの地域にもあるので、いい目印です。",
+      "registerNotes": "di depan は目印の「前」を表します。道などをはさんだ向かい側だとはっきり伝えるなら di seberang masjid です。",
       "audio": "audio/id/sentences/s-23.mp3",
       "tags": [
         "道案内",

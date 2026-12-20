@@ -54,8 +54,8 @@
     "verbForms": []
   },
   "copy": {
-    "placementLede": "{n}枚のカードで、「はじめの一歩」と「基礎」のフレーズのカテゴリーから2枚ずつチェックします。それぞれ、すでに知っているかどうかを選ぶだけ。入力も採点もありません — 各カードをどこから復習に入れるかを決めるためのものです。",
-    "placementAside": "インドネシア語は、とても始めやすい言葉です。アルファベットで書き、ほぼローマ字読みのとおりに発音でき、動詞の活用もありません。このチェックで、もう知っていることを見つけて、ちょうどいいところから始められます。テストではありません。",
+    "placementLede": "「はじめの一歩」と「基礎」からインドネシア語の短いフレーズが{n}枚出ます。意味がわかるか、自分でも言えるかを選ぶと、おすすめの開始レベルと復習のタイミングが決まります。",
+    "placementAside": "同じ意味でも、話す相手によって言い方が変わります。Sudah makan? も、くだけた Udah makan? も「もう食べた？」です。",
     "lessonsTitle": "文法・つなぎ言葉",
     "lessonsTab": "文法",
     "lessonsLede": "インドネシア語の文のしくみ。まず語順、否定、質問の作り方。次に文と文をつなぐ言葉、そして実際の会話に出てくる接頭辞・接尾辞。説明を読んで、例文で練習しましょう。",
@@ -72,7 +72,7 @@
       "id": "first-steps",
       "icon": "🌱",
       "title": "はじめの一歩",
-      "description": "インドネシア語をこれから始める人へ。あいさつ、数字、最初の単語、そして文の組み立て：「〜です」にあたる言葉がないこと、名詞が先で形容詞が後、ini と itu、tidak と bukan の否定、質問の作り方、時制のかわりに使う sudah や akan などの時の言葉。"
+      "description": "あいさつをする、値段を聞く、一日のことを話す。短い文での説明、ini と itu、質問、tidak と bukan による否定、sudah と belum の使い分けを練習します。"
     },
     {
       "id": "basic",
@@ -585,7 +585,7 @@
     {
       "id": "sentence",
       "title": "文の組み立て",
-      "description": "「〜です」がいらないこと、ini と itu、代名詞、持ち主の言い方、名詞が先で形容詞が後。"
+      "description": "人や物の説明、相手の呼び方、持ち主の表し方、ini と itu の使い分け。"
     },
     {
       "id": "asking",
@@ -595,7 +595,7 @@
     {
       "id": "verbs",
       "title": "動詞と時",
-      "description": "形の変わらない動詞、mau と bisa、時制のかわりの時の言葉、「〜へ」と「〜から」、数え方、ていねいな頼み方。"
+      "description": "時を表す言葉、mau と bisa、行き先と出発点、数え方、ていねいな頼み方。"
     },
     {
       "id": "chain",
@@ -643,7 +643,7 @@
       "id": "gr-no-be",
       "order": 1,
       "file": "content/ja-id/grammar/no-be.json",
-      "title": "Saya guru — 「です」はいらない",
+      "title": "Saya guru で自己紹介",
       "group": "sentence",
       "level": "first-steps"
     },
@@ -731,7 +731,7 @@
       "id": "gr-verbs",
       "order": 12,
       "file": "content/ja-id/grammar/verbs.json",
-      "title": "動詞は形が変わらない",
+      "title": "動詞と時の表し方",
       "group": "verbs",
       "level": "first-steps"
     },

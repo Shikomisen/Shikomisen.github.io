@@ -83,7 +83,7 @@
       "indonesian": "sudah",
       "japanese": "もう〜した、済んだ",
       "pos": "adverb",
-      "registerNotes": "済んだことを表します：Saya sudah makan（もう食べました）。日本語の「もう〜した？」「まだ」とよく似ていて、Sudah …? と聞かれたら、ya や tidak ではなく Sudah か Belum で答えます。くだけると udah。",
+      "registerNotes": "Saya sudah makan は「もう食べました」。Sudah makan? への短い答えは Sudah（もう食べた）、Belum（まだ）。会話では udah とも言います。",
       "audio": "audio/id/words/w-sudah.mp3",
       "tags": [
         "必須",
@@ -96,7 +96,7 @@
       "indonesian": "belum",
       "japanese": "まだ〜ない",
       "pos": "adverb",
-      "registerNotes": "belum は「これからするかも」という含みのある否定です：Sudah makan? に Belum（まだです）、Saya belum pernah ke Bali（まだバリに行ったことがありません）。ここで tidak と言うと「絶対にしない」のように聞こえます。",
+      "registerNotes": "Saya belum makan は「まだ食べていません」。Saya tidak makan daging（肉は食べません）と比べてみましょう。",
       "audio": "audio/id/words/w-belum.mp3",
       "tags": [
         "必須",

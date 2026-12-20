@@ -5,9 +5,9 @@
   "gloss": "〜ない（否定）",
   "title": "tidak と bukan — 〜ない",
   "pattern": "tidak + 動詞・形容詞 · bukan + 名詞 · …, bukan?",
-  "explanation": "「〜ない」には2つの言葉があり、後に来る言葉で決まります。tidak は動詞と形容詞の前：Saya tidak makan daging（私は肉を食べません）、Ini tidak pedas（これは辛くないです）。bukan は名詞の前で、「〜ではない」と言う時に使います：Saya bukan guru（私は先生ではありません）、Ini bukan kopi（これはコーヒーではありません）。「先生じゃない」のように名詞を打ち消す時が bukan、それ以外は tidak と考えると分かりやすいです。くだけた会話では tidak は nggak になりますが、bukan は bukan のままです。",
+  "explanation": "動詞や形容詞を打ち消す基本の言葉は tidak です。Saya tidak makan daging（肉は食べません）、Ini tidak pedas（これは辛くありません）。名詞で「〜ではない」と言う時は bukan です。Ini bukan kopi（これはコーヒーではありません）。会話では tidak の代わりに nggak もよく使います。",
   "natural": "文の最後に bukan を付けると、「〜ですよね？」と確かめる言い方になります：Ini hotelnya, bukan?（ここがそのホテルですよね？）。会話ではこれを短くして kan と言ったり、やわらかい ya に変えたりします。",
-  "stiff": "名詞の前に tidak を使うのが定番のまちがいです：Saya tidak guru ではなく Saya bukan guru。nggak は友達用なので、年上の知らない人や役所では tidak と言いましょう。",
+  "stiff": "「先生ではありません」は Saya bukan guru です。誤解を解く時などには、Bukannya saya tidak mau, tapi saya harus kerja（嫌なわけじゃなくて、仕事があるんです）のように、文全体を打ち消す使い方もあります。",
   "examples": [
     {
       "id": "gx-tidak-bukan-1",
@@ -154,7 +154,7 @@
           "ya"
         ],
         "note": "ya でもかまいません。よりやわらかく、ふだんよく使う言い方です。",
-        "why": "orang Jakarta は名詞なので、確かめる言葉は bukan（〜ですよね）。"
+        "why": "文末の bukan? は「〜ですよね？」という確認です。会話では kan? もよく使います。"
       },
       "audio": "audio/id/grammar/gx-tidak-bukan-4.mp3",
       "tags": [

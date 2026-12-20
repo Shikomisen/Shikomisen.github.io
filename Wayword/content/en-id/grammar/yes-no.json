@@ -7,7 +7,7 @@
   "pattern": "Ini pedas? (voice rising) · Apakah …? (formal) · Ada? — Ada. / Tidak ada.",
   "explanation": "A statement becomes a yes-or-no question just by raising your voice at the end: Ini pedas? (Is this spicy?) uses the same words as Ini pedas (This is spicy). In writing and formal speech, apakah goes at the front: Apakah ada pertanyaan? (Are there any questions?). To answer, repeat the question's key word rather than just saying ya: Ada air? — Ada. Bisa? — Bisa. For no, use the matching negative: Tidak ada, Bukan, or Belum (not yet) for a question with sudah.",
   "natural": "Iya is the everyday spoken yes, and a quiet ya, ya shows you're listening. Repeating the key word sounds natural and friendly: Suka? — Suka! (Do you like it? — I do!)",
-  "stiff": "Answering every question with ya or tidak sounds foreign: to Ini kopi? the no is Bukan, and to Sudah makan? it's Belum (not yet), never tidak. Apakah in everyday conversation sounds like a form or the news.",
+  "stiff": "Match the answer to the question. Ini kopi? — Bukan, ini teh. (Is this coffee? — No, it’s tea.) Sudah makan? — Belum. (Have you eaten? — Not yet.) Save Apakah …? for a more formal question.",
   "examples": [
     {
       "id": "gx-yes-no-1",

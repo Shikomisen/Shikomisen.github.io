@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "gr-verbs",
   "connector": "makan",
-  "gloss": "形が変わらない動詞",
-  "title": "動詞は形が変わらない",
+  "gloss": "いつのことかを伝える",
+  "title": "動詞と時の表し方",
   "pattern": "saya / dia / mereka makan · kemarin / besok / nanti + …",
-  "explanation": "インドネシア語の動詞は形が1つだけで、だれがしても、いつのことでも変わりません：saya makan、dia makan、mereka makan。「食べる・食べた・食べている・食べます」がどれも makan です。日本語のような活用（ます形・た形・て形…）がないので、覚えることがぐっと減ります。「を」「が」のような助詞もなく、英語と同じ「主語・動詞・目的語」の順番で意味が決まります：saya lihat dia は「私が彼女を見る」。いつのことかは、kemarin（昨日）、tadi（さっき）、besok（明日）、nanti（あとで）のような言葉や、その場の状況で分かります：Kemarin kami makan di warung（昨日、私たちはワルンで食べました）。",
-  "natural": "時を表す言葉は一度、ふつうは文の最初に言えば、あとはそのまま続けます：Kemarin saya ke pantai. Saya berenang, lalu makan ikan（昨日は海に行きました。泳いで、それから魚を食べました）。tadi（さっき）と nanti（あとで）は毎回の会話に出てくるので、早めに覚えましょう。",
-  "stiff": "過去形を探す必要はありません：kemarin saya makan だけで完全な文です。ていねいな話し方や書き言葉では、kerja が bekerja、beli が membeli のように多くの動詞に接頭辞が付きますが、これも時や人を表すものではありません。中級で学びます。",
+  "explanation": "Saya makan（私は食べます）、dia makan（あの人は食べます）、mereka makan（あの人たちは食べます）。人や時が変わっても makan は同じ形です。Kemarin saya makan di sini（昨日ここで食べました）、Besok saya makan di sini（明日ここで食べます）のように、時間を表す言葉を添えます。",
+  "natural": "友達に Tadi makan di mana?（さっきどこで食べたの？）と聞かれたら、Di warung dekat kantor（職場の近くの食堂で）だけで自然です。いつの話かはもう伝わっています。",
+  "stiff": "beli と membeli はどちらも「買う」、dibeli は「買われる」です。こうした形の違いは話し方や文の組み立てに関係します。過去のことだからといって語尾を変える必要はありません。",
   "examples": [
     {
       "id": "gx-verbs-1",

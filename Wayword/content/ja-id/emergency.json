@@ -102,10 +102,10 @@
     },
     {
       "id": "eme-09",
-      "indonesian": "Saya alergi kacang.",
+      "indonesian": "Saya alergi kacang tanah.",
       "japanese": "ピーナッツのアレルギーがあります。",
-      "registerNotes": "反応する物を入れ替えて：alergi udang（エビ）、alergi telur（卵）。重いアレルギーなら、スマホに書いて見せられるようにもしておきましょう。alergi は日本語の「アレルギー」と同じ語源です。",
-      "pitfallNote": "kacang はピーナッツだけでなく、豆類やほとんどのナッツ類を指します。ピーナッツは、サテのソース（bumbu kacang）やガドガドをはじめ、あらゆる料理に使われています。",
+      "registerNotes": "alergi のあとに食材の名前を続けます。Saya alergi udang は「エビのアレルギーがあります」です。",
+      "pitfallNote": "kacang は豆類やナッツ類を広く指します。ピーナッツは kacang tanah（落花生）と言います。",
       "audio": "audio/id/eme-09.mp3",
       "tags": [
         "緊急",

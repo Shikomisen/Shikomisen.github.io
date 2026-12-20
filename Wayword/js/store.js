@@ -56,7 +56,13 @@ function openDB(ns) {
       if (!settled) { settled = true; fallbackFor.add(ns); resolve(null); }
     }, 2000);
 
-    const req = indexedDB.open(namesFor(ns).db, DB_VERSION);
+    let req;
+    try { req = indexedDB.open(namesFor(ns).db, DB_VERSION); }
+    catch {
+      clearTimeout(bail);
+      fallbackFor.add(ns);
+      return resolve(null);
+    }
     req.onupgradeneeded = () => {
       const db = req.result;
       for (const name of STORES) {
@@ -64,7 +70,7 @@ function openDB(ns) {
       }
     };
     req.onsuccess = () => {
-      if (settled) return;
+      if (settled) { req.result.close(); return; }
       settled = true; clearTimeout(bail); resolve(req.result);
     };
     req.onerror = () => {
@@ -86,14 +92,25 @@ const fallback = {
     const raw = localStorage.getItem(lsKey(ns, store, key));
     return raw === null ? undefined : JSON.parse(raw);
   },
-  set(ns, store, key, value) {
-    localStorage.setItem(lsKey(ns, store, key), JSON.stringify(value));
-  },
-  del(ns, store, key) {
-    localStorage.removeItem(lsKey(ns, store, key));
-  },
-  getAll(ns, store) {
-    return this.entries(ns, store).map(([, value]) => value);
+  write(ns, rows) {
+    // Keep the existing per-record layout for browsers without IndexedDB.
+    // If a later write hits the quota, undo the earlier changes in reverse.
+    const undo = [];
+    try {
+      for (const row of rows) {
+        const k = lsKey(ns, row[0], row[1]);
+        const old = localStorage.getItem(k);
+        if (row.length === 2) localStorage.removeItem(k);
+        else localStorage.setItem(k, JSON.stringify(row[2]));
+        undo.push([k, old]);
+      }
+    } catch (error) {
+      for (const [k, old] of undo.reverse()) {
+        if (old === null) localStorage.removeItem(k);
+        else localStorage.setItem(k, old);
+      }
+      throw error;
+    }
   },
   entries(ns, store) {
     const prefix = lsKey(ns, store, '');
@@ -115,98 +132,143 @@ const fallback = {
   },
 };
 
-/* ---------- public API ---------- */
+/* ---------- transactions and interrupted writes ---------- */
 
-function tx(db, store, mode, fn) {
+// A successful request can still be rolled back at commit (e.g. quota).
+// Resolve only when the entire transaction commits, including bulk writes.
+function tx(db, stores, mode, fn) {
   return new Promise((resolve, reject) => {
-    const t = db.transaction(store, mode);
-    const req = fn(t.objectStore(store));
-    t.onerror = () => reject(t.error);
-    if (req) {
-      req.onsuccess = () => resolve(req.result);
-      req.onerror = () => reject(req.error);
-    } else {
-      t.oncomplete = () => resolve();
+    const t = db.transaction(stores, mode);
+    t.onabort = () => reject(t.error || new Error('Transaction aborted'));
+    try {
+      const result = fn(t);
+      t.oncomplete = () => resolve(result);
+    } catch (error) {
+      t.abort();
+      reject(error);
     }
   });
 }
 
+// If a write fails after opening IndexedDB, the other cards can still be
+// there. Keep just the changed records in one durable batch per namespace.
+// [store, key] deletes, [store, key, value] replaces. Each read, including
+// a backup after reopening the app, sees these over the last committed data.
+const pendingKey = (ns) => `${namesFor(ns).ls}:pending`;
+
+function pendingFor(ns) {
+  let raw;
+  try { raw = localStorage.getItem(pendingKey(ns)); }
+  catch { return []; } // localStorage blocked but IndexedDB may still work
+  return raw ? JSON.parse(raw) : [];
+}
+
+function overlay(entries, changes, store) {
+  if (!changes.length) return entries;
+  const merged = new Map(entries);
+  for (const row of changes) {
+    if (row[0] !== store) continue;
+    if (row.length === 2) merged.delete(row[1]);
+    else merged.set(row[1], row[2]);
+  }
+  return [...merged];
+}
+
+// Serialise writes and resets per namespace, including the fallback step.
+// Two failed transactions must never replace one another's pending data.
+const writing = new Map();
+function inOrder(ns, write) {
+  const previous = writing.get(ns) || Promise.resolve();
+  const work = previous.then(write, write);
+  writing.set(ns, work);
+  return work;
+}
+
+/** Save records together, including a card and its daily statistics. */
+export function writeBatch(changes, ns = current) {
+  return inOrder(ns, async () => {
+    const db = await openDB(ns);
+    const pending = pendingFor(ns);
+    if (!db && !pending.length) return fallback.write(ns, changes);
+    const merged = new Map();
+    for (const row of [...pending, ...changes]) merged.set(`${row[0]}:${row[1]}`, row);
+    const batch = [...merged.values()];
+    const stores = [...new Set(batch.map(([name]) => name))];
+    try {
+      if (!db) throw new Error('IndexedDB unavailable');
+      await tx(db, stores, 'readwrite', (t) => {
+        for (const row of batch) {
+          const os = t.objectStore(row[0]);
+          if (row.length === 2) os.delete(row[1]);
+          else os.put(row[2], row[1]);
+        }
+      });
+    } catch {
+      // setItem replaces the entire batch atomically, or throws if the
+      // fallback too is full. Never acknowledge an unsaved review.
+      localStorage.setItem(pendingKey(ns), JSON.stringify(batch));
+      return;
+    }
+    if (pending.length) localStorage.removeItem(pendingKey(ns));
+  });
+}
+
+/* ---------- public API ---------- */
+
 export async function get(store, key, ns = current) {
   const db = await openDB(ns);
-  if (!db || fallbackFor.has(ns)) return fallback.get(ns, store, key);
-  try { return await tx(db, store, 'readonly', (s) => s.get(key)); }
-  catch { return fallback.get(ns, store, key); }
+  const pending = pendingFor(ns).find(([s, k]) => s === store && k === key);
+  if (pending) return pending[2];
+  if (!db) return fallback.get(ns, store, key);
+  return (await tx(db, store, 'readonly', (t) => t.objectStore(store).get(key))).result;
 }
 
 export async function set(store, key, value, ns = current) {
-  const db = await openDB(ns);
-  if (!db || fallbackFor.has(ns)) return fallback.set(ns, store, key, value);
-  try { return await tx(db, store, 'readwrite', (s) => s.put(value, key)); }
-  catch { return fallback.set(ns, store, key, value); }
+  return writeBatch([[store, key, value]], ns);
 }
 
 export async function del(store, key, ns = current) {
-  const db = await openDB(ns);
-  if (!db || fallbackFor.has(ns)) return fallback.del(ns, store, key);
-  try { return await tx(db, store, 'readwrite', (s) => s.delete(key)); }
-  catch { return fallback.del(ns, store, key); }
+  return writeBatch([[store, key]], ns);
 }
 
 export async function getAll(store, ns = current) {
   const db = await openDB(ns);
-  if (!db || fallbackFor.has(ns)) return fallback.getAll(ns, store);
-  try { return await tx(db, store, 'readonly', (s) => s.getAll()); }
-  catch { return fallback.getAll(ns, store); }
+  // The usual review queue needs only values, not a second copy of every key.
+  if (db && !pendingFor(ns).length) {
+    return (await tx(db, store, 'readonly', (t) => t.objectStore(store).getAll())).result;
+  }
+  return (await entries(store, ns)).map(([, value]) => value);
 }
 
 /** Every [key, value] in a store — what a backup needs (getAll drops the keys). */
 export async function entries(store, ns = current) {
   const db = await openDB(ns);
-  if (!db || fallbackFor.has(ns)) return fallback.entries(ns, store);
-  try {
-    return await new Promise((resolve, reject) => {
-      const t = db.transaction(store, 'readonly');
-      const os = t.objectStore(store);
-      // Both come back in key order, so they pair up.
-      const keys = os.getAllKeys();
-      const values = os.getAll();
-      t.oncomplete = () => resolve(keys.result.map((key, i) => [key, values.result[i]]));
-      t.onerror = () => reject(t.error);
-    });
-  } catch {
-    return fallback.entries(ns, store);
-  }
+  const pending = pendingFor(ns);
+  if (!db) return overlay(fallback.entries(ns, store), pending, store);
+  // Both come back in key order, so they pair up. A failed read rejects
+  // instead of quietly exporting a backup with only the pending changes.
+  const [keys, values] = await tx(db, store, 'readonly', (t) => {
+    const os = t.objectStore(store);
+    return [os.getAllKeys(), os.getAll()];
+  });
+  return overlay(keys.result.map((key, i) => [key, values.result[i]]), pending, store);
 }
 
 export async function setMany(store, entries, ns = current) {
   // entries: [[key, value], ...]
-  const db = await openDB(ns);
-  if (!db || fallbackFor.has(ns)) {
-    entries.forEach(([k, v]) => fallback.set(ns, store, k, v));
-    return;
-  }
-  try {
-    await new Promise((resolve, reject) => {
-      const t = db.transaction(store, 'readwrite');
-      const os = t.objectStore(store);
-      entries.forEach(([k, v]) => os.put(v, k));
-      t.oncomplete = resolve;
-      t.onerror = () => reject(t.error);
-    });
-  } catch {
-    entries.forEach(([k, v]) => fallback.set(ns, store, k, v));
-  }
+  if (entries.length) return writeBatch(entries.map(([key, value]) => [store, key, value]), ns);
 }
 
 /** Wipes one namespace — a course reset never reaches another course. */
 export async function clearAll(ns = current) {
-  const db = await openDB(ns);
-  if (db && !fallbackFor.has(ns)) {
-    for (const s of STORES) {
-      try { await tx(db, s, 'readwrite', (os) => os.clear()); } catch { /* fall through */ }
-    }
-  }
-  STORES.forEach((s) => fallback.clear(ns, s));
+  return inOrder(ns, async () => {
+    const db = await openDB(ns);
+    if (db) await tx(db, STORES, 'readwrite', (t) => {
+      for (const s of STORES) t.objectStore(s).clear();
+    });
+    for (const s of STORES) fallback.clear(ns, s);
+    localStorage.removeItem(pendingKey(ns));
+  });
 }
 
 export function backend(ns = current) {

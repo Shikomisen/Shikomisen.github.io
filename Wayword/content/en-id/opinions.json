@@ -31,10 +31,10 @@
     },
     {
       "id": "opi-03",
-      "indonesian": "Bagaimana menurut Anda?",
-      "english": "What do you think?",
-      "registerNotes": "Friends ask Menurut kamu gimana?",
-      "pitfallNote": "In conversation Anda sounds like a survey or an advert. Use the person's title or name instead: Bagaimana menurut Bapak? Menurut Mbak bagaimana?",
+      "indonesian": "Menurut Ibu bagaimana?",
+      "english": "What do you think? (asking someone you call Bu)",
+      "registerNotes": "After suggesting a plan, invite her view. With Pak, say Menurut Bapak bagaimana? With a friend, try Menurut kamu gimana?",
+      "pitfallNote": "Bagaimana menurut Anda? is common in surveys. In person, use the name or title you normally use with them.",
       "audio": "audio/id/opi-03.mp3",
       "tags": [
         "opinions",

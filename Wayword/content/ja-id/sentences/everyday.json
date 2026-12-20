@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "sentences-everyday",
   "title": "毎日の文",
-  "description": "最初の単語でできる短い文：したいこと、持っている物、物のある場所、否定。「です」にあたる言葉も「は・を」のような助詞もなく、動詞の形が変わらないことに注目しましょう。",
+  "description": "したいこと、持っている物、物のある場所を短い文で伝えます。sudah（もう）と belum（まだ〜ない）の違いにも注目しましょう。",
   "items": [
     {
       "id": "s-01",
@@ -104,7 +104,7 @@
           "w": "w-di-mana"
         }
       ],
-      "registerNotes": "kamu は同年代か年下に。年上の人には、日本語で「あなた」の代わりに名前や肩書きで呼ぶように、Bapak や Ibu に置き換えます：Ibu tinggal di mana?",
+      "registerNotes": "親しい人には kamu を使えます。ほかには Tinggal di mana? と短く聞くか、相手の呼び名を入れて Ibu tinggal di mana? と言えます。",
       "pitfallNote": "疑問詞は答えが入る場所、ここでは文の最後に来ます：Saya tinggal di Jakarta → Kamu tinggal di mana? 日本語の「どこに住んでる？」とは順番が逆です。",
       "audio": "audio/id/sentences/s-04.mp3",
       "tags": [
@@ -160,8 +160,8 @@
           "w": "w-makan"
         }
       ],
-      "pitfallNote": "日本語の「食べた」のように動詞の形は変わらず、sudah（もう）が過去を表します。",
-      "cultureNote": "Sudah makan?（ご飯食べた？）へのふつうの答え。誘いではなく、親しみのあるあいさつです。まだなら Belum（まだです）。",
+      "pitfallNote": "sudah は「もう済んだ」という意味です。いつ食べたかを言うなら、Tadi saya makan（さっき食べました）のように時間を表す言葉だけでも伝わります。",
+      "cultureNote": "Sudah makan? は気軽な声かけにも、食事に誘うきっかけにもなります。まだなら Belum. Mau makan bareng?（まだだよ。一緒に食べる？）と返せます。",
       "audio": "audio/id/sentences/s-06.mp3",
       "tags": [
         "食べ物",

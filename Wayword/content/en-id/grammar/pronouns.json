@@ -5,9 +5,9 @@
   "gloss": "I, you, he, she, we, they",
   "title": "saya, kamu, dia… — pronouns",
   "pattern": "saya / aku · Bapak / Ibu / kamu · dia · kami / kita · mereka",
-  "explanation": "Saya is the polite 'I', for anyone you don't know well, and aku the casual one, for friends, a partner and children. For 'you', use kamu with friends and people younger than you; with anyone older or a stranger, say Bapak (Pak) to a man and Ibu (Bu) to a woman, or use their name: Bapak mau ke mana? (Where are you going?). Dia is both 'he' and 'she', and mereka is 'they'. 'We' has two words: kita includes the person you're talking to, and kami leaves them out.",
-  "natural": "Saya is never wrong, so it's the safe choice. Bapak and Ibu aren't only for the old: anyone a bit older than you, or in a role like shopkeeper, driver or official, gets one. Kita is the friendly 'we' that brings your listener in: Kita makan di mana? (Where shall we eat?)",
-  "stiff": "Kamu to an older person or a stranger sounds rude, and Anda, though polite, sounds stiff face to face: it's the 'you' of signs, forms and adverts. Keep the pairs together: aku goes with kamu, and saya with Bapak and Ibu.",
+  "explanation": "Saya is a good starting point for “I” when you meet someone. Many friends and couples use aku and kamu. Dia can mean “he” or “she”, and mereka means “they”. For “we”, ask who’s included. Kita includes your listener. Kami leaves them out.",
+  "natural": "At lunch, ask your friend Kita makan di mana? (Where shall we eat?). Tell the server Kami berdua (There are two of us). To offer a drink, Mau minum apa? is enough when it’s clear who you’re asking.",
+  "stiff": "Kamu can sound too familiar with a stranger. Try Bapak or Ibu, their name, or leave “you” out. Anda is common in forms and public announcements. Names and titles vary by family, region and workplace. Follow how people introduce themselves.",
   "examples": [
     {
       "id": "gx-pronouns-1",
@@ -36,7 +36,7 @@
           "Kamu",
           "Anda"
         ],
-        "why": "To an older man, Bapak is the polite 'you'; kamu is too familiar and Anda too stiff."
+        "why": "You’re addressing a man as “sir”. Bapak fits this polite question."
       },
       "audio": "audio/id/grammar/gx-pronouns-1.mp3",
       "tags": [
@@ -48,7 +48,7 @@
     {
       "id": "gx-pronouns-2",
       "indonesian": "Kita makan di mana?",
-      "english": "Where shall we eat?",
+      "english": "Where shall we eat? (asking your dining partner)",
       "chunks": [
         {
           "t": "Kita ",
@@ -84,7 +84,7 @@
     {
       "id": "gx-pronouns-3",
       "indonesian": "Ini anak kami.",
-      "english": "This is our son.",
+      "english": "This is our child. (introducing them to a neighbour)",
       "chunks": [
         {
           "t": "Ini ",
@@ -108,7 +108,7 @@
           "kita",
           "mereka"
         ],
-        "why": "Your listener isn't the boy's parent, so 'our' leaves them out: kami."
+        "why": "The neighbour isn’t included in “our”, so use kami. Anak can be a son or a daughter."
       },
       "audio": "audio/id/grammar/gx-pronouns-3.mp3",
       "tags": [
@@ -148,7 +148,7 @@
           "Anda",
           "dia"
         ],
-        "why": "Aku and kamu go together, between friends; Anda doesn't match aku, and dia is he or she."
+        "why": "This is a message to a close friend. Kamu is the familiar “you” here."
       },
       "audio": "audio/id/grammar/gx-pronouns-4.mp3",
       "tags": [

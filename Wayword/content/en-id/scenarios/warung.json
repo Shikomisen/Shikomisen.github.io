@@ -29,7 +29,7 @@
           "quality": "awkward",
           "indonesian": "Saya ingin memesan sebuah nasi goreng.",
           "english": "I wish to order a fried rice.",
-          "feedback": "Understood, but bookish: ingin and memesan belong in writing, and sebuah is the English 'a' carried over. Say mau pesan, or just nasi goreng satu.",
+          "feedback": "Sebuah sounds unusual for a serving of food. Try Nasi goreng satu, ya for a quick order, or Saya mau pesan satu porsi nasi goreng for a full sentence.",
           "next": "n2"
         }
       ]

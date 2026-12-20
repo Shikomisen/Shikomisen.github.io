@@ -53,9 +53,10 @@
           "next": "n3"
         },
         {
-          "phraseId": "gre-17",
           "quality": "awkward",
-          "feedback": "Correct, but Anda sounds like a business meeting. With family, use his title: Senang bisa bertemu dengan Om.",
+          "indonesian": "Senang bertemu dengan Anda.",
+          "english": "Nice to meet you.",
+          "feedback": "Anda can sound distant in this family setting. Follow Dewi’s lead on how to address her father. If he’s happy with Om, try Senang bisa bertemu dengan Om.",
           "next": "n3"
         }
       ]
@@ -69,7 +70,7 @@
         {
           "phraseId": "fam-05",
           "quality": "good",
-          "feedback": "What you say when a host has gone to trouble. It isn't a refusal: she'll serve you anyway, and you accept with thanks.",
+          "feedback": "Jangan repot-repot acknowledges the trouble she’s taken. Add Terima kasih, Tante to thank her.",
           "next": "n4"
         },
         {
@@ -80,10 +81,10 @@
           "next": "n4"
         },
         {
-          "quality": "wrong",
+          "quality": "awkward",
           "indonesian": "Tidak usah, Tante. Saya belum lapar.",
           "english": "There's no need. I'm not hungry yet.",
-          "feedback": "Turning down a meal she's spent the day cooking would hurt. Say jangan repot-repot if you like, then sit down and eat.",
+          "feedback": "You can decline. Starting with thanks sounds warmer when the food is already on the table. Try Terima kasih, Tante. Saya belum lapar.",
           "next": "n4"
         }
       ]
@@ -97,20 +98,20 @@
         {
           "phraseId": "fam-09",
           "quality": "good",
-          "feedback": "Thanks, sudah (that's enough) and a reason nobody can argue with. Expect to be urged again, and say it again warmly.",
+          "feedback": "You’ve thanked your host and let her know you’re full. Sudah is enough to mean “that’s plenty” here.",
           "next": "n5"
         },
         {
           "phraseId": "fam-10",
           "quality": "good",
-          "feedback": "Taking a little more pleases the cook, and is often kinder than refusing a second time.",
+          "feedback": "Sedikit saja is a friendly way to ask for just a little more.",
           "next": "n5"
         },
         {
-          "quality": "wrong",
+          "quality": "awkward",
           "indonesian": "Tidak mau, Tante.",
           "english": "I don't want any.",
-          "feedback": "Tidak mau is how a child refuses. Give thanks and a reason: Sudah, Tante, terima kasih. Saya sudah kenyang.",
+          "feedback": "The meaning is clear, but this can sound abrupt. A gentler way to decline is Sudah cukup, Tante. Terima kasih.",
           "next": "n5"
         }
       ]
@@ -160,14 +161,14 @@
           "quality": "awkward",
           "indonesian": "Saya tidak tahu, Tante.",
           "english": "I don't know.",
-          "feedback": "Flat, and it can sound as if you're not serious about Dewi. Keep it light: Doakan saja, ya, Tante.",
+          "feedback": "If the two of you haven’t decided, Belum kami tentukan, Tante (We haven’t decided yet) explains why you don’t have a date.",
           "next": "n7"
         },
         {
-          "quality": "wrong",
-          "indonesian": "Maaf, itu urusan pribadi.",
-          "english": "Sorry, that's a private matter.",
-          "feedback": "Polite words, but it shuts her out. Kapan nikah? is friendly interest at every family gathering, and it wants a light answer, not a wall.",
+          "quality": "good",
+          "indonesian": "Nanti kami kabari, ya, Tante.",
+          "english": "We’ll let you know.",
+          "feedback": "A friendly way to keep the timing private. Kami includes you and Dewi.",
           "next": "n7"
         }
       ]
@@ -202,7 +203,7 @@
     "end": {
       "speaker": "narration",
       "indonesian": "",
-      "english": "Done. Om and Tante (or Bapak and Ibu) in place of 'you', jangan repot-repot when the food appears, sudah kenyang with thanks when it keeps coming, a light Doakan saja for the wedding question, and pamit to each of the elders as you leave: a good first impression.",
+      "english": "You’ve met Dewi’s parents. To leave politely, thank them and say Saya pamit dulu. If a question feels personal, Nanti kami kabari, ya lets you save the details for later.",
       "end": true,
       "options": []
     }

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "gr-verbs",
   "connector": "makan",
-  "gloss": "verbs that never change",
-  "title": "Verbs don't change",
+  "gloss": "when something happens",
+  "title": "Verbs and time",
   "pattern": "saya / dia / mereka makan · kemarin / besok / nanti + …",
-  "explanation": "An Indonesian verb has one form, whoever does it and whenever: saya makan, dia makan, mereka makan. There's no -s for he or she and no past ending like -ed, so makan is eat, eats, ate and eating. The time comes from words like kemarin (yesterday), tadi (earlier today), besok (tomorrow) and nanti (later), or simply from the situation. Kemarin kami makan di warung is 'Yesterday we ate at a warung'.",
-  "natural": "Say the time once, usually at the start, and carry on: Kemarin saya ke pantai. Saya berenang, lalu makan ikan (Yesterday I went to the beach. I swam, then had fish). Tadi (earlier) and nanti (later) are worth learning early: they come up in every conversation.",
-  "stiff": "Don't look for a past form: kemarin saya makan is complete as it is. Careful speech and writing add prefixes to many verbs, such as bekerja for kerja and membeli for beli, but those don't show the time or the person either; they come at Intermediate.",
+  "explanation": "Saya makan (I eat), dia makan (she or he eats), mereka makan (they eat). Makan stays the same with different people and at different times. Kemarin saya makan di sini means “I ate here yesterday”. Besok saya makan di sini means “I’ll eat here tomorrow”.",
+  "natural": "A friend asks Tadi makan di mana? (Where did you eat earlier?). You can just answer Di warung dekat kantor (At the little eatery near work). They already know when you ate.",
+  "stiff": "Beli and membeli both mean “buy”. Dibeli means “be bought”. These differences tell you about style or how the sentence is built. For past tense, keep the same form and let the context or a word like kemarin tell you when.",
   "examples": [
     {
       "id": "gx-verbs-1",

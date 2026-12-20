@@ -60,9 +60,9 @@
     },
     {
       "id": "res-05",
-      "indonesian": "Tidak pakai micin, ya.",
-      "english": "No MSG, please.",
-      "registerNotes": "Micin (or vetsin) is the everyday word for MSG. When ordering, pakai means 'with', so tidak pakai is 'without': tidak pakai es (no ice), tidak pakai gula (no sugar).",
+      "indonesian": "Jangan pakai micin, ya.",
+      "english": "Please leave out the MSG.",
+      "registerNotes": "Micin is a common name for MSG. Use Jangan pakai …, ya when asking someone to leave an ingredient out. For a drink without ice, try Tanpa es, ya.",
       "audio": "audio/id/res-05.mp3",
       "tags": [
         "restaurant",

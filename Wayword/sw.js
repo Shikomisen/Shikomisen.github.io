@@ -34,7 +34,7 @@
  * Settings, it never waits at all.
  */
 
-const CACHE_VERSION = 'v27';
+const CACHE_VERSION = 'v28';
 const CACHE_PREFIX = 'wayword-';
 const CACHE = `${CACHE_PREFIX}${CACHE_VERSION}`;
 
@@ -100,6 +100,7 @@ const SHELL = [
   './js/srs.js',
   './js/store.js',
   './js/study.js',
+  './js/quick.js',
   './js/translate.js',
   './js/translator.js',
   './js/translator-worker.js',
@@ -139,7 +140,7 @@ async function readJSON(f, cache = null, attempts = 3) {
 }
 
 // Every list a course manifest can declare; each entry names a content file.
-const MANIFEST_LISTS = ['categories', 'decks', 'lessons', 'listening', 'characterSets', 'scenarios'];
+const MANIFEST_LISTS = ['categories', 'decks', 'lessons', 'listening', 'characterSets', 'scenarios', 'quickPractice'];
 
 /**
  * Every clip a content file declares, wherever it sits: phrases, a casual
@@ -166,7 +167,13 @@ async function manifestAssets(manifestPath, cache = null) {
 
   const files = MANIFEST_LISTS.flatMap((list) => (manifest[list] || []).map((entry) => entry.file)).filter(Boolean);
   assets.push(...files.map((f) => `./${f}`));
-  for (const data of await Promise.all(files.map((f) => readJSON(f, cache)))) audioIn(data, assets);
+  const data = await Promise.all(files.map((f) => readJSON(f, cache)));
+  for (const [i, file] of data.entries()) {
+    // If a deck couldn't be read, its audio list is unknown. Caching just
+    // the deck on a later retry would look complete and retire the old audio.
+    if (!file) throw new Error(`could not read ${files[i]}`);
+    audioIn(file, assets);
+  }
   // The course's dictionary (README §6.14): one file, kept with the course.
   // It has no clips, so it isn't read here — at 2 MB, that would only slow
   // every download and every status check.
@@ -282,7 +289,8 @@ async function cacheAllTolerant(cache, urls, { concurrency = 12, attempts = 3, p
 /** Courses that can be kept, by id → manifest path. */
 async function availableCourses(cache) {
   const registry = await readJSON('content/courses.json', cache);
-  return new Map((registry?.courses || []).filter((c) => c.manifest).map((c) => [c.id, c.manifest]));
+  if (!Array.isArray(registry?.courses)) throw new Error('could not read content/courses.json');
+  return new Map(registry.courses.filter((c) => c.manifest).map((c) => [c.id, c.manifest]));
 }
 
 const keeping = new Map(); // course id → its download in progress, so two asks share one
@@ -298,8 +306,9 @@ function keepCourse(id, manifestPath, cache) {
       const failed = absent.length ? await cacheAllTolerant(cache, absent) : [];
       return { course: id, total: assets.length, added: absent.length - failed.length, missing: failed.length };
     } catch (err) {
-      // Offline, and this course was never downloaded: nothing to do until it's online.
-      return { course: id, total: 0, added: 0, missing: 0, error: String(err?.message || err) };
+      // At least one missing file. The full count is unknown until we can
+      // read every deck and discover its clips on the next attempt.
+      return { course: id, total: 0, added: 0, missing: 1, error: String(err?.message || err) };
     } finally {
       keeping.delete(id);
     }

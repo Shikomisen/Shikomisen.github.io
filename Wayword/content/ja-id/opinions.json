@@ -32,10 +32,10 @@
     },
     {
       "id": "opi-03",
-      "indonesian": "Bagaimana menurut Anda?",
-      "japanese": "どう思いますか？",
-      "registerNotes": "友達同士なら Menurut kamu gimana?",
-      "pitfallNote": "会話で Anda を使うと、アンケートや広告のように聞こえます。日本語で「あなた」を避けるのと同じで、肩書きや名前を使いましょう：Bagaimana menurut Bapak? Menurut Mbak bagaimana?",
+      "indonesian": "Menurut Ibu bagaimana?",
+      "japanese": "どう思われますか？（Bu と呼ぶ人に）",
+      "registerNotes": "自分の案を伝えたあと、相手の意見を聞く時に。Pak と呼ぶ人には Menurut Bapak bagaimana?、友達には Menurut kamu gimana? と言えます。",
+      "pitfallNote": "Bagaimana menurut Anda? はアンケートなどで見かける表現です。会話ではいつもの呼び名や相手の名前を使うと自然です。",
       "audio": "audio/id/opi-03.mp3",
       "tags": [
         "意見",

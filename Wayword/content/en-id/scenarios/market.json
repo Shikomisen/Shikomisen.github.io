@@ -158,8 +158,8 @@
         },
         {
           "phraseId": "sho-11",
-          "quality": "awkward",
-          "feedback": "Market stalls are nearly always cash only. Ask how you can pay before you bargain, not after.",
+          "quality": "good",
+          "feedback": "This asks whether you can pay by card. If you prefer a QR payment, try Bisa bayar pakai QRIS? Payment options depend on the stall.",
           "next": "end"
         },
         {
