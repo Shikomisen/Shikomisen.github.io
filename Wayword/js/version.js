@@ -6,4 +6,4 @@
  * update, and npm test fails if the two disagree. Bump both together.
  */
 
-export const VERSION = 'v28';
+export const VERSION = 'v29';

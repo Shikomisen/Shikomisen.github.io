@@ -39,7 +39,21 @@ function ask(message, timeout) {
  * Download whatever of these courses isn't cached yet, and remember them.
  * Resolves once done: { courses: [{ course, total, added, missing }] }.
  */
-export const keepOffline = (courses) => ask({ type: 'keep-courses', courses }, KEEP_TIMEOUT);
+export async function keepOffline(courses, send = ask, wait = ms => new Promise(resolve => setTimeout(resolve, ms))) {
+  // A CDN outage can outlast all three attempts within one worker pass.
+  // Ask again from the page so the worker can sleep between attempts.
+  // The original IDs are needed even when the registry itself failed.
+  const request = () => send({ type: 'keep-courses', courses }, KEEP_TIMEOUT);
+  let result = await request();
+  for (const delay of [8000, 30000]) {
+    if (!result || result.offline || mode === 'offline' || offlineSince ||
+        (!result.error && !result.courses?.some(c => c.error || c.missing))) break;
+    await wait(delay);
+    if (mode === 'offline' || offlineSince || globalThis.navigator?.onLine === false) break;
+    result = await request();
+  }
+  return result;
+}
 
 /** How much of a course is on this device: { cached, total, kept, downloading }. */
 export const offlineStatus = (course) => ask({ type: 'course-status', course }, STATUS_TIMEOUT);
