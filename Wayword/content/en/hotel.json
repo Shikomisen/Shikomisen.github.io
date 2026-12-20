@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": "hotel",
+  "title": "ホテル",
+  "order": 6,
+  "description": "チェックイン、部屋の不具合、ちょっとしたお願い。カタカナ英語が通じにくい場面が特に多いところです。",
+  "phrases": [
+    {
+      "id": "hot-01",
+      "english": "I have a reservation under Tanaka.",
+      "japanese": "田中の名前で予約しています。",
+      "registerNotes": "under＋名前 で「〜の名前で」。チェックインの最初のひとことです。",
+      "pitfallNote": "I'm reserving. は「今予約している最中です」の意味になってしまいます。予約済みなら I have a reservation.",
+      "audio": "audio/en/hot-01.mp3",
+      "audioHint": "I have a reservation under Tanaka.",
+      "tags": [
+        "チェックイン",
+        "必須"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "hot-02",
+      "english": "What time is check-out?",
+      "japanese": "チェックアウトは何時ですか？",
+      "registerNotes": "チェックインの時に聞いておくと安心です。延長したい時は Can I get a late check-out?",
+      "audio": "audio/en/hot-02.mp3",
+      "audioHint": "What time is check-out?",
+      "tags": [
+        "チェックアウト"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "hot-03",
+      "english": "Could I get a wake-up call at seven?",
+      "japanese": "7時にモーニングコールをお願いできますか？",
+      "registerNotes": "Could I get ...? は「〜をもらえますか」の自然で丁寧な頼み方です。",
+      "pitfallNote": "「モーニングコール」は和製英語。英語では wake-up call です。",
+      "audio": "audio/en/hot-03.mp3",
+      "audioHint": "Could I get a wake-up call at seven?",
+      "tags": [
+        "お願い"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "hot-04",
+      "english": "Can I leave my bags here?",
+      "japanese": "荷物をここに預けてもいいですか？",
+      "registerNotes": "チェックイン前やチェックアウト後に。荷物を預かってもらう時の定番です。",
+      "audio": "audio/en/hot-04.mp3",
+      "audioHint": "Can I leave my bags here?",
+      "tags": [
+        "荷物",
+        "お願い"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "hot-05",
+      "english": "The air conditioner isn't working.",
+      "japanese": "エアコンが動きません。",
+      "registerNotes": "isn't working は「故障している・動かない」。shower、TV、Wi-Fi などに置きかえて使えます。ニュージーランドでは冷暖房のエアコンを heat pump と呼ぶことが多いです。",
+      "pitfallNote": "「クーラー」は通じにくいです。air conditioner、略して AC と言います。",
+      "audio": "audio/en/hot-05.mp3",
+      "audioHint": "The air conditioner isn't working.",
+      "tags": [
+        "トラブル"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "hot-06",
+      "english": "Could I have some more towels?",
+      "japanese": "タオルをもう少しいただけますか？",
+      "registerNotes": "some more＋もの で追加のお願い。pillows（まくら）、toilet paper などにも。",
+      "audio": "audio/en/hot-06.mp3",
+      "audioHint": "Could I have some more towels?",
+      "tags": [
+        "お願い"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "hot-07",
+      "english": "Where's the power point?",
+      "japanese": "コンセントはどこですか？",
+      "registerNotes": "スマホを充電したい時に。ニュージーランドやオーストラリアでは power point、アメリカでは outlet、イギリスでは socket と言います。",
+      "pitfallNote": "「コンセント」は和製英語。英語の consent は「同意」という意味になってしまいます。",
+      "audio": "audio/en/hot-07.mp3",
+      "audioHint": "Where's the power point?",
+      "tags": [
+        "部屋"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "hot-08",
+      "english": "Is breakfast included?",
+      "japanese": "朝食は含まれていますか？",
+      "registerNotes": "included は「料金に含まれている」。ホテルではとてもよく使います。",
+      "audio": "audio/en/hot-08.mp3",
+      "audioHint": "Is breakfast included?",
+      "tags": [
+        "料金",
+        "朝食"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "hot-09",
+      "english": "Where's reception?",
+      "japanese": "フロントはどこですか？",
+      "registerNotes": "ニュージーランドやイギリスでは reception、アメリカでは front desk と言います。",
+      "pitfallNote": "「フロント」だけでは通じません。reception か front desk と言いましょう。",
+      "audio": "audio/en/hot-09.mp3",
+      "audioHint": "Where's reception?",
+      "tags": [
+        "館内"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "hot-10",
+      "english": "I'd like to check out, please.",
+      "japanese": "チェックアウトをお願いします。",
+      "registerNotes": "I'd like to ... は I want to ... の丁寧な言い方。いろいろな場面で使えます。",
+      "pitfallNote": "I want ... は要求が強く、子どもっぽく聞こえることがあります。お願いには I'd like ... を。",
+      "audio": "audio/en/hot-10.mp3",
+      "audioHint": "I'd like to check out, please.",
+      "tags": [
+        "チェックアウト",
+        "お願い"
+      ],
+      "difficulty": 1
+    }
+  ]
+}

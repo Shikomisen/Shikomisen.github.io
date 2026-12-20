@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "numbers",
+  "title": "数字・時間・お金",
+  "order": 2,
+  "description": "値段、時間、人数。買い物でも移動でも、いちばん聞き取れないと困るのは、実は数字です。",
+  "phrases": [
+    {
+      "id": "num-01",
+      "english": "How much is this?",
+      "japanese": "これはいくらですか？",
+      "registerNotes": "指さしながら言えば十分通じます。複数のものなら How much are these?",
+      "audio": "audio/en/num-01.mp3",
+      "audioHint": "How much is this?",
+      "tags": [
+        "値段",
+        "必須"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "num-02",
+      "english": "It's twenty dollars.",
+      "japanese": "20ドルです。",
+      "registerNotes": "ニュージーランドの通貨もドル（NZドル）。値段は数字だけで言うことも多いです（Twenty.）。$19.99 は nineteen ninety-nine と読みます。",
+      "pitfallNote": "fifteen（15）と fifty（50）、thirteen（13）と thirty（30）は聞き間違えやすい組み合わせ。自信がなければ聞き返すか、書いてもらいましょう。",
+      "audio": "audio/en/num-02.mp3",
+      "audioHint": "It's twenty dollars.",
+      "tags": [
+        "値段",
+        "聞き取り"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "num-03",
+      "english": "What time is it?",
+      "japanese": "今何時ですか？",
+      "registerNotes": "知らない人に聞くなら Excuse me, do you know what time it is? のほうが丁寧です。",
+      "audio": "audio/en/num-03.mp3",
+      "audioHint": "What time is it?",
+      "tags": [
+        "時間"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "num-04",
+      "english": "It's two thirty.",
+      "japanese": "2時半です。",
+      "registerNotes": "時刻は数字を並べて言うのが一般的です。half past two と言うこともあります。",
+      "audio": "audio/en/num-04.mp3",
+      "audioHint": "It's two thirty.",
+      "tags": [
+        "時間",
+        "聞き取り"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "num-05",
+      "english": "What time does it open?",
+      "japanese": "何時に開きますか？",
+      "registerNotes": "open を close に変えれば閉店時間。お店、美術館、レストランで使えます。",
+      "audio": "audio/en/num-05.mp3",
+      "audioHint": "What time does it open?",
+      "tags": [
+        "時間",
+        "お店"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "num-06",
+      "english": "Is it open on Sunday?",
+      "japanese": "日曜日は開いていますか？",
+      "registerNotes": "曜日の前には on を付けます。祝日は on holidays。",
+      "audio": "audio/en/num-06.mp3",
+      "audioHint": "Is it open on Sunday?",
+      "tags": [
+        "時間",
+        "曜日"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "num-07",
+      "english": "Two tickets, please.",
+      "japanese": "チケットを2枚ください。",
+      "registerNotes": "「数＋もの＋please」は最も簡単で確実な頼み方。どんな場面でも使えます。",
+      "audio": "audio/en/num-07.mp3",
+      "audioHint": "Two tickets, please.",
+      "tags": [
+        "数",
+        "必須"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "num-08",
+      "english": "Could you write it down for me?",
+      "japanese": "書いていただけますか？",
+      "registerNotes": "数字や住所、名前が聞き取れない時の最終手段。とても役に立ちます。",
+      "audio": "audio/en/num-08.mp3",
+      "audioHint": "Could you write it down for me?",
+      "tags": [
+        "聞き返し",
+        "数"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "num-09",
+      "english": "Is tax included?",
+      "japanese": "税込みですか？",
+      "registerNotes": "ニュージーランドでは、店頭の値段に消費税（GST 15%）が含まれているので、聞くことはあまりありません。アメリカやカナダでは、レジで税金が加算されるのが普通です。",
+      "audio": "audio/en/num-09.mp3",
+      "audioHint": "Is tax included?",
+      "tags": [
+        "値段",
+        "税金"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "num-10",
+      "english": "How long does it take?",
+      "japanese": "どのくらい時間がかかりますか？",
+      "registerNotes": "移動時間にも待ち時間にも使えます。About ten minutes. のように答えが返ってきます。",
+      "audio": "audio/en/num-10.mp3",
+      "audioHint": "How long does it take?",
+      "tags": [
+        "時間"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "num-11",
+      "english": "I'm leaving on the fifteenth.",
+      "japanese": "15日に出発します。",
+      "registerNotes": "日付は the fifteenth のように序数で言います。March 15th / the 15th of March のどちらの順番でもOK。",
+      "audio": "audio/en/num-11.mp3",
+      "audioHint": "I'm leaving on the fifteenth.",
+      "tags": [
+        "日付"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "num-12",
+      "english": "Can I get change for a twenty?",
+      "japanese": "20ドル札をくずしてもらえますか？",
+      "registerNotes": "a twenty は「20ドル札」のこと。駐車場や自動販売機などで、小銭が必要な時に。",
+      "pitfallNote": "change は「おつり」と「小銭・両替」の両方の意味。お金の話で change と言われたら、まず「交換」ではなく「小銭」です。",
+      "audio": "audio/en/num-12.mp3",
+      "audioHint": "Can I get change for a twenty?",
+      "tags": [
+        "お金"
+      ],
+      "difficulty": 4
+    }
+  ]
+}

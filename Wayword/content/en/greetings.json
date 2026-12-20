@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "id": "greetings",
+  "title": "あいさつと基本のひとこと",
+  "order": 1,
+  "description": "どんな場面でも最初と最後に使う基本表現。ここが自然に言えると、そのあとのやりとりがずっと楽になります。",
+  "phrases": [
+    {
+      "id": "gre-01",
+      "english": "Hi.",
+      "japanese": "こんにちは。／どうも。",
+      "registerNotes": "時間帯を問わず使える、いちばん万能なあいさつ。店員さんにも初対面の人にも使えます。Hello より少しくだけていますが、失礼にはなりません。",
+      "audio": "audio/en/gre-01.mp3",
+      "audioHint": "Hi.",
+      "tags": [
+        "あいさつ",
+        "必須"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "gre-02",
+      "english": "Good morning.",
+      "japanese": "おはようございます。",
+      "registerNotes": "お昼ごろまで使えます。ホテルの朝食会場などでよく聞きます。返事も Good morning. で大丈夫です。",
+      "audio": "audio/en/gre-02.mp3",
+      "audioHint": "Good morning.",
+      "tags": [
+        "あいさつ",
+        "朝"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "gre-03",
+      "english": "How are you?",
+      "japanese": "お元気ですか？／調子はどうですか？",
+      "registerNotes": "あいさつの一部で、本当に体調を聞いているわけではありません。店員さんからもよく言われます。ニュージーランドでは How's it going? もよく聞きます。",
+      "pitfallNote": "I'm fine, thank you. And you? と教科書どおりに返すと、少し硬く聞こえます。Good, thanks! How are you? くらいが自然です。",
+      "audio": "audio/en/gre-03.mp3",
+      "audioHint": "How are you?",
+      "tags": [
+        "あいさつ",
+        "必須"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "gre-04",
+      "english": "Good, thanks. How about you?",
+      "japanese": "元気です、ありがとう。あなたは？",
+      "registerNotes": "How are you? への定番の返し方。自分も聞き返すのがマナーです。",
+      "audio": "audio/en/gre-04.mp3",
+      "audioHint": "Good, thanks. How about you?",
+      "tags": [
+        "あいさつ",
+        "返事"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "gre-05",
+      "english": "Excuse me.",
+      "japanese": "すみません。（呼びかけ・通してもらう時）",
+      "registerNotes": "人に声をかける時、前を通らせてもらう時に使います。日本語の「すみません」の“呼びかけ”の役割はこちらです。",
+      "pitfallNote": "謝る意味の「すみません」は Sorry. です。人にぶつかった時は Sorry! が自然です。",
+      "audio": "audio/en/gre-05.mp3",
+      "audioHint": "Excuse me.",
+      "tags": [
+        "呼びかけ",
+        "必須"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "gre-06",
+      "english": "Sorry!",
+      "japanese": "ごめんなさい。／すみません。（謝る時）",
+      "registerNotes": "軽くぶつかった時や、聞き返したい時（Sorry?）にも使います。",
+      "pitfallNote": "日本語の感覚で何度も Sorry と言うと、大きな失敗をしたように聞こえることがあります。手伝ってもらった時は Thank you. を。",
+      "audio": "audio/en/gre-06.mp3",
+      "audioHint": "Sorry!",
+      "tags": [
+        "謝罪",
+        "必須"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "gre-07",
+      "english": "Thank you so much.",
+      "japanese": "本当にありがとうございます。",
+      "registerNotes": "Thank you. だけより気持ちがしっかり伝わります。手伝ってもらった時、親切にされた時に。",
+      "audio": "audio/en/gre-07.mp3",
+      "audioHint": "Thank you so much.",
+      "tags": [
+        "お礼",
+        "必須"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "gre-08",
+      "english": "You're welcome.",
+      "japanese": "どういたしまして。",
+      "registerNotes": "お礼を言われた時の返事。ニュージーランドでは No worries.（気にしないで）がとてもよく使われます。No problem. もカジュアルな定番です。",
+      "audio": "audio/en/gre-08.mp3",
+      "audioHint": "You're welcome.",
+      "tags": [
+        "お礼",
+        "返事"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "gre-09",
+      "english": "Sorry, I don't understand.",
+      "japanese": "すみません、わかりません。",
+      "registerNotes": "わからない時は黙ってうなずくより、はっきり言ったほうが相手も言い方を変えて助けてくれます。",
+      "audio": "audio/en/gre-09.mp3",
+      "audioHint": "Sorry, I don't understand.",
+      "tags": [
+        "聞き返し",
+        "必須"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "gre-10",
+      "english": "Could you say that again, please?",
+      "japanese": "もう一度言っていただけますか？",
+      "registerNotes": "聞き取れなかった時の基本フレーズ。短く Sorry? や Pardon? と言うこともできます。",
+      "audio": "audio/en/gre-10.mp3",
+      "audioHint": "Could you say that again, please?",
+      "tags": [
+        "聞き返し",
+        "必須"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "gre-11",
+      "english": "Could you speak a little more slowly?",
+      "japanese": "もう少しゆっくり話していただけますか？",
+      "registerNotes": "ネイティブの速さについていけない時に。遠慮せずに使って大丈夫です。たいてい快くゆっくり言い直してくれます。",
+      "audio": "audio/en/gre-11.mp3",
+      "audioHint": "Could you speak a little more slowly?",
+      "tags": [
+        "聞き返し"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "gre-12",
+      "english": "Have a nice day!",
+      "japanese": "よい一日を！",
+      "registerNotes": "お店を出る時などの別れぎわの定番。Have a good one! もよく聞きます。言われたら Thanks, you too! と返しましょう。",
+      "pitfallNote": "You too!（あなたも）を返し忘れがちです。言われたら同じ気持ちを返すのがマナーです。",
+      "audio": "audio/en/gre-12.mp3",
+      "audioHint": "Have a nice day!",
+      "tags": [
+        "あいさつ",
+        "別れ"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

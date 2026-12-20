@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "name": "Firefox Translations",
+  "credit": "Offline translation by Mozilla’s Bergamot engine and Firefox Translations models.",
+  "licence": "MPL-2.0",
+  "licenceFile": "mt/LICENSE",
+  "source": "https://github.com/mozilla/translations",
+  "madeAt": "2026-10-22",
+  "engine": {
+    "version": "3.0",
+    "loaderVersion": "v0.6.0+eea6e5a8",
+    "loader": {
+      "path": "mt/bergamot-translator.js",
+      "size": 100187,
+      "sha256": "faff1ef6285b0d26f01787776fd49299dfb756ecb9688aa990c250e66797b47d"
+    },
+    "wasm": {
+      "path": "mt/bergamot-translator.wasm",
+      "size": 4960506,
+      "sha256": "a3a89d9ad0a4ed8f27bf3e403701b23f5709816f6376438503f2fa5b0182c2dc"
+    }
+  },
+  "pairs": {
+    "en-id": {
+      "version": "1.0",
+      "files": {
+        "model": {
+          "path": "mt/en-id/model.enid.intgemm.alphas.bin",
+          "size": 17141051,
+          "sha256": "f81f13eef703a4e0650ffc3138a0f4bab7b6c8bfd173ef1b7bda68d16b8bc7e8"
+        },
+        "lex": {
+          "path": "mt/en-id/lex.50.50.enid.s2t.bin",
+          "size": 3515428,
+          "sha256": "d37f72bcab6e7bc52fd223350f95521b5810bb2486a97275f86077988fced3f4"
+        },
+        "vocab": {
+          "path": "mt/en-id/vocab.enid.spm",
+          "size": 773211,
+          "sha256": "61bc7db24d3b6de638a02a280580a273fe0c942ecbe8a8204b2f81978211db22"
+        }
+      }
+    },
+    "en-ja": {
+      "version": "2.3",
+      "files": {
+        "srcvocab": {
+          "path": "mt/en-ja/srcvocab.enja.spm",
+          "size": 796275,
+          "sha256": "970c98d174fc01e0339fbabbf45af36a4be3f26f819ec1a5ea1189f71e091889"
+        },
+        "model": {
+          "path": "mt/en-ja/model.enja.intgemm.alphas.bin",
+          "size": 43849787,
+          "sha256": "59ae659f9bb63e4f81f474fe3c03d3f4499434b5f9e779fab7c12a45f31fd562"
+        },
+        "trgvocab": {
+          "path": "mt/en-ja/trgvocab.enja.spm",
+          "size": 827144,
+          "sha256": "3b3d9f8f3a034d98d0a476f1794fa79c01e4e98a967ceb6777a66ba2d03ec1e1"
+        },
+        "lex": {
+          "path": "mt/en-ja/lex.50.50.enja.s2t.bin",
+          "size": 4128360,
+          "sha256": "edfb7eb47b98a2689b804ab3614c31b24f1257aa54b1154da3d85e1ae8152d9f"
+        }
+      }
+    },
+    "id-en": {
+      "version": "1.0",
+      "files": {
+        "model": {
+          "path": "mt/id-en/model.iden.intgemm.alphas.bin",
+          "size": 17141051,
+          "sha256": "eeed3d8c2c78ec7011b31b2419e1d2dfdf2a7cc0ee0dbb1fcd164c934cb5d328"
+        },
+        "vocab": {
+          "path": "mt/id-en/vocab.iden.spm",
+          "size": 772941,
+          "sha256": "a2dd1462abd17cccbbf3fefc562131f06b293f8ff6a5efad73ebb0176810d835"
+        },
+        "lex": {
+          "path": "mt/id-en/lex.50.50.iden.s2t.bin",
+          "size": 4050348,
+          "sha256": "7a543087d4e9c1fe2f6b6f735b5e31aeadab80235e734c0388278722042ee3a2"
+        }
+      }
+    },
+    "ja-en": {
+      "version": "2.1",
+      "files": {
+        "lex": {
+          "path": "mt/ja-en/lex.50.50.jaen.s2t.bin",
+          "size": 9348172,
+          "sha256": "525f412f0d210536c2933c78ae395fa0bf2b5ee6cc5dda61ebc2e79410ebaee4"
+        },
+        "model": {
+          "path": "mt/ja-en/model.jaen.intgemm.alphas.bin",
+          "size": 43977787,
+          "sha256": "3a603e20bfe1be86071913f9e23ab5129075bc0a8490151020ac4821e4f17302"
+        },
+        "vocab": {
+          "path": "mt/ja-en/vocab.jaen.spm",
+          "size": 1443222,
+          "sha256": "5cb217758bae05877bb3f0c2f612e4e7c1e4cb03c10db11f4a47098d7ae62919"
+        }
+      }
+    }
+  }
+}

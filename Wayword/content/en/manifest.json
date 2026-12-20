@@ -1,0 +1,1316 @@
+{
+  "schemaVersion": 1,
+  "language": "en",
+  "speaker": "ja",
+  "register": "polite-neutral",
+  "generatedFor": "Wayword — English for Japanese speakers",
+  "notes": "English for Japanese speakers, modelled on New Zealand English. Same shape as the English → Japanese course: one file per category, one per scenario; word and sentence decks under `decks`; lessons under `lessons` — phrase patterns (\"I'd like ○○\"), polite phrasing, linking words and word order, in the connectors' format, named by `copy.lessonsTitle`. `drills` adds saying each example aloud to the usual three drills. `listening` is the small listening drill: what people say back (`replies`) and sounds that are hard to tell apart (`contrasts`). Text the learner studies is `english`; `japanese` is the gloss. Notes are written in Japanese. `voice` says which voice the clips are made with: Google's for now; `azure` names the New Zealand neural voices (the learner's lines, and the people they talk to) that `npm run voice:nz` switches the course to.",
+  "fields": {
+    "target": "english",
+    "meaning": "japanese"
+  },
+  "noteFields": [
+    {
+      "field": "registerNotes",
+      "label": "使い方"
+    },
+    {
+      "field": "pitfallNote",
+      "label": "よくある間違い",
+      "style": "pitfall"
+    }
+  ],
+  "voice": {
+    "engine": "google",
+    "azure": {
+      "default": "en-NZ-MollyNeural",
+      "speakers": "en-NZ-MitchellNeural"
+    }
+  },
+  "words": {
+    "pos": [
+      "noun",
+      "verb",
+      "adjective",
+      "adverb",
+      "phrase",
+      "pronoun",
+      "question",
+      "interjection"
+    ],
+    "forms": [],
+    "verbForms": []
+  },
+  "copy": {
+    "placementLede": "{n}枚のカードで、10のカテゴリーをひととおりチェックします。それぞれ、すでに知っているかどうかを選ぶだけ。入力も採点もありません — 各カードをどこから復習に入れるかを決めるためのものです。",
+    "placementAside": "学校で習った英語は、読めばわかるのに口から出てこない — ということがよくあります。実際の会話で必要なのは、とっさに言える短いひとこと。そのすき間を見つけるためのチェックで、テストではありません。",
+    "lessonsTitle": "表現・文法",
+    "lessonsTab": "表現",
+    "lessonsLede": "英語の文の基本（be動詞・現在形・過去形など）、注文やお願いの型、ていねいな言い方、文と文をつなぐ言葉。説明を読んで、例文で練習しましょう。声に出して言う練習もあります。",
+    "lessonsIcon": "🧩"
+  },
+  "levels": [
+    {
+      "id": "first-steps",
+      "icon": "🌱",
+      "title": "はじめの一歩",
+      "description": "英語をこれから始める人へ。人・もの・時間・天気の言葉、あいさつと数字、それに英語の文の基本：be動詞、a と the、現在形と過去形、can、in・on・at など。"
+    },
+    {
+      "id": "basic",
+      "icon": "🌿",
+      "title": "基礎",
+      "description": "お客さんとして困らない英語。カフェ・お店・交通・ホテルの言葉と表現、ていねいな頼み方と断り方、文と文をつなぐ言葉、それに聞き取りの練習。"
+    },
+    {
+      "id": "intermediate",
+      "icon": "🌳",
+      "title": "中級",
+      "description": "会話をもっと深く。自分の経験や予定、意見を話す、あいづちを打つ、友だちの家に招かれる、病院やホテルでトラブルを伝える。現在完了、will と going to、if、受け身などの文法と、ふだんのスピードの聞き取り。",
+      "placement": false
+    }
+  ],
+  "groups": [
+    {
+      "id": "basics",
+      "title": "基本のひとこと"
+    },
+    {
+      "id": "food",
+      "title": "カフェ・レストラン"
+    },
+    {
+      "id": "shopping",
+      "title": "買い物"
+    },
+    {
+      "id": "town",
+      "title": "街で"
+    },
+    {
+      "id": "travel",
+      "title": "空港・ホテル"
+    },
+    {
+      "id": "help",
+      "title": "もしもの時"
+    },
+    {
+      "id": "talk",
+      "title": "会話を広げる"
+    },
+    {
+      "id": "life",
+      "title": "暮らし・もしもの時"
+    }
+  ],
+  "categories": [
+    {
+      "id": "greetings",
+      "order": 1,
+      "file": "content/en/greetings.json",
+      "title": "あいさつと基本のひとこと",
+      "icon": "🙏",
+      "group": "basics",
+      "level": "first-steps",
+      "step": 1,
+      "starter": true
+    },
+    {
+      "id": "numbers",
+      "order": 2,
+      "file": "content/en/numbers.json",
+      "title": "数字・時間・お金",
+      "icon": "🔢",
+      "group": "basics",
+      "level": "first-steps",
+      "step": 2,
+      "starter": true
+    },
+    {
+      "id": "airport",
+      "order": 3,
+      "file": "content/en/airport.json",
+      "title": "空港・入国審査",
+      "icon": "✈️",
+      "group": "travel",
+      "level": "basic",
+      "step": 14
+    },
+    {
+      "id": "transport",
+      "order": 4,
+      "file": "content/en/transport.json",
+      "title": "電車・バス・タクシー",
+      "icon": "🚆",
+      "group": "town",
+      "level": "basic",
+      "step": 9
+    },
+    {
+      "id": "directions",
+      "order": 5,
+      "file": "content/en/directions.json",
+      "title": "道をたずねる",
+      "icon": "🧭",
+      "group": "town",
+      "level": "basic",
+      "step": 10
+    },
+    {
+      "id": "hotel",
+      "order": 6,
+      "file": "content/en/hotel.json",
+      "title": "ホテル",
+      "icon": "🏨",
+      "group": "travel",
+      "level": "basic",
+      "step": 13
+    },
+    {
+      "id": "restaurant",
+      "order": 7,
+      "file": "content/en/restaurant.json",
+      "title": "カフェ・レストラン",
+      "icon": "🍽️",
+      "group": "food",
+      "level": "basic",
+      "step": 1,
+      "starter": true
+    },
+    {
+      "id": "shopping",
+      "order": 8,
+      "file": "content/en/shopping.json",
+      "title": "買い物・支払い",
+      "icon": "🛍️",
+      "group": "shopping",
+      "level": "basic",
+      "step": 2,
+      "starter": true
+    },
+    {
+      "id": "emergency",
+      "order": 9,
+      "file": "content/en/emergency.json",
+      "title": "緊急時・体調不良",
+      "icon": "🏥",
+      "group": "help",
+      "level": "basic",
+      "step": 15
+    },
+    {
+      "id": "smalltalk",
+      "order": 10,
+      "file": "content/en/smalltalk.json",
+      "title": "雑談",
+      "icon": "💬",
+      "group": "basics",
+      "level": "basic",
+      "step": 8
+    },
+    {
+      "id": "reactions",
+      "order": 11,
+      "file": "content/en/reactions.json",
+      "title": "あいづち・反応",
+      "icon": "👂",
+      "group": "talk",
+      "level": "intermediate",
+      "step": 2,
+      "starter": true
+    },
+    {
+      "id": "plans",
+      "order": 12,
+      "file": "content/en/plans.json",
+      "title": "予定を立てる・誘う",
+      "icon": "📅",
+      "group": "talk",
+      "level": "intermediate",
+      "step": 6
+    },
+    {
+      "id": "opinions",
+      "order": 13,
+      "file": "content/en/opinions.json",
+      "title": "意見を言う・賛成と反対",
+      "icon": "💬",
+      "group": "talk",
+      "level": "intermediate",
+      "step": 8
+    },
+    {
+      "id": "friends",
+      "order": 14,
+      "file": "content/en/friends.json",
+      "title": "友だち・付き合い",
+      "icon": "🍻",
+      "group": "life",
+      "level": "intermediate",
+      "step": 10
+    },
+    {
+      "id": "doctor",
+      "order": 15,
+      "file": "content/en/doctor.json",
+      "title": "病院・薬局",
+      "icon": "🩺",
+      "group": "life",
+      "level": "intermediate",
+      "step": 12
+    },
+    {
+      "id": "problems",
+      "order": 16,
+      "file": "content/en/problems.json",
+      "title": "トラブル・苦情",
+      "icon": "🛠️",
+      "group": "life",
+      "level": "intermediate",
+      "step": 16
+    }
+  ],
+  "decks": [
+    {
+      "id": "words-cafe",
+      "kind": "words",
+      "order": 1,
+      "file": "content/en/words/cafe.json",
+      "title": "カフェ・食べ物",
+      "icon": "☕",
+      "level": "basic",
+      "step": 3,
+      "starter": true
+    },
+    {
+      "id": "words-clothes",
+      "kind": "words",
+      "order": 2,
+      "file": "content/en/words/clothes.json",
+      "title": "服・サイズ",
+      "icon": "👕",
+      "level": "basic",
+      "step": 6
+    },
+    {
+      "id": "words-shopping",
+      "kind": "words",
+      "order": 3,
+      "file": "content/en/words/shopping.json",
+      "title": "お店・お会計",
+      "icon": "🧾",
+      "level": "basic",
+      "step": 4,
+      "starter": true
+    },
+    {
+      "id": "words-verbs",
+      "kind": "words",
+      "order": 4,
+      "file": "content/en/words/verbs.json",
+      "title": "毎日の動詞",
+      "icon": "🏃",
+      "level": "basic",
+      "step": 5,
+      "starter": true
+    },
+    {
+      "id": "words-phrasal",
+      "kind": "words",
+      "order": 5,
+      "file": "content/en/words/phrasal.json",
+      "title": "句動詞",
+      "icon": "🧷",
+      "level": "basic",
+      "step": 12
+    },
+    {
+      "id": "words-money",
+      "kind": "words",
+      "order": 6,
+      "file": "content/en/words/money.json",
+      "title": "お金のことば",
+      "icon": "💰",
+      "level": "basic",
+      "step": 11
+    },
+    {
+      "id": "words-katakana",
+      "kind": "words",
+      "order": 7,
+      "file": "content/en/words/katakana.json",
+      "title": "カタカナ英語",
+      "icon": "🔤",
+      "level": "basic",
+      "step": 16
+    },
+    {
+      "id": "words-nz",
+      "kind": "words",
+      "order": 8,
+      "file": "content/en/words/nz.json",
+      "title": "ニュージーランドの言葉",
+      "icon": "🥝",
+      "level": "basic",
+      "step": 17
+    },
+    {
+      "id": "words-first-people",
+      "kind": "words",
+      "order": 9,
+      "file": "content/en/words/first-people.json",
+      "title": "人・家族",
+      "icon": "👪",
+      "level": "first-steps",
+      "step": 3,
+      "starter": true
+    },
+    {
+      "id": "words-first-verbs",
+      "kind": "words",
+      "order": 10,
+      "file": "content/en/words/first-verbs.json",
+      "title": "はじめての動詞",
+      "icon": "🏃",
+      "level": "first-steps",
+      "step": 4,
+      "starter": true
+    },
+    {
+      "id": "words-first-little",
+      "kind": "words",
+      "order": 11,
+      "file": "content/en/words/first-little.json",
+      "title": "小さな言葉",
+      "icon": "🧩",
+      "level": "first-steps",
+      "step": 5
+    },
+    {
+      "id": "words-first-things",
+      "kind": "words",
+      "order": 12,
+      "file": "content/en/words/first-things.json",
+      "title": "身の回りのもの",
+      "icon": "🎒",
+      "level": "first-steps",
+      "step": 6
+    },
+    {
+      "id": "words-first-time",
+      "kind": "words",
+      "order": 13,
+      "file": "content/en/words/first-time.json",
+      "title": "時間・曜日・天気",
+      "icon": "📅",
+      "level": "first-steps",
+      "step": 7
+    },
+    {
+      "id": "words-first-describe",
+      "kind": "words",
+      "order": 14,
+      "file": "content/en/words/first-describe.json",
+      "title": "形容詞・色",
+      "icon": "🎨",
+      "level": "first-steps",
+      "step": 8
+    },
+    {
+      "id": "words-i-feelings",
+      "kind": "words",
+      "order": 15,
+      "file": "content/en/words/i-feelings.json",
+      "title": "気持ち・反応",
+      "icon": "😮",
+      "level": "intermediate",
+      "step": 1,
+      "starter": true
+    },
+    {
+      "id": "words-i-people",
+      "kind": "words",
+      "order": 16,
+      "file": "content/en/words/i-people.json",
+      "title": "人の性格",
+      "icon": "🙂",
+      "level": "intermediate",
+      "step": 5
+    },
+    {
+      "id": "words-i-social",
+      "kind": "words",
+      "order": 17,
+      "file": "content/en/words/i-social.json",
+      "title": "付き合い・人間関係",
+      "icon": "🥂",
+      "level": "intermediate",
+      "step": 3,
+      "starter": true
+    },
+    {
+      "id": "words-i-opinions",
+      "kind": "words",
+      "order": 18,
+      "file": "content/en/words/i-opinions.json",
+      "title": "意見・考え",
+      "icon": "💭",
+      "level": "intermediate",
+      "step": 7
+    },
+    {
+      "id": "words-i-travel",
+      "kind": "words",
+      "order": 19,
+      "file": "content/en/words/i-travel.json",
+      "title": "旅行・観光",
+      "icon": "🧳",
+      "level": "intermediate",
+      "step": 9
+    },
+    {
+      "id": "words-i-health",
+      "kind": "words",
+      "order": 20,
+      "file": "content/en/words/i-health.json",
+      "title": "体と健康",
+      "icon": "🩺",
+      "level": "intermediate",
+      "step": 11
+    },
+    {
+      "id": "words-i-work",
+      "kind": "words",
+      "order": 21,
+      "file": "content/en/words/i-work.json",
+      "title": "仕事",
+      "icon": "💼",
+      "level": "intermediate",
+      "step": 13
+    },
+    {
+      "id": "words-i-home",
+      "kind": "words",
+      "order": 22,
+      "file": "content/en/words/i-home.json",
+      "title": "家・暮らし",
+      "icon": "🏡",
+      "level": "intermediate",
+      "step": 15
+    },
+    {
+      "id": "words-i-problems",
+      "kind": "words",
+      "order": 23,
+      "file": "content/en/words/i-problems.json",
+      "title": "トラブル・困ったこと",
+      "icon": "🛠️",
+      "level": "intermediate",
+      "step": 17
+    },
+    {
+      "id": "words-i-phrasal",
+      "kind": "words",
+      "order": 24,
+      "file": "content/en/words/i-phrasal.json",
+      "title": "句動詞（中級）",
+      "icon": "🔗",
+      "level": "intermediate",
+      "step": 18
+    },
+    {
+      "id": "sentences-everyday",
+      "kind": "sentences",
+      "order": 9,
+      "file": "content/en/sentences/everyday.json",
+      "title": "毎日の文",
+      "icon": "💬",
+      "level": "basic",
+      "step": 7
+    },
+    {
+      "id": "sentences-i-me",
+      "kind": "sentences",
+      "order": 10,
+      "file": "content/en/sentences/i-me.json",
+      "title": "自分のことを話す",
+      "icon": "🙋",
+      "level": "intermediate",
+      "step": 4
+    },
+    {
+      "id": "sentences-i-out",
+      "kind": "sentences",
+      "order": 11,
+      "file": "content/en/sentences/i-out.json",
+      "title": "外で頼む・困った時",
+      "icon": "🚶",
+      "level": "intermediate",
+      "step": 14
+    }
+  ],
+  "drills": [
+    "fill",
+    "order",
+    "combine",
+    "say"
+  ],
+  "lessonGroups": [
+    {
+      "id": "first-sentence",
+      "title": "文の基本",
+      "description": "be動詞、this と that、a と the、複数形、my と your、there is、場所と時の前置詞。英語の文の骨組みです。"
+    },
+    {
+      "id": "first-verbs",
+      "title": "動詞の基本",
+      "description": "現在形・否定・can・-ing・過去形・質問の形。毎日のことを話すための動詞の使い方。"
+    },
+    {
+      "id": "ask",
+      "title": "お願いする",
+      "description": "注文や頼みごとの型。○○を入れかえれば、いろいろな場面で使えます。"
+    },
+    {
+      "id": "question",
+      "title": "たずねる",
+      "description": "ある？ これは〜？ どこ？ いくら？ を聞く型。"
+    },
+    {
+      "id": "polite",
+      "title": "ていねいに頼む・断る",
+      "description": "相手に何かをしてもらう、許可をもらう、やわらかく断る。英語らしい「ていねいさ」の作り方。"
+    },
+    {
+      "id": "link",
+      "title": "つなぎ言葉",
+      "description": "so, but, because など、文と文をつなぐ言葉。理由や気持ちも一緒に伝えられるようになります。"
+    },
+    {
+      "id": "order",
+      "title": "語順・質問の形",
+      "description": "日本語と順番がちがうところ。英語らしい語順と、質問や答えの形を練習します。"
+    },
+    {
+      "id": "tenses",
+      "title": "時制：経験・予定・昔のこと",
+      "description": "have been、will と going to、used to。いつのことかを正しく伝える形。"
+    },
+    {
+      "id": "modals",
+      "title": "助動詞：アドバイス・義務・可能性",
+      "description": "should、have to、might。「〜したほうがいい」「〜しなければ」「〜かも」。"
+    },
+    {
+      "id": "conditionals",
+      "title": "もしも",
+      "description": "if と wish。起こりそうな「もし」と、現実とちがう「もし」。"
+    },
+    {
+      "id": "structures",
+      "title": "文の組み立て",
+      "description": "比べる、〜すぎる、-ing と to、名詞の説明、受け身、〜させる。"
+    },
+    {
+      "id": "conversation",
+      "title": "会話の形",
+      "description": "ていねいに聞く、人の話を伝える、提案する、「私も」と言う。"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "gr-be",
+      "order": 1,
+      "file": "content/en/grammar/be.json",
+      "title": "am, is, are — 〜です（be動詞）",
+      "group": "first-sentence",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-be-not",
+      "order": 2,
+      "file": "content/en/grammar/be-not.json",
+      "title": "not, Are you…? — be動詞の否定と質問",
+      "group": "first-sentence",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-this-that",
+      "order": 3,
+      "file": "content/en/grammar/this-that.json",
+      "title": "this, that, these, those — これ・それ・あれ",
+      "group": "first-sentence",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-articles",
+      "order": 4,
+      "file": "content/en/grammar/articles.json",
+      "title": "a, an, the — 名詞の前の小さな言葉",
+      "group": "first-sentence",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-plurals",
+      "order": 5,
+      "file": "content/en/grammar/plurals.json",
+      "title": "-s — 2つ以上の名詞（複数形）",
+      "group": "first-sentence",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-possessives",
+      "order": 6,
+      "file": "content/en/grammar/possessives.json",
+      "title": "my, your, his, her — 〜の（持ち主）",
+      "group": "first-sentence",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-there-is",
+      "order": 7,
+      "file": "content/en/grammar/there-is.json",
+      "title": "there is, there are — 〜がある、〜がいる",
+      "group": "first-sentence",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-in-on-at-place",
+      "order": 8,
+      "file": "content/en/grammar/in-on-at-place.json",
+      "title": "in, on, at（場所）— 〜の中に、〜の上に、〜で",
+      "group": "first-sentence",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-in-on-at-time",
+      "order": 9,
+      "file": "content/en/grammar/in-on-at-time.json",
+      "title": "at, on, in（時）— 〜時に、〜曜日に、〜月に",
+      "group": "first-sentence",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-present",
+      "order": 10,
+      "file": "content/en/grammar/present.json",
+      "title": "I work, she works — 現在形",
+      "group": "first-verbs",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-dont",
+      "order": 11,
+      "file": "content/en/grammar/dont.json",
+      "title": "don’t, doesn’t — 〜しない",
+      "group": "first-verbs",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-can",
+      "order": 12,
+      "file": "content/en/grammar/can.json",
+      "title": "can — 〜できる、〜してもいい",
+      "group": "first-verbs",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-continuous",
+      "order": 13,
+      "file": "content/en/grammar/continuous.json",
+      "title": "be ＋ -ing — 今〜しています",
+      "group": "first-verbs",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-past-ed",
+      "order": 14,
+      "file": "content/en/grammar/past-ed.json",
+      "title": "-ed — 〜した（過去形）",
+      "group": "first-verbs",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-past-irregular",
+      "order": 15,
+      "file": "content/en/grammar/past-irregular.json",
+      "title": "went, ate, saw — 形が変わる過去形",
+      "group": "first-verbs",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-wh",
+      "order": 16,
+      "file": "content/en/grammar/wh.json",
+      "title": "what, where, when, who, why, how — 何・どこ・いつ…",
+      "group": "first-verbs",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-want-to",
+      "order": 17,
+      "file": "content/en/grammar/want-to.json",
+      "title": "want, want to — ほしい、〜したい",
+      "group": "first-verbs",
+      "level": "first-steps"
+    },
+    {
+      "id": "gr-imperatives",
+      "order": 18,
+      "file": "content/en/grammar/imperatives.json",
+      "title": "Please…, Don’t… — 〜して、〜しないで",
+      "group": "first-verbs",
+      "level": "first-steps"
+    },
+    {
+      "id": "pat-like",
+      "order": 19,
+      "file": "content/en/patterns/like.json",
+      "title": "I'd like… — 〜をお願いします（注文の基本）",
+      "group": "ask",
+      "level": "basic"
+    },
+    {
+      "id": "pat-have",
+      "order": 20,
+      "file": "content/en/patterns/have.json",
+      "title": "Can I have…? — 〜をもらえますか",
+      "group": "ask",
+      "level": "basic"
+    },
+    {
+      "id": "pat-get",
+      "order": 21,
+      "file": "content/en/patterns/get.json",
+      "title": "Could I get…? — 〜をいただけますか（ていねい）",
+      "group": "ask",
+      "level": "basic"
+    },
+    {
+      "id": "pat-doyouhave",
+      "order": 22,
+      "file": "content/en/patterns/doyouhave.json",
+      "title": "Do you have…? — 〜はありますか",
+      "group": "question",
+      "level": "basic"
+    },
+    {
+      "id": "pat-isthis",
+      "order": 23,
+      "file": "content/en/patterns/isthis.json",
+      "title": "Is this…? — これは〜ですか",
+      "group": "question",
+      "level": "basic"
+    },
+    {
+      "id": "pat-where",
+      "order": 24,
+      "file": "content/en/patterns/where.json",
+      "title": "Where's…? — 〜はどこですか",
+      "group": "question",
+      "level": "basic"
+    },
+    {
+      "id": "pat-howmuch",
+      "order": 25,
+      "file": "content/en/patterns/howmuch.json",
+      "title": "How much…? — 〜はいくらですか",
+      "group": "question",
+      "level": "basic"
+    },
+    {
+      "id": "con-couldyou",
+      "order": 26,
+      "file": "content/en/connectors/couldyou.json",
+      "title": "Could you…? — 〜していただけますか（相手にしてもらう）",
+      "group": "polite",
+      "level": "basic"
+    },
+    {
+      "id": "con-wouldyoumind",
+      "order": 27,
+      "file": "content/en/connectors/wouldyoumind.json",
+      "title": "Would you mind…? — 〜していただいてもいいですか（とてもていねい）",
+      "group": "polite",
+      "level": "basic"
+    },
+    {
+      "id": "con-isitok",
+      "order": 28,
+      "file": "content/en/connectors/isitok.json",
+      "title": "Is it OK if I…? — 〜してもいいですか（許可をもらう）",
+      "group": "polite",
+      "level": "basic"
+    },
+    {
+      "id": "con-nothanks",
+      "order": 29,
+      "file": "content/en/connectors/nothanks.json",
+      "title": "No thanks… — やわらかく断る",
+      "group": "polite",
+      "level": "basic"
+    },
+    {
+      "id": "con-excuseme",
+      "order": 30,
+      "file": "content/en/connectors/excuseme.json",
+      "title": "Excuse me / Sorry — 「すみません」の言い分け",
+      "group": "polite",
+      "level": "basic"
+    },
+    {
+      "id": "con-youtoo",
+      "order": 31,
+      "file": "content/en/connectors/youtoo.json",
+      "title": "You too! — あいさつやお礼への返し方",
+      "group": "polite",
+      "level": "basic"
+    },
+    {
+      "id": "con-so",
+      "order": 32,
+      "file": "content/en/connectors/so.json",
+      "title": "so — だから、それで",
+      "group": "link",
+      "level": "basic"
+    },
+    {
+      "id": "con-because",
+      "order": 33,
+      "file": "content/en/connectors/because.json",
+      "title": "because — 〜だから、なぜなら",
+      "group": "link",
+      "level": "basic"
+    },
+    {
+      "id": "con-but",
+      "order": 34,
+      "file": "content/en/connectors/but.json",
+      "title": "but / though — でも、〜けど",
+      "group": "link",
+      "level": "basic"
+    },
+    {
+      "id": "con-eventhough",
+      "order": 35,
+      "file": "content/en/connectors/eventhough.json",
+      "title": "even though — 〜なのに",
+      "group": "link",
+      "level": "basic"
+    },
+    {
+      "id": "con-actually",
+      "order": 36,
+      "file": "content/en/connectors/actually.json",
+      "title": "actually — 実は、本当は",
+      "group": "link",
+      "level": "basic"
+    },
+    {
+      "id": "con-anyway",
+      "order": 37,
+      "file": "content/en/connectors/anyway.json",
+      "title": "anyway — とにかく、まあ、それでも",
+      "group": "link",
+      "level": "basic"
+    },
+    {
+      "id": "con-bytheway",
+      "order": 38,
+      "file": "content/en/connectors/bytheway.json",
+      "title": "by the way — ところで",
+      "group": "link",
+      "level": "basic"
+    },
+    {
+      "id": "con-imean",
+      "order": 39,
+      "file": "content/en/connectors/imean.json",
+      "title": "I mean — つまり、いや、その",
+      "group": "link",
+      "level": "basic"
+    },
+    {
+      "id": "con-youknow",
+      "order": 40,
+      "file": "content/en/connectors/youknow.json",
+      "title": "you know — ほら、〜でしょ",
+      "group": "link",
+      "level": "basic"
+    },
+    {
+      "id": "con-abit",
+      "order": 41,
+      "file": "content/en/connectors/abit.json",
+      "title": "a bit / kind of — ちょっと、なんとなく",
+      "group": "link",
+      "level": "basic"
+    },
+    {
+      "id": "con-unless",
+      "order": 42,
+      "file": "content/en/connectors/unless.json",
+      "title": "unless — 〜でなければ、〜しない限り",
+      "group": "link",
+      "level": "basic"
+    },
+    {
+      "id": "con-aslongas",
+      "order": 43,
+      "file": "content/en/connectors/aslongas.json",
+      "title": "as long as — 〜さえすれば、〜なら",
+      "group": "link",
+      "level": "basic"
+    },
+    {
+      "id": "con-theone",
+      "order": 44,
+      "file": "content/en/connectors/theone.json",
+      "title": "the one I… — 後ろから説明する（〜した物）",
+      "group": "order",
+      "level": "basic"
+    },
+    {
+      "id": "con-do",
+      "order": 45,
+      "file": "content/en/connectors/do.json",
+      "title": "Do / Does / Did…? — 動詞の質問の形",
+      "group": "order",
+      "level": "basic"
+    },
+    {
+      "id": "con-tag",
+      "order": 46,
+      "file": "content/en/connectors/tag.json",
+      "title": "…, isn't it? — 〜ですよね（確かめる）",
+      "group": "order",
+      "level": "basic"
+    },
+    {
+      "id": "con-negative",
+      "order": 47,
+      "file": "content/en/connectors/negative.json",
+      "title": "Yes / No — 否定の質問への答え方",
+      "group": "order",
+      "level": "basic"
+    },
+    {
+      "id": "con-itsto",
+      "order": 48,
+      "file": "content/en/connectors/itsto.json",
+      "title": "It's … to … — 〜するのは…だ",
+      "group": "order",
+      "level": "basic"
+    },
+    {
+      "id": "gr-present-perfect",
+      "order": 49,
+      "file": "content/en/grammar/present-perfect.json",
+      "title": "Have you ever…? — 〜したことがある（現在完了）",
+      "group": "tenses",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-just-yet",
+      "order": 50,
+      "file": "content/en/grammar/just-yet.json",
+      "title": "just, already, yet — ちょうど〜した、もう、まだ",
+      "group": "tenses",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-past-continuous",
+      "order": 51,
+      "file": "content/en/grammar/past-continuous.json",
+      "title": "was / were ＋ -ing — 〜していた（過去進行形）",
+      "group": "tenses",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-future",
+      "order": 52,
+      "file": "content/en/grammar/future.json",
+      "title": "will, going to — 〜します、〜するつもり",
+      "group": "tenses",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-used-to",
+      "order": 53,
+      "file": "content/en/grammar/used-to.json",
+      "title": "used to — 前はよく〜した、前は〜だった",
+      "group": "tenses",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-should",
+      "order": 54,
+      "file": "content/en/grammar/should.json",
+      "title": "should, had better — 〜したほうがいい",
+      "group": "modals",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-have-to",
+      "order": 55,
+      "file": "content/en/grammar/have-to.json",
+      "title": "have to, must, don’t have to — しなければ、しなくていい",
+      "group": "modals",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-might",
+      "order": 56,
+      "file": "content/en/grammar/might.json",
+      "title": "might, may, could — 〜かもしれない",
+      "group": "modals",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-if-will",
+      "order": 57,
+      "file": "content/en/grammar/if-will.json",
+      "title": "If it rains, … — もし〜なら（起こりそうなこと）",
+      "group": "conditionals",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-if-would",
+      "order": 58,
+      "file": "content/en/grammar/if-would.json",
+      "title": "If I had…, I’d… — もし〜だったら（現実とちがうこと）",
+      "group": "conditionals",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-wish",
+      "order": 59,
+      "file": "content/en/grammar/wish.json",
+      "title": "I wish… — 〜だったらいいのに",
+      "group": "conditionals",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-comparing",
+      "order": 60,
+      "file": "content/en/grammar/comparing.json",
+      "title": "bigger, the biggest — 比べる（比較級・最上級）",
+      "group": "structures",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-too-enough",
+      "order": 61,
+      "file": "content/en/grammar/too-enough.json",
+      "title": "too, enough — 〜すぎる、十分〜",
+      "group": "structures",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-ing-to",
+      "order": 62,
+      "file": "content/en/grammar/ing-to.json",
+      "title": "enjoy -ing, decide to — -ing と to の使い分け",
+      "group": "structures",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-relative",
+      "order": 63,
+      "file": "content/en/grammar/relative.json",
+      "title": "the man who…, the café where… — 名詞を後ろから説明する",
+      "group": "structures",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-so-such",
+      "order": 64,
+      "file": "content/en/grammar/so-such.json",
+      "title": "so, such — とても〜、〜すぎて…",
+      "group": "structures",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-passive",
+      "order": 65,
+      "file": "content/en/grammar/passive.json",
+      "title": "It’s made in… — 〜される、〜された（受け身）",
+      "group": "structures",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-make-let",
+      "order": 66,
+      "file": "content/en/grammar/make-let.json",
+      "title": "make, let, get — 〜させる、〜させてくれる",
+      "group": "structures",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-indirect",
+      "order": 67,
+      "file": "content/en/grammar/indirect.json",
+      "title": "Do you know where…? — 遠回しに聞く",
+      "group": "conversation",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-reported",
+      "order": 68,
+      "file": "content/en/grammar/reported.json",
+      "title": "She said…, He told me… — 人の話を伝える",
+      "group": "conversation",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-suggestions",
+      "order": 69,
+      "file": "content/en/grammar/suggestions.json",
+      "title": "Why don’t we…?, How about…? — 提案する",
+      "group": "conversation",
+      "level": "intermediate"
+    },
+    {
+      "id": "gr-so-do-i",
+      "order": 70,
+      "file": "content/en/grammar/so-do-i.json",
+      "title": "So do I, Neither do I — 私も、私も〜ない",
+      "group": "conversation",
+      "level": "intermediate"
+    }
+  ],
+  "listening": [
+    {
+      "id": "replies",
+      "kind": "replies",
+      "file": "content/en/listening/replies.json",
+      "title": "何て言った？",
+      "icon": "👂",
+      "level": "basic"
+    },
+    {
+      "id": "contrasts",
+      "kind": "contrasts",
+      "file": "content/en/listening/contrasts.json",
+      "title": "どっちに聞こえた？",
+      "icon": "🎧",
+      "level": "first-steps"
+    },
+    {
+      "id": "replies-more",
+      "kind": "replies",
+      "file": "content/en/listening/replies-more.json",
+      "title": "もっと聞き取る",
+      "icon": "🎧",
+      "level": "intermediate"
+    }
+  ],
+  "characterSets": [],
+  "scenarios": [
+    {
+      "id": "cafe",
+      "file": "content/en/scenarios/cafe.json",
+      "title": "カフェで注文する",
+      "icon": "☕",
+      "category": "restaurant",
+      "level": "basic"
+    },
+    {
+      "id": "clothes",
+      "file": "content/en/scenarios/clothes.json",
+      "title": "服を試着する",
+      "icon": "👕",
+      "category": "shopping",
+      "level": "basic"
+    },
+    {
+      "id": "bakery",
+      "file": "content/en/scenarios/bakery.json",
+      "title": "パン屋さんで頼む",
+      "icon": "🥐",
+      "category": "shopping",
+      "level": "basic"
+    },
+    {
+      "id": "bus",
+      "file": "content/en/scenarios/bus.json",
+      "title": "バスの乗り方をたずねる",
+      "icon": "🚌",
+      "category": "transport",
+      "level": "basic"
+    },
+    {
+      "id": "lost",
+      "file": "content/en/scenarios/lost.json",
+      "title": "道に迷った時",
+      "icon": "🧭",
+      "category": "directions",
+      "level": "basic"
+    },
+    {
+      "id": "immigration",
+      "file": "content/en/scenarios/immigration.json",
+      "title": "入国審査",
+      "icon": "🛂",
+      "category": "airport",
+      "level": "basic"
+    },
+    {
+      "id": "checkin",
+      "file": "content/en/scenarios/checkin.json",
+      "title": "ホテルのチェックイン",
+      "icon": "🏨",
+      "category": "hotel",
+      "level": "basic"
+    },
+    {
+      "id": "gp",
+      "file": "content/en/scenarios/gp.json",
+      "title": "クリニック（GP）にかかる",
+      "icon": "🩺",
+      "category": "doctor",
+      "level": "intermediate"
+    },
+    {
+      "id": "return-faulty",
+      "file": "content/en/scenarios/return-faulty.json",
+      "title": "不良品を返品する",
+      "icon": "🧾",
+      "category": "problems",
+      "level": "intermediate"
+    },
+    {
+      "id": "hotel-problem",
+      "file": "content/en/scenarios/hotel-problem.json",
+      "title": "ホテルの部屋のトラブル",
+      "icon": "🏨",
+      "category": "problems",
+      "level": "intermediate"
+    },
+    {
+      "id": "making-plans",
+      "file": "content/en/scenarios/making-plans.json",
+      "title": "友だちと予定を立てる",
+      "icon": "📅",
+      "category": "plans",
+      "level": "intermediate"
+    },
+    {
+      "id": "dinner-at-friends",
+      "file": "content/en/scenarios/dinner-at-friends.json",
+      "title": "友だちの家で夕食",
+      "icon": "🍽️",
+      "category": "friends",
+      "level": "intermediate"
+    },
+    {
+      "id": "bus-stop-chat",
+      "file": "content/en/scenarios/bus-stop-chat.json",
+      "title": "バス停での世間話",
+      "icon": "🚏",
+      "category": "reactions",
+      "level": "intermediate"
+    }
+  ]
+}
